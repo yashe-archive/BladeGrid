@@ -61,8 +61,6 @@ public class LoginScreen : MonoBehaviour
             ServerDisplayName = "Nordic",
             ServerIdentifier = "Server#34_239"
         };
-
-        _availableServerLocationsList = new Dictionary<string, string>();
         serverLocationsList.Add(server1.ServerDisplayName, server1.ServerIdentifier);
         serverLocationsList.Add(server2.ServerDisplayName, server2.ServerIdentifier);
         serverLocationsList.Add(server3.ServerDisplayName, server3.ServerIdentifier);
