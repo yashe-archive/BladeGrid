@@ -5239,7 +5239,7 @@ MonoBehaviour:
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0.5
+  m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
@@ -7255,7 +7255,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4406823675559285709, guid: 29993a732e4b34d41ac8b7e6f8aac2e5, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 160
+      value: 98.7
       objectReference: {fileID: 0}
     - target: {fileID: 4406823675559285709, guid: 29993a732e4b34d41ac8b7e6f8aac2e5, type: 3}
       propertyPath: m_LocalPosition.x
