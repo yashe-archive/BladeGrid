@@ -177,7 +177,7 @@ MonoBehaviour:
   m_Horizontal: 0
   m_Vertical: 1
   m_MovementType: 1
-  m_Elasticity: 10
+  m_Elasticity: 0.1
   m_Inertia: 1
   m_DecelerationRate: 1
   m_ScrollSensitivity: 2
@@ -5169,6 +5169,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1744945742}
   - component: {fileID: 1744945743}
+  - component: {fileID: 1744945744}
   m_Layer: 5
   m_Name: ShopHolder
   m_TagString: Untagged
@@ -5235,7 +5236,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
   m_AnchoredPosition: {x: 775, y: -0.0006790161}
-  m_SizeDelta: {x: 1550, y: 756}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1744945743
 MonoBehaviour:
@@ -5250,10 +5251,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Padding:
-    m_Left: 0
-    m_Right: 0
-    m_Top: 0
-    m_Bottom: 0
+    m_Left: 25
+    m_Right: 25
+    m_Top: 25
+    m_Bottom: 25
   m_ChildAlignment: 0
   m_StartCorner: 0
   m_StartAxis: 0
@@ -5261,6 +5262,20 @@ MonoBehaviour:
   m_Spacing: {x: 20, y: 10}
   m_Constraint: 0
   m_ConstraintCount: 2
+--- !u!114 &1744945744
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1744945741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3245ec927659c4140ac4f8d17403cc18, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_HorizontalFit: 2
+  m_VerticalFit: 1
 --- !u!224 &1771922047 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 742213903659810170, guid: 18557430be03a4d4d956fe6a5ddaae4f, type: 3}
