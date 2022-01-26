@@ -20,6 +20,9 @@ public class MonthlyShop : MonoBehaviour
             var tempItem = temp.GetComponent<ShopItem>();
             tempItem.itemName.text = items.Value.ItemName;
             tempItem.itemCost.text = items.Value.ItemCost.ToString();
+            
+            //Load item for shop
+            //tempItem.itemImage.sprite = items.Value.ItemImagePathLink;
             shopItemsList.Add(tempItem);
         }
 
