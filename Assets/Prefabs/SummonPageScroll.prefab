@@ -2277,7 +2277,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3916351710685998109}
   m_Layer: 0
-  m_Name: Page
+  m_Name: SummonPageScroll
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
