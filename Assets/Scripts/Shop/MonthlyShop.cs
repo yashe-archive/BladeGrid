@@ -11,6 +11,11 @@ namespace Shop
 
         private void Start()
         {
+            LoadShopItems();
+        }
+
+        private void LoadShopItems()
+        {
             //Fetch Emails for Server and Parse
             var shopItems = ShopJson();
 
@@ -33,7 +38,6 @@ namespace Shop
             {
                 shopItemsList[i].itemImage.sprite = demoItems[i];
             }
-        
         }
 
         private static Dictionary<string, ShopItems> ShopJson()

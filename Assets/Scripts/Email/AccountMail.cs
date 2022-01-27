@@ -12,6 +12,11 @@ namespace Email {
         public GameObject emailListScrollContent;
         private void Start()
         {
+            SetupEmails();
+        }
+
+        private void SetupEmails()
+        {
             //Fetch Emails for Server and Parse
             var emails = EmailJson();
             
@@ -27,11 +32,11 @@ namespace Email {
                 
                 tempObj.GetComponent<Button>().onClick.AddListener(delegate
                 {
-                   var emailContent = emailContentGameObject.GetComponent<EmailContent>();
-                   emailContent.emailSubject.text = email.Value.Subject;
-                   emailContent.emailTextContent.text = email.Value.Content;
-                   emailContent.emailTimeStamp.text = DateTimeOffset.FromUnixTimeMilliseconds(email.Value.TimeStamp).ToString("yyyy'-'MM'-'dd'T'HH':'mm':'ss");
-                   emailContent.giftAttachments.gameObject.SetActive(!string.IsNullOrEmpty(email.Value.Attachment));
+                    var emailContent = emailContentGameObject.GetComponent<EmailContent>();
+                    emailContent.emailSubject.text = email.Value.Subject;
+                    emailContent.emailTextContent.text = email.Value.Content;
+                    emailContent.emailTimeStamp.text = DateTimeOffset.FromUnixTimeMilliseconds(email.Value.TimeStamp).ToString("yyyy'-'MM'-'dd'T'HH':'mm':'ss");
+                    emailContent.giftAttachments.gameObject.SetActive(!string.IsNullOrEmpty(email.Value.Attachment));
                 });
                 emailsList.Add(tempObj);
             }
@@ -40,7 +45,6 @@ namespace Email {
             var firstEmail = emailsList[0].GetComponent<Button>();
             firstEmail.Select();
             firstEmail.onClick.Invoke();
-    
         }
         
         private static Dictionary<string, Email> EmailJson()

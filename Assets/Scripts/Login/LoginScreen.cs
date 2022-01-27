@@ -15,6 +15,11 @@ namespace Login {
         // Start is called before the first frame update
         private void Start()
         {
+            SetupLoginScreen();
+        }
+
+        private void SetupLoginScreen()
+        {
             _availableServerLocationsList = new Dictionary<string, string>();
             PopulateAvailableServers(_availableServerLocationsList);  
             serverDropdown.options.Clear();
