@@ -11512,6 +11512,7 @@ GameObject:
   - component: {fileID: 2000082537}
   - component: {fileID: 2000082536}
   - component: {fileID: 2000082535}
+  - component: {fileID: 2000082539}
   m_Layer: 5
   m_Name: PageScroller
   m_TagString: Untagged
@@ -11647,6 +11648,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2000082533}
   m_CullTransparentMesh: 1
+--- !u!114 &2000082539
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2000082533}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c95c7bd288e24f4ba50a4a0df745476, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  scrollRect: {fileID: 2000082535}
+  scrollDelay: 5
 --- !u!1 &2002645774
 GameObject:
   m_ObjectHideFlags: 0
