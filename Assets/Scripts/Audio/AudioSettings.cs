@@ -1,7 +1,8 @@
 ﻿using UnityEngine;
 using UnityEngine.UI;
 
-namespace Audio{
+namespace Audio
+{
     
     public class AudioSettings : MonoBehaviour {
       
