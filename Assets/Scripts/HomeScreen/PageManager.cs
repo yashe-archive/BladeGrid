@@ -18,5 +18,6 @@ public class PageManager: MonoBehaviour
     
     public GameObject limitedSummonHeader;
     public GameObject starDisplayParent;
+    public List<Image> stars;
 
 }
