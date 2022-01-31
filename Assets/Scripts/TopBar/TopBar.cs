@@ -1,0 +1,61 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+public class TopBar : MonoBehaviour
+{
+    [SerializeField] private GameObject topBar;
+    void Start()
+    {
+      var playerData = PopulateData();
+      
+      var topBarInstance = topBar.GetComponent<TopBarManager>();
+      foreach (var playerdata in playerData)
+      {
+          topBarInstance.playerTag.text = playerdata.Value.playerName;
+          topBarInstance.playerLevel.text = $"Lvl. {playerdata.Value.playerLevel.ToString()}";
+          topBarInstance.currencyAmount.text = playerdata.Value.coinsOwned.ToString();
+          topBarInstance.goldenShardAmount.text = playerdata.Value.goldenShardsOwned.ToString();
+          topBarInstance.blueShardAmount.text = playerdata.Value.blueShardsOwned.ToString();
+          topBarInstance.purpleShardAmount.text = playerdata.Value.purpleShardsOwned.ToString();
+      }
+    }
+
+    private Dictionary<string,PlayerInfo> PopulateData()
+    {
+        Dictionary<string, PlayerInfo> playerData = new Dictionary<string, PlayerInfo>();
+        playerData.Add("10001",new PlayerInfo()
+        {
+            playerId = 1001,
+            playerName = "ZhangTsun",
+            playerFavoriteCharacter = "Lana Elenore",
+            playerLevel = 18,
+            playerLevelProgress = 25,
+            charactersOwned = 5,
+            coinsOwned = 50000,
+            blueShardsOwned = 5000,
+            goldenShardsOwned = 500,
+            purpleShardsOwned = 10000,
+            ownedHeroes = new List<string>(){"100000,100001"}
+        });
+        return playerData;
+    }
+}
+
+public class PlayerInfo
+{
+    public long playerId;
+        
+    public string playerName;
+    public string playerFavoriteCharacter;
+        
+    public int playerLevel;
+    public float playerLevelProgress;
+        
+    public int charactersOwned;
+
+    public long coinsOwned;
+    public long blueShardsOwned;
+    public long goldenShardsOwned;
+    public long purpleShardsOwned;
+    public List<string> ownedHeroes;
+}
