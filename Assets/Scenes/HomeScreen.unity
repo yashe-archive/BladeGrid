@@ -4117,38 +4117,6 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 4406823675559285709, guid: 29993a732e4b34d41ac8b7e6f8aac2e5, type: 3}
   m_PrefabInstance: {fileID: 724021166}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &724021168 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4406823675830838524, guid: 29993a732e4b34d41ac8b7e6f8aac2e5, type: 3}
-  m_PrefabInstance: {fileID: 724021166}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
---- !u!1 &724021169 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4406823676156660736, guid: 29993a732e4b34d41ac8b7e6f8aac2e5, type: 3}
-  m_PrefabInstance: {fileID: 724021166}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &724021170 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4406823674647456109, guid: 29993a732e4b34d41ac8b7e6f8aac2e5, type: 3}
-  m_PrefabInstance: {fileID: 724021166}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &724021171 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4406823674769240387, guid: 29993a732e4b34d41ac8b7e6f8aac2e5, type: 3}
-  m_PrefabInstance: {fileID: 724021166}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &798422940
 GameObject:
   m_ObjectHideFlags: 0
@@ -7759,7 +7727,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1234811335}
-  - component: {fileID: 1234811336}
   - component: {fileID: 1234811334}
   m_Layer: 0
   m_Name: HomeScreenManager
@@ -7796,22 +7763,6 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1234811336
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1234811333}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 832de350db4fc4845a8aa71db2116dab, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  playerTag: {fileID: 724021170}
-  playerLevel: {fileID: 724021169}
-  playerProgress: {fileID: 724021168}
-  favoriteAvatarImage: {fileID: 724021171}
 --- !u!224 &1274846170 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 8955141306895747428, guid: 6b4612046ae1d5444ab9a2ed16fbdd02, type: 3}
