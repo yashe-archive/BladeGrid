@@ -15,7 +15,8 @@ public class PageManager: MonoBehaviour
     public TextMeshProUGUI timeRemaining;
     
     public GameObject skillDisplayParent;
-    
+    public List<GameObject> skills;
+
     public GameObject limitedSummonHeader;
     public GameObject starDisplayParent;
     public List<Image> stars;

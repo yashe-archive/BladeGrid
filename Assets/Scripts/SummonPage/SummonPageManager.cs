@@ -13,7 +13,8 @@ public class SummonPageManager : MonoBehaviour
    public GameObject limitedSummonPeriodPrefab;
    public GameObject limitedSummonPeriodParent;
    public GameObject starDisplay;
-   
+   public List<GameObject> skills;
+
    public TextMeshProUGUI characterName;
    public TextMeshProUGUI aliasName;
    public TextMeshProUGUI timeRemaining;
@@ -22,5 +23,6 @@ public class SummonPageManager : MonoBehaviour
    public Image aliasIcon;
    public Image characterImage;
    public Image characterBackgroundImage;
+   public List<Image> stars;
 
 }
