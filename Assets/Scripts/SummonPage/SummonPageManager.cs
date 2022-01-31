@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using TMPro;
@@ -24,5 +25,16 @@ public class SummonPageManager : MonoBehaviour
    public Image characterImage;
    public Image characterBackgroundImage;
    public List<Image> stars;
-
+   
+   
+ public IEnumerator StartCountdown(long countdownValue)
+   {
+      var  currCountdownValue = countdownValue;
+      while (currCountdownValue > 0)
+      {
+         timeRemaining.text = DateTimeOffset.FromUnixTimeSeconds(currCountdownValue).ToString("d'D 'h'H 'm'M 's'S'");
+         yield return new WaitForSeconds(1f);
+         currCountdownValue--;
+      }
+   }
 }
