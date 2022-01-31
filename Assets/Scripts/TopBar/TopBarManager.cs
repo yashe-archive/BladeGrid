@@ -8,7 +8,11 @@ public class TopBarManager : MonoBehaviour
 {
     public TextMeshProUGUI playerTag;
     public TextMeshProUGUI playerLevel;
-    
+    public TextMeshProUGUI blueShardAmount;
+    public TextMeshProUGUI purpleShardAmount;
+    public TextMeshProUGUI goldenShardAmount;
+    public TextMeshProUGUI currencyAmount;
+
     public Slider playerProgress;
     
     public Image favoriteAvatarImage;
