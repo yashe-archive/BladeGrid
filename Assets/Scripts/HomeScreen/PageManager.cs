@@ -1,0 +1,22 @@
+using System.Collections;
+using System.Collections.Generic;
+using TMPro;
+using UnityEngine;
+using UnityEngine.UI;
+
+public class PageManager: MonoBehaviour
+{
+    public Image characterImage;
+    public TextMeshProUGUI characterName;
+    
+    public TextMeshProUGUI aliasName;
+    public Image aliasIcon;
+    
+    public TextMeshProUGUI timeRemaining;
+    
+    public GameObject skillDisplayParent;
+    
+    public GameObject limitedSummonHeader;
+    public GameObject starDisplayParent;
+
+}
