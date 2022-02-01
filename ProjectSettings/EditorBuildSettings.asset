@@ -6,6 +6,33 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/UI test scene.unity
-    guid: 2cda990e2423bbf4892e6590ba056729
+    path: Assets/Scenes/Login Scene.unity
+    guid: 8d3d50c927e3340488c6e6627538abb6
+  - enabled: 1
+    path: Assets/Scenes/HomeScreen.unity
+    guid: 7a84634c4aaf7854c9682b00a42b5602
+  - enabled: 1
+    path: Assets/Scenes/HeroesPage.unity
+    guid: 5078f6a6dc110084e86c12ab1f1139e0
+  - enabled: 1
+    path: Assets/Scenes/BattleScene.unity
+    guid: 4638f46a20bcd0147b39252f995beae1
+  - enabled: 1
+    path: Assets/Scenes/AchievementScreen.unity
+    guid: 27738da789c905d41914efd57b989cf6
+  - enabled: 1
+    path: Assets/Scenes/FriendsScene.unity
+    guid: ce42c21ef0066d149b953fd77c6019c8
+  - enabled: 1
+    path: Assets/Scenes/MailPage.unity
+    guid: f50ac3781bdbb5240a446d23c25704bb
+  - enabled: 1
+    path: Assets/Scenes/SettingsScene.unity
+    guid: 7ca9261360c7812498234e462c61944f
+  - enabled: 1
+    path: Assets/Scenes/ShopScreen.unity
+    guid: a0ba4dfcec5cf2e41a2c4a755629c7c5
+  - enabled: 1
+    path: Assets/Scenes/SummonPage.unity
+    guid: a591b1f53750e5949b8ae4a75c00ab80
   m_configObjects: {}
