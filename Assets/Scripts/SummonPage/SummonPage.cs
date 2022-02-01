@@ -20,6 +20,7 @@ public class SummonPage : MonoBehaviour
         foreach (var characterdata in characterData)
         {
             var page = Instantiate(pagePrefab, pageParent.transform);
+            scrollView.AddChild(page);
             var tempObject = page.GetComponent<SummonPageManager>();
             tempObject.characterName.text = characterdata.Value.characterName;
             tempObject.aliasName.text = characterdata.Value.aliasName;

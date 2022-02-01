@@ -23,7 +23,7 @@ public class HeroesPageScript : MonoBehaviour
     
     public List<GameObject> limitBreakItems;
     public List<GameObject> skills;
-    public List<GameObject> skins;
+   public List<GameObject> skins=new List<GameObject>();
     
     public GameObject skinHolderParent;
     public GameObject skillParent;
