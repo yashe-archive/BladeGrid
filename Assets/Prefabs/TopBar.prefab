@@ -3904,7 +3904,7 @@ MonoBehaviour:
   blueShardAmount: {fileID: 815969854}
   purpleShardAmount: {fileID: 511275925}
   goldenShardAmount: {fileID: 1530296362}
-  currencyAmount: {fileID: 1530296362}
+  currencyAmount: {fileID: 193132327}
   playerProgress: {fileID: 4406823675830838524}
   favoriteAvatarImage: {fileID: 4406823674769240387}
   playButton: {fileID: 1431420929}

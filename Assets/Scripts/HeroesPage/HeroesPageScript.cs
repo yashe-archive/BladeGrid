@@ -20,12 +20,17 @@ public class HeroesPageScript : MonoBehaviour
 
     public List<Image> stars;
     public Slider limitBreakBar;
+
+    public Image characterImage;
     
     public List<GameObject> limitBreakItems;
     public List<GameObject> skills;
-   public List<GameObject> skins=new List<GameObject>();
-    
+    public List<GameObject> skins=new List<GameObject>();
+    public GameObject weaponParent;
+    public List<GameObject> artifactParents;
+
     public GameObject skinHolderParent;
+    public ScrollRect skinDisplayHeader;
     public GameObject skillParent;
     public GameObject equipmentEffectParent;
     public GameObject equipmentEffects;

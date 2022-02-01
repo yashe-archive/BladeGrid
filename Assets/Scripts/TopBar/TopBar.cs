@@ -1,6 +1,8 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
+
 public class TopBar : MonoBehaviour
 {
     [SerializeField] private GameObject topBar;
@@ -17,6 +19,7 @@ public class TopBar : MonoBehaviour
           topBarInstance.goldenShardAmount.text = playerdata.Value.goldenShardsOwned.ToString();
           topBarInstance.blueShardAmount.text = playerdata.Value.blueShardsOwned.ToString();
           topBarInstance.purpleShardAmount.text = playerdata.Value.purpleShardsOwned.ToString();
+          SetupProgressBar(topBarInstance.playerProgress,playerdata.Value.playerLevelProgress,playerdata.Value.playerMaxLevelProgress);
       }
     }
 
@@ -30,6 +33,7 @@ public class TopBar : MonoBehaviour
             playerFavoriteCharacter = "Lana Elenore",
             playerLevel = 18,
             playerLevelProgress = 25,
+            playerMaxLevelProgress = 100,
             charactersOwned = 5,
             coinsOwned = 50000,
             blueShardsOwned = 5000,
@@ -39,6 +43,12 @@ public class TopBar : MonoBehaviour
         });
         return playerData;
     }
+   private void SetupProgressBar(Slider slider,int currentvalue,int maxValue)
+   {
+       slider.maxValue = maxValue;
+       slider.minValue = 0;
+       slider.value = currentvalue;
+   }
 }
 
 public class PlayerInfo
@@ -49,7 +59,8 @@ public class PlayerInfo
     public string playerFavoriteCharacter;
         
     public int playerLevel;
-    public float playerLevelProgress;
+    public int playerLevelProgress;
+    public int playerMaxLevelProgress;
         
     public int charactersOwned;
 

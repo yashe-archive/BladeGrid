@@ -9,11 +9,10 @@ public class HeroesPage : MonoBehaviour
     public GameObject pagePrefab;
     public GameObject pageParentPrefab;
     public GameObject skinprefab;
-    public GameObject skinParent;
-    public ScrollRect scrollAreaRefernce;
+    public List<Sprite> characterImageList;
     void Start()
     {
-        scrollAreaRefernce.verticalNormalizedPosition = 1;
+        List<GameObject> tempObjectsList=new List<GameObject>();
         var charactersData = PopulateData();
         foreach (var characterData in charactersData)
         {
@@ -29,6 +28,7 @@ public class HeroesPage : MonoBehaviour
             tempObjectScript.magicStat.text = characterData.Value.magicPower.ToString();
             tempObjectScript.hpStat.text = characterData.Value.hpPower.ToString();
             tempObjectScript.defenseStat.text = characterData.Value.defensePower.ToString();
+            SetupProgressBar(tempObjectScript.limitBreakBar,characterData.Value.limitbreakcurrentvalue,characterData.Value.limitbreakmaxvalue);
             for (int i=0;i<characterData.Value.equipmentEffects.Count;i++)
             {
                var equipmentEffectInstance= Instantiate(tempObjectScript.equipmentEffects, tempObjectScript.equipmentEffectParent.transform);
@@ -48,13 +48,27 @@ public class HeroesPage : MonoBehaviour
 
             for (int i = 0; i < characterData.Value.skinCount; i++)
             {
-                var skin=Instantiate(skinprefab,skinParent.transform);
-             //   skin.transform.SetParent(skinParent.transform,false);
+                var skin = Instantiate(skinprefab, tempObjectScript.skinHolderParent.transform);
+                skin.transform.SetParent(tempObjectScript.skinHolderParent.transform, false);
                 tempObjectScript.skins.Add(skin);
             }
+
             for (int i = 0; i < characterData.Value.skinUnlockedCount; i++)
             {
-              //  tempObjectScript.skins[i].GetComponent<SkinLock>().skinLockReference.SetActive(false);
+                var skinLock = tempObjectScript.skins[i].GetComponent<SkinComponentReferences>().skinLockReference;
+                skinLock.SetActive(false);
+            }
+
+            for (int i = 0; i < characterData.Value.limitBreakCount; i++)
+            {
+                Debug.Log(i);
+                tempObjectScript.limitBreakItems[i].GetComponent<LimitBreakIconsChildReference>().element.gameObject.SetActive(true);
+                tempObjectScript.limitBreakItems[i].GetComponent<LimitBreakIconsChildReference>().lockIcon.gameObject.SetActive(false);
+            }
+            tempObjectsList.Add(tempObject);
+            for (int i = 0; i < tempObjectsList.Count; i++)
+            {
+                tempObjectsList[i].gameObject.GetComponent<HeroesPageScript>().characterImage.sprite = characterImageList[i];
             }
         }
     }
@@ -69,7 +83,9 @@ public class HeroesPage : MonoBehaviour
             weaponType = "Axe",
             starCount = 3,
             characterLevel = 19,
-            limitBreakCount = 1,
+            limitbreakcurrentvalue = 70,
+            limitbreakmaxvalue = 100,
+            limitBreakCount = 2,
             skillCount = 4,
             skinCount = 4,
             skinUnlockedCount = 2,
@@ -90,6 +106,12 @@ public class HeroesPage : MonoBehaviour
         });
         return characterData;
     }
+    public void SetupProgressBar(Slider slider,int currentValue, int maxValue)
+    {
+        slider.minValue = 0;
+        slider.maxValue = maxValue;
+        slider.value = currentValue;
+    }
 }
 
 public class CharacterInfo
@@ -100,6 +122,8 @@ public class CharacterInfo
 
     public int starCount;
     public int characterLevel;
+    public int limitbreakcurrentvalue;
+    public int limitbreakmaxvalue;
     public int limitBreakCount;
     public int skillCount;
     public int skinCount;

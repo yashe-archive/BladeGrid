@@ -422,6 +422,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2946084937042961803}
+  - component: {fileID: 9169730028107248883}
   m_Layer: 5
   m_Name: SkinDisplay
   m_TagString: Untagged
@@ -451,3 +452,18 @@ RectTransform:
   m_AnchoredPosition: {x: 101, y: -15}
   m_SizeDelta: {x: 200, y: 200}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &9169730028107248883
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7137764425962409363}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 342f7bce66b676a49929cf91935fd34f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  skinLockReference: {fileID: 1744772826433480463}
+  skinImage: {fileID: 1058838088445094641}
+  backGround: {fileID: 8951987769089139700}
