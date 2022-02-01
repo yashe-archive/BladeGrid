@@ -1,17 +1,19 @@
-﻿using System.Collections.Generic;
+﻿using System.Collections;
+using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 namespace Login {
-    
+
     public class LoginScreen : MonoBehaviour
     {
         public TMP_Dropdown serverDropdown;
         private Dictionary<string, string> _availableServerLocationsList;
         public Button connect;
         public TextMeshProUGUI text;
-        
+
         // Start is called before the first frame update
         private void Start()
         {
@@ -21,31 +23,32 @@ namespace Login {
         private void SetupLoginScreen()
         {
             _availableServerLocationsList = new Dictionary<string, string>();
-            PopulateAvailableServers(_availableServerLocationsList);  
+            PopulateAvailableServers(_availableServerLocationsList);
             serverDropdown.options.Clear();
-            
+
             foreach (var option in _availableServerLocationsList)
             {
                 serverDropdown.options.Add(new TMP_Dropdown.OptionData(option.Key));
             }
-            
+
             serverDropdown.value = 0;
             serverDropdown.RefreshShownValue();
-            
+
             //Connect button user click
             connect.onClick.RemoveAllListeners();
             connect.onClick.AddListener(AttemptToConnectToServer);
         }
-    
+
         private void AttemptToConnectToServer()
         {
             //Server Connection Code
             var serverName = serverDropdown.options[serverDropdown.value].text;
-            var serverId = _availableServerLocationsList[serverName]; 
+            var serverId = _availableServerLocationsList[serverName];
             text.text = "Connecting you to " + serverName + " " + serverId;
             //Move to next Screen
+            StartCoroutine(SceneSwitch());
         }
-        
+
         private void PopulateAvailableServers(IDictionary<string, string> serverLocationsList)
         {
             //API call to get the list and add it to the list
@@ -61,7 +64,7 @@ namespace Login {
                 ServerDisplayName = "Atlantic",
                 ServerIdentifier = "Server#69_420"
             };
-    
+
             //Demo Server 3 Nordic
             var server3 = new ServerLocations
             {
@@ -72,8 +75,14 @@ namespace Login {
             serverLocationsList.Add(server2.ServerDisplayName, server2.ServerIdentifier);
             serverLocationsList.Add(server3.ServerDisplayName, server3.ServerIdentifier);
         }
+        private IEnumerator SceneSwitch()
+        {
+            yield return new WaitForSeconds(5f);
+            SceneManager.LoadScene("HomeScreen");
+        }
+        
     }
-    
+
     public class ServerLocations
     {
         public string ServerIdentifier;
