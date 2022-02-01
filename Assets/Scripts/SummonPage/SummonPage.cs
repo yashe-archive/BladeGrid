@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 using UnityEngine.UI.Extensions;
 
 public class SummonPage : MonoBehaviour
@@ -13,6 +14,8 @@ public class SummonPage : MonoBehaviour
     [SerializeField] private GameObject limitedSummonPrefab;
     [SerializeField] private GameObject limitedSummonParent; 
     private List<GameObject> tempObjects;
+    public GameObject scrollIconPrefab;
+    public ToggleGroup pageScrollBar;
     void Start()
     {
         tempObjects = new List<GameObject>();
@@ -29,15 +32,11 @@ public class SummonPage : MonoBehaviour
             {
                 tempObject.skills[i].transform.GetChild(0).gameObject.SetActive(false);
             }
-            for (int i = 0; i < tempObjects.Count; i++)
-            {
-                tempObjects[i].GetComponent<SummonPageManager>().characterImage.sprite = characterImage[i];
-            }
             Debug.Log(characterdata.Value.limitedPeriodSummon.Count);
             for (int i = 0; i <characterdata.Value.limitedPeriodSummon.Count; i++)
             {  var limitedSummonText=Instantiate(limitedSummonPrefab,limitedSummonParent.transform);
-                   limitedSummonText.GetComponent<LimitedSummonsTextReference>().textReference.text =
-                   characterdata.Value.limitedPeriodSummon[i];
+                limitedSummonText.GetComponent<LimitedSummonsTextReference>().textReference.text =
+                    characterdata.Value.limitedPeriodSummon[i];
             }
             for (int i = 0; i < characterdata.Value.starCount; i++)
             {
@@ -46,6 +45,13 @@ public class SummonPage : MonoBehaviour
             StartCoroutine(tempObject.StartCountdown(characterdata.Value.timeRemaining));
             tempObject.aboutHero.text = characterdata.Value.aboutHero;
             tempObjects.Add(tempObject.gameObject);
+            for (int i = 0; i < tempObjects.Count; i++)
+            {
+                tempObjects[i].GetComponent<SummonPageManager>().characterImage.sprite = characterImage[i];
+                Instantiate(scrollIconPrefab, pageScrollBar.transform);
+            }
+            
+            
         }
         
     }

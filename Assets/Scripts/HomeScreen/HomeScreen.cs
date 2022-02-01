@@ -11,6 +11,8 @@ public class HomeScreen : MonoBehaviour
     [SerializeField] private GameObject pageParent;
     [SerializeField] private HorizontalScrollSnap scrollView;
     private List<GameObject> tempObjects;
+    public ToggleGroup pageScroller;
+    public GameObject scrollIconPrefab;
     void Start()
     {
         tempObjects = new List<GameObject>();
@@ -37,6 +39,7 @@ public class HomeScreen : MonoBehaviour
         for (int i = 0; i < tempObjects.Count; i++)
         {
             tempObjects[i].GetComponent<PageManager>().characterImage.sprite = characterImage[i];
+            Instantiate(scrollIconPrefab, pageScroller.transform);
         }
     }
 
