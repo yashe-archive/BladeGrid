@@ -3813,7 +3813,6 @@ GameObject:
   - component: {fileID: 4406823675559285699}
   - component: {fileID: 4406823675559285698}
   - component: {fileID: 1296242033007467456}
-  - component: {fileID: 5496791710950378557}
   m_Layer: 5
   m_Name: TopBar
   m_TagString: Untagged
@@ -3905,7 +3904,7 @@ MonoBehaviour:
   purpleShardAmount: {fileID: 511275925}
   goldenShardAmount: {fileID: 1530296362}
   currencyAmount: {fileID: 193132327}
-  colortoChange: {r: 1, g: 0.9490196, b: 0.7058824, a: 1}
+  colorToChange: {r: 0, g: 0, b: 0, a: 0}
   originalColor: {r: 1, g: 1, b: 1, a: 1}
   playerProgress: {fileID: 4406823675830838524}
   favoriteAvatarImage: {fileID: 4406823674769240387}
@@ -3927,21 +3926,6 @@ MonoBehaviour:
   storeButtonText: {fileID: 214931159}
   heroesButtonText: {fileID: 1188044859}
   friendsButtonText: {fileID: 1314987499}
---- !u!114 &5496791710950378557
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4406823675559285708}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0e17f27cabc79f0429c3237131b129ab, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  topBar: {fileID: 4406823675559285708}
-  buttonIcons: []
-  buttonTexts: []
 --- !u!1 &4406823675900751352
 GameObject:
   m_ObjectHideFlags: 0
@@ -4505,22 +4489,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!224 &3065256738501629566 stripped
-RectTransform:
-  m_CorrespondingSourceObject: {fileID: 5603029885577381238, guid: 0e7813144570731419f17b54032a4c70, type: 3}
-  m_PrefabInstance: {fileID: 7442215142260986632}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &4406823674769240387 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 6512242398974255691, guid: 0e7813144570731419f17b54032a4c70, type: 3}
-  m_PrefabInstance: {fileID: 7442215142260986632}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &4406823674647456099 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 6512242399129598571, guid: 0e7813144570731419f17b54032a4c70, type: 3}
@@ -4532,3 +4500,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &4406823674769240387 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6512242398974255691, guid: 0e7813144570731419f17b54032a4c70, type: 3}
+  m_PrefabInstance: {fileID: 7442215142260986632}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!224 &3065256738501629566 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 5603029885577381238, guid: 0e7813144570731419f17b54032a4c70, type: 3}
+  m_PrefabInstance: {fileID: 7442215142260986632}
+  m_PrefabAsset: {fileID: 0}

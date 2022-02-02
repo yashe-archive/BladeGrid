@@ -1,43 +1,184 @@
-using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
-public class TopBarManager : MonoBehaviour
+namespace TopBar
 {
-    public TextMeshProUGUI playerTag;
-    public TextMeshProUGUI playerLevel;
-    public TextMeshProUGUI blueShardAmount;
-    public TextMeshProUGUI purpleShardAmount;
-    public TextMeshProUGUI goldenShardAmount;
-    public TextMeshProUGUI currencyAmount;
+    public class TopBarManager : MonoBehaviour
+    {
+        [SerializeField] private GameObject topBar;
+        private Image _mailButtonIcon;
+        private Image _achievementButtonImage;
+        public List<Image> buttonIcons;
+        public List<TextMeshProUGUI> buttonTexts;
+        private TopBarManager _topBarManagerInstance;
 
-    public Color colortoChange;
-    public Color originalColor=Color.white;
-    public Slider playerProgress;
+        private void Awake()
+        {
+            if (_topBarManagerInstance != null && _topBarManagerInstance != this)
+                Destroy(gameObject);
+            else
+                _topBarManagerInstance = this;
+            
+            DontDestroyOnLoad(gameObject);
+        }
+
+        private void Start()
+        {
+            var playerData = PopulateData();
+            var topBarVariables = topBar.GetComponent<TopBarVariables>();
+            FillList(topBarVariables);
+            _mailButtonIcon = topBarVariables.mailButton.GetComponent<Image>();
+            _achievementButtonImage = topBarVariables.hamburgerButton.GetComponent<Image>();
+           
+            foreach (var keyValuePair in playerData)
+            {
+                //Adding Player Data
+                topBarVariables.playerTag.text = keyValuePair.Value.PlayerName;
+                topBarVariables.playerLevel.text = $"Lvl. {keyValuePair.Value.PlayerLevel.ToString()}";
+                //Adding currencies owned by player
+                topBarVariables.currencyAmount.text = keyValuePair.Value.CoinsOwned.ToString();
+                topBarVariables.goldenShardAmount.text = keyValuePair.Value.GoldenShardsOwned.ToString();
+                topBarVariables.blueShardAmount.text = keyValuePair.Value.BlueShardsOwned.ToString();
+                topBarVariables.purpleShardAmount.text = keyValuePair.Value.PurpleShardsOwned.ToString();
+          
+                //Adding value to the progress bar
+          
+                SetupProgressBar(topBarVariables.playerProgress,keyValuePair.Value.PlayerLevelProgress,keyValuePair.Value.PlayerMaxLevelProgress);
+          
+                //Adding Listeners to buttons
+          
+                topBarVariables.heroesButton.onClick.AddListener(delegate
+                {
+                    SceneManager.LoadScene("HeroesPage");
+                    ResetColor(topBarVariables);
+                    ColorChange(topBarVariables.heroesButtonIcon,topBarVariables.heroesButtonText,topBarVariables);
+                });
+                topBarVariables.summonButton.onClick.AddListener(delegate
+                {
+                    SceneManager.LoadScene("SummonPage");
+                    ResetColor(topBarVariables);
+                    ColorChange(topBarVariables.summonButtonIcon,topBarVariables.summonButtonText,topBarVariables);
+                });
+                topBarVariables.shopButton.onClick.AddListener(delegate
+                {
+                    SceneManager.LoadScene("ShopScreen");
+                    ResetColor(topBarVariables);
+                    ColorChange(topBarVariables.storeButtonIcon,topBarVariables.storeButtonText,topBarVariables);
+                });
+                topBarVariables.homeButton.onClick.AddListener(delegate
+                {
+                    SceneManager.LoadScene("HomeScreen");
+                    ResetColor(topBarVariables);
+                    ColorChange(topBarVariables.homeButtonIcon,topBarVariables.homeButtonText,topBarVariables);
+                });
+                topBarVariables.friendsButton.onClick.AddListener(delegate
+                {
+                    SceneManager.LoadScene("FriendsScene");
+                    ResetColor(topBarVariables);
+                    ColorChange(topBarVariables.friendsButtonIcon,topBarVariables.friendsButtonText,topBarVariables);
+                });
+                topBarVariables.mailButton.onClick.AddListener(delegate
+                {
+                    SceneManager.LoadScene("MailPage");
+                    ColorChange(_mailButtonIcon,null,topBarVariables);
+                });
+                topBarVariables.hamburgerButton.onClick.AddListener(delegate
+                {
+                    SceneManager.LoadScene("AchievementScreen");
+                    ColorChange(_achievementButtonImage,null,topBarVariables);
+                });
+            }
+        }
+
+        private void FillList(TopBarVariables topBarVariables)
+        {
+            //Populating Icons List
+            buttonIcons.Add(topBarVariables.homeButtonIcon);
+            buttonIcons.Add(topBarVariables.storeButtonIcon);
+            buttonIcons.Add(topBarVariables.heroesButtonIcon);
+            buttonIcons.Add(topBarVariables.summonButtonIcon);
+            buttonIcons.Add(topBarVariables.friendsButtonIcon);
+        
+            //Populating Text List
+            buttonTexts.Add(topBarVariables.homeButtonText);
+            buttonTexts.Add(topBarVariables.storeButtonText);
+            buttonTexts.Add(topBarVariables.heroesButtonText);
+            buttonTexts.Add(topBarVariables.summonButtonText);
+            buttonTexts.Add(topBarVariables.friendsButtonText);
+        }
     
-    public Image favoriteAvatarImage;
-
-    public Button playButton;
-    public Button homeButton;
-    public Button heroesButton;
-    public Button friendsButton;
-    public Button shopButton;
-    public Button summonButton;
-    public Button mailButton;
-    public Button hamburgerButton;
-
-    public Image homeButtonIcon;
-    public Image summonButtonIcon;
-    public Image storeButtonIcon;
-    public Image heroesButtonIcon;
-    public Image friendsButtonIcon;
-
-    public TextMeshProUGUI homeButtonText;
-    public TextMeshProUGUI summonButtonText;
-    public TextMeshProUGUI storeButtonText;
-    public TextMeshProUGUI heroesButtonText;
-    public TextMeshProUGUI friendsButtonText;
     
+        //Data Structure to load player data from
+        private static Dictionary<string,PlayerInfo> PopulateData()
+        {
+            var playerData = new Dictionary<string, PlayerInfo>
+            {
+                {
+                    "10001", new PlayerInfo()
+                    {
+                        PlayerId = 1001,
+                        PlayerName = "ZhangTsun",
+                        PlayerFavoriteCharacter = "Lana Elenore",
+                        PlayerLevel = 18,
+                        PlayerLevelProgress = 25,
+                        PlayerMaxLevelProgress = 100,
+                        CharactersOwned = 5,
+                        CoinsOwned = 50000,
+                        BlueShardsOwned = 5000,
+                        GoldenShardsOwned = 500,
+                        PurpleShardsOwned = 10000,
+                        OwnedHeroes = new List<string>() { "100000,100001" }
+                    }
+                }
+            };
+            return playerData;
+        }
+        private static void SetupProgressBar(Slider slider,int currentValue,int maxValue)
+        {
+            slider.maxValue = maxValue;
+            slider.minValue = 0;
+            slider.value = currentValue;
+        }
+        //Color Changing Function
+        private static void ColorChange(Graphic icon, Graphic text,TopBarVariables topBarVariables)
+        {
+            icon.color = topBarVariables.colorToChange;
+            text.color = topBarVariables.colorToChange;
+        }
+   
+        //Resetting color function
+        private void ResetColor(TopBarVariables topBarVariables)
+        {
+            foreach (var icon in buttonIcons)
+            {
+                icon.color = topBarVariables.originalColor;
+            }
+
+            foreach (var buttonText in buttonTexts)
+            {
+                buttonText.color = topBarVariables.originalColor;
+            }
+        }
+    }
+
+//Structure class for the data.
+    public class PlayerInfo
+    {
+        public long PlayerId;
+        public string PlayerName;
+        public string PlayerFavoriteCharacter;
+        public int PlayerLevel;
+        public int PlayerLevelProgress;
+        public int PlayerMaxLevelProgress;
+        public int CharactersOwned;
+
+        public long CoinsOwned;
+        public long BlueShardsOwned;
+        public long GoldenShardsOwned;
+        public long PurpleShardsOwned;
+        public List<string> OwnedHeroes;
+    }
 }
