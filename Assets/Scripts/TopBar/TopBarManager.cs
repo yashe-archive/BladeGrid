@@ -13,6 +13,8 @@ public class TopBarManager : MonoBehaviour
     public TextMeshProUGUI goldenShardAmount;
     public TextMeshProUGUI currencyAmount;
 
+    public Color colortoChange;
+    public Color originalColor=Color.white;
     public Slider playerProgress;
     
     public Image favoriteAvatarImage;
@@ -20,9 +22,22 @@ public class TopBarManager : MonoBehaviour
     public Button playButton;
     public Button homeButton;
     public Button heroesButton;
-    public Button itemButton;
+    public Button friendsButton;
     public Button shopButton;
     public Button summonButton;
     public Button mailButton;
     public Button hamburgerButton;
+
+    public Image homeButtonIcon;
+    public Image summonButtonIcon;
+    public Image storeButtonIcon;
+    public Image heroesButtonIcon;
+    public Image friendsButtonIcon;
+
+    public TextMeshProUGUI homeButtonText;
+    public TextMeshProUGUI summonButtonText;
+    public TextMeshProUGUI storeButtonText;
+    public TextMeshProUGUI heroesButtonText;
+    public TextMeshProUGUI friendsButtonText;
+    
 }

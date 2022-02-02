@@ -12,7 +12,7 @@ public class HeroesPage : MonoBehaviour
     public List<Sprite> characterImageList;
     void Start()
     {
-        List<GameObject> tempObjectsList=new List<GameObject>();
+        var tempObjectsList=new List<GameObject>();
         var charactersData = PopulateData();
         foreach (var characterData in charactersData)
         {
@@ -61,11 +61,12 @@ public class HeroesPage : MonoBehaviour
 
             for (int i = 0; i < characterData.Value.limitBreakCount; i++)
             {
-                Debug.Log(i);
                 tempObjectScript.limitBreakItems[i].GetComponent<LimitBreakIconsChildReference>().element.gameObject.SetActive(true);
                 tempObjectScript.limitBreakItems[i].GetComponent<LimitBreakIconsChildReference>().lockIcon.gameObject.SetActive(false);
             }
+            
             tempObjectsList.Add(tempObject);
+            
             for (int i = 0; i < tempObjectsList.Count; i++)
             {
                 tempObjectsList[i].gameObject.GetComponent<HeroesPageScript>().characterImage.sprite = characterImageList[i];
@@ -73,10 +74,10 @@ public class HeroesPage : MonoBehaviour
         }
     }
 
-    public Dictionary<string, CharacterInfo> PopulateData()
+    private Dictionary<string, CharacterInfo> PopulateData()
     {
-        Dictionary<string, CharacterInfo> characterData = new Dictionary<string, CharacterInfo>();
-        characterData.Add("1643695484",new CharacterInfo
+        var characterData = new Dictionary<string, CharacterInfo>
+        {{"1643695484", new CharacterInfo
         {
             characterName = "Lana Elenore",
             characterType = "Melee",
@@ -103,7 +104,7 @@ public class HeroesPage : MonoBehaviour
                 "Negate the first 1 instance of damage",
                 "5% chance to resist stun"
             }
-        });
+        }}};
         return characterData;
     }
     public void SetupProgressBar(Slider slider,int currentValue, int maxValue)

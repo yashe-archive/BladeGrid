@@ -32,7 +32,6 @@ public class SummonPage : MonoBehaviour
             {
                 tempObject.skills[i].transform.GetChild(0).gameObject.SetActive(false);
             }
-            Debug.Log(characterdata.Value.limitedPeriodSummon.Count);
             for (int i = 0; i <characterdata.Value.limitedPeriodSummon.Count; i++)
             {  var limitedSummonText=Instantiate(limitedSummonPrefab,limitedSummonParent.transform);
                 limitedSummonText.GetComponent<LimitedSummonsTextReference>().textReference.text =

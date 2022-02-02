@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 69950583}
   - component: {fileID: 69950582}
   m_Layer: 5
-  m_Name: Icon
+  m_Name: HomeButtonIcon
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -87,7 +87,7 @@ GameObject:
   - component: {fileID: 112348294}
   - component: {fileID: 112348293}
   m_Layer: 5
-  m_Name: Icon
+  m_Name: FriendsButtonIcon
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -494,7 +494,7 @@ GameObject:
   - component: {fileID: 214931160}
   - component: {fileID: 214931159}
   m_Layer: 5
-  m_Name: Text
+  m_Name: ShopButtonText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -826,7 +826,7 @@ GameObject:
   - component: {fileID: 348425239}
   - component: {fileID: 348425238}
   m_Layer: 5
-  m_Name: Text
+  m_Name: HomeButtonText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1698,7 +1698,7 @@ MonoBehaviour:
     m_Top: 0
     m_Bottom: 0
   m_ChildAlignment: 3
-  m_Spacing: 10
+  m_Spacing: 15
   m_ChildForceExpandWidth: 0
   m_ChildForceExpandHeight: 1
   m_ChildControlWidth: 0
@@ -2085,7 +2085,7 @@ GameObject:
   - component: {fileID: 1180987389}
   - component: {fileID: 1180987388}
   m_Layer: 5
-  m_Name: Icon
+  m_Name: HeroesButtonIcon
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2160,7 +2160,7 @@ GameObject:
   - component: {fileID: 1188044860}
   - component: {fileID: 1188044859}
   m_Layer: 5
-  m_Name: Text
+  m_Name: HeroesButtonText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2294,7 +2294,7 @@ GameObject:
   - component: {fileID: 1210631114}
   - component: {fileID: 1210631113}
   m_Layer: 5
-  m_Name: Icon
+  m_Name: ShopButtonIcon
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2369,7 +2369,7 @@ GameObject:
   - component: {fileID: 1230507814}
   - component: {fileID: 1230507813}
   m_Layer: 5
-  m_Name: Text
+  m_Name: SummonButtonText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2503,7 +2503,7 @@ GameObject:
   - component: {fileID: 1314987500}
   - component: {fileID: 1314987499}
   m_Layer: 5
-  m_Name: Text
+  m_Name: FriendsButtonText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2525,8 +2525,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 18.999992, y: 0}
-  m_SizeDelta: {x: -38.000015, y: 0}
+  m_AnchoredPosition: {x: 17.5, y: 0}
+  m_SizeDelta: {x: -22.999992, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1314987500
 CanvasRenderer:
@@ -2556,7 +2556,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: items
+  m_text: Friends
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -2583,8 +2583,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 20
-  m_fontSizeBase: 20
+  m_fontSize: 18
+  m_fontSizeBase: 18
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -3347,7 +3347,7 @@ GameObject:
   - component: {fileID: 1947984318}
   - component: {fileID: 1947984317}
   m_Layer: 5
-  m_Name: ItemsButton
+  m_Name: FriendsButton
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3543,7 +3543,7 @@ GameObject:
   - component: {fileID: 2146836789}
   - component: {fileID: 2146836788}
   m_Layer: 5
-  m_Name: Icon
+  m_Name: SummonButtonIcon
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3619,7 +3619,7 @@ GameObject:
   - component: {fileID: 2357580811704470903}
   - component: {fileID: 6170590502903168034}
   m_Layer: 5
-  m_Name: MoreIcon
+  m_Name: AchievementButton
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3905,16 +3905,28 @@ MonoBehaviour:
   purpleShardAmount: {fileID: 511275925}
   goldenShardAmount: {fileID: 1530296362}
   currencyAmount: {fileID: 193132327}
+  colortoChange: {r: 1, g: 0.9490196, b: 0.7058824, a: 1}
+  originalColor: {r: 1, g: 1, b: 1, a: 1}
   playerProgress: {fileID: 4406823675830838524}
   favoriteAvatarImage: {fileID: 4406823674769240387}
   playButton: {fileID: 1431420929}
   homeButton: {fileID: 1655243694}
   heroesButton: {fileID: 1178937920}
-  itemButton: {fileID: 1947984317}
+  friendsButton: {fileID: 1947984317}
   shopButton: {fileID: 1147132044}
   summonButton: {fileID: 680080782}
   mailButton: {fileID: 1671564193021823680}
   hamburgerButton: {fileID: 6170590502903168034}
+  homeButtonIcon: {fileID: 69950582}
+  summonButtonIcon: {fileID: 2146836788}
+  storeButtonIcon: {fileID: 1210631113}
+  heroesButtonIcon: {fileID: 1180987388}
+  friendsButtonIcon: {fileID: 112348293}
+  homeButtonText: {fileID: 348425238}
+  summonButtonText: {fileID: 1230507813}
+  storeButtonText: {fileID: 214931159}
+  heroesButtonText: {fileID: 1188044859}
+  friendsButtonText: {fileID: 1314987499}
 --- !u!114 &5496791710950378557
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3928,6 +3940,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   topBar: {fileID: 4406823675559285708}
+  buttonIcons: []
+  buttonTexts: []
 --- !u!1 &4406823675900751352
 GameObject:
   m_ObjectHideFlags: 0
@@ -4205,7 +4219,7 @@ GameObject:
   - component: {fileID: 5338152657781434999}
   - component: {fileID: 1671564193021823680}
   m_Layer: 5
-  m_Name: MailIcon
+  m_Name: MailButton
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
