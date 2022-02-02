@@ -13,6 +13,7 @@ namespace Login {
         private Dictionary<string, string> _availableServerLocationsList;
         public Button connect;
         public TextMeshProUGUI text;
+        public Canvas sceneTransitionPrefab;
 
         // Start is called before the first frame update
         private void Start()
@@ -77,6 +78,9 @@ namespace Login {
         }
         private IEnumerator SceneSwitch()
         {
+            var animatorController = sceneTransitionPrefab.GetComponent<Animator>();
+            yield return new WaitForSeconds(2f);
+            animatorController.Play("TransitionBegin");
             yield return new WaitForSeconds(2f);
             SceneManager.LoadScene("HomeScreen");
         }

@@ -1,3 +1,4 @@
+using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
@@ -14,21 +15,26 @@ namespace TopBar
         public List<Image> buttonIcons;
         public List<TextMeshProUGUI> buttonTexts;
         private TopBarManager _topBarManagerInstance;
-
+        public Canvas sceneTransitionPrefab;
+        public Animator animatorController;
         private void Awake()
         {
-            if (_topBarManagerInstance != null && _topBarManagerInstance != this)
-                Destroy(gameObject);
-            else
-                _topBarManagerInstance = this;
-            
+            var topBarInstances = FindObjectsOfType<TopBarManager>();
+            foreach (var topBarInstance in topBarInstances)
+            {
+                if (topBarInstance != this)
+                {
+                    Destroy(topBarInstance.gameObject);
+                }
+            }
             DontDestroyOnLoad(gameObject);
         }
 
         private void Start()
         {
             var playerData = PopulateData();
-            var topBarVariables = topBar.GetComponent<TopBarVariables>();
+            var topBarVariables = topBar.GetComponent<TopBarVariables>(); 
+            animatorController = sceneTransitionPrefab.GetComponent<Animator>();
             FillList(topBarVariables);
             _mailButtonIcon = topBarVariables.mailButton.GetComponent<Image>();
             _achievementButtonImage = topBarVariables.hamburgerButton.GetComponent<Image>();
@@ -52,46 +58,56 @@ namespace TopBar
           
                 topBarVariables.heroesButton.onClick.AddListener(delegate
                 {
-                    SceneManager.LoadScene("HeroesPage");
+                    StartCoroutine(PageLoader("HeroesPage"));
                     ResetColor(topBarVariables);
                     ColorChange(topBarVariables.heroesButtonIcon,topBarVariables.heroesButtonText,topBarVariables);
                 });
                 topBarVariables.summonButton.onClick.AddListener(delegate
                 {
-                    SceneManager.LoadScene("SummonPage");
+                    StartCoroutine(PageLoader("SummonPage"));
                     ResetColor(topBarVariables);
                     ColorChange(topBarVariables.summonButtonIcon,topBarVariables.summonButtonText,topBarVariables);
                 });
                 topBarVariables.shopButton.onClick.AddListener(delegate
                 {
-                    SceneManager.LoadScene("ShopScreen");
+                    StartCoroutine(PageLoader("ShopScreen"));
                     ResetColor(topBarVariables);
                     ColorChange(topBarVariables.storeButtonIcon,topBarVariables.storeButtonText,topBarVariables);
                 });
                 topBarVariables.homeButton.onClick.AddListener(delegate
                 {
-                    SceneManager.LoadScene("HomeScreen");
+                    StartCoroutine(PageLoader("HomeScreen"));
                     ResetColor(topBarVariables);
                     ColorChange(topBarVariables.homeButtonIcon,topBarVariables.homeButtonText,topBarVariables);
                 });
                 topBarVariables.friendsButton.onClick.AddListener(delegate
                 {
-                    SceneManager.LoadScene("FriendsScene");
+                    StartCoroutine(PageLoader("FriendsScene"));
                     ResetColor(topBarVariables);
                     ColorChange(topBarVariables.friendsButtonIcon,topBarVariables.friendsButtonText,topBarVariables);
                 });
                 topBarVariables.mailButton.onClick.AddListener(delegate
                 {
-                    SceneManager.LoadScene("MailPage");
+                    StartCoroutine(PageLoader("MailPage"));
                     ColorChange(_mailButtonIcon,null,topBarVariables);
                 });
                 topBarVariables.hamburgerButton.onClick.AddListener(delegate
                 {
-                    SceneManager.LoadScene("AchievementScreen");
+                    StartCoroutine(PageLoader("AchievementScreen"));
                     ColorChange(_achievementButtonImage,null,topBarVariables);
                 });
             }
         }
+
+        public IEnumerator PageLoader(string pageName)
+        {
+            
+            animatorController.Play("TransitionBegin");
+            yield return new WaitForSeconds(2f);
+            SceneManager.LoadScene(pageName);
+            animatorController.Play("TransitionEnd");
+        }
+
 
         private void FillList(TopBarVariables topBarVariables)
         {
@@ -101,6 +117,7 @@ namespace TopBar
             buttonIcons.Add(topBarVariables.heroesButtonIcon);
             buttonIcons.Add(topBarVariables.summonButtonIcon);
             buttonIcons.Add(topBarVariables.friendsButtonIcon);
+            
         
             //Populating Text List
             buttonTexts.Add(topBarVariables.homeButtonText);
@@ -143,7 +160,7 @@ namespace TopBar
             slider.value = currentValue;
         }
         //Color Changing Function
-        private static void ColorChange(Graphic icon, Graphic text,TopBarVariables topBarVariables)
+        private static void ColorChange(Image icon, TextMeshProUGUI text,TopBarVariables topBarVariables)
         {
             icon.color = topBarVariables.colorToChange;
             text.color = topBarVariables.colorToChange;
