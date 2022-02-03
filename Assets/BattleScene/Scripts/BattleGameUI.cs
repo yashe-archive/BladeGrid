@@ -16,8 +16,8 @@ public class BattleGameUI : MonoBehaviour
 
     private void InstanceOnTurnSwitched(object sender, GameStringArgs e)
     {
-        _counter++;
-        turnText.text = e.StringValue + "'s Turn " + _counter;
+        
+        turnText.text = $"Round: {e.Counter}";
     }
 
     private void InstanceOnGameEnded(object sender, GameStringArgs e)

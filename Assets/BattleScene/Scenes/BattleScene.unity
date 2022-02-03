@@ -684,8 +684,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cea81d3aa8b586c4196d6cb4e63a8a6b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Text: {fileID: 236954258}
-  turnText: {fileID: 1159421800}
+  gameOverText: {fileID: 0}
+  turnText: {fileID: 0}
 --- !u!114 &1436508944
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -756,10 +756,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a228cfeacd30dad489bbcd3e29a22082, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  showDebugGrid: 1
   playerTypeScriptableObjects:
   - {fileID: 11400000, guid: 9816c26e9763490478e5acf36ecdb81f, type: 2}
-  playerControlledCharacters: []
-  enemyControlledCharacters: []
 --- !u!114 &2134611757
 MonoBehaviour:
   m_ObjectHideFlags: 0

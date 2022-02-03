@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Serialization;
 using Random = UnityEngine.Random;
 
 namespace BattleScene.Scripts
@@ -42,6 +43,7 @@ namespace BattleScene.Scripts
         private Grid<GridObject> _enemyGrid;
         public InputType input;
         private static readonly System.Random Random = new System.Random();
+         public int counter=1;
 
         public void SetPlayerList(List<PlayerCharacter> playerCharacters, Grid<GridObject> playerGrid)
         {
@@ -64,7 +66,8 @@ namespace BattleScene.Scripts
         {
             _currentGrid = _playerGrid;
             _currentTurn = TurnType.Player;
-            OnTurnSwitched(_currentTurn.ToString());
+            counter++;
+            OnTurnSwitched(_currentTurn.ToString(),counter);
             SetTurn(_currentTurn,0, () =>
             {
                 if (!_gameOver)
@@ -78,7 +81,7 @@ namespace BattleScene.Scripts
         {
             _currentGrid = _enemyGrid;
             _currentTurn = TurnType.Enemy;
-            OnTurnSwitched(_currentTurn.ToString());
+            OnTurnSwitched(_currentTurn.ToString(),counter);
             SetTurn(_currentTurn,0, () =>
             {
                 if (!_gameOver)
@@ -314,22 +317,24 @@ namespace BattleScene.Scripts
 
         protected virtual void OnGameEnded(string winner)
         {
-            GameEnded?.Invoke(this, new GameStringArgs(winner));
+            GameEnded?.Invoke(this, new GameStringArgs(winner,counter));
         }
 
-        protected virtual void OnTurnSwitched(string turn)
+        protected virtual void OnTurnSwitched(string turn,int counter)
         {
-            TurnSwitched?.Invoke(this, new GameStringArgs(turn));
+            TurnSwitched?.Invoke(this, new GameStringArgs(turn,counter));
         }
     }
 
     public class GameStringArgs : EventArgs
     {
         public readonly string StringValue;
+        public readonly int Counter;
 
-        public GameStringArgs(string stringValue)
+        public GameStringArgs(string stringValue,int counter)
         {
             this.StringValue = stringValue;
+            this.Counter = counter;
         }
     }
     public class TileDirectionArgs : EventArgs
