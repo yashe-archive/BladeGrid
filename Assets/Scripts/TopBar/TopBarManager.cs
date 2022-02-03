@@ -101,7 +101,7 @@ namespace TopBar
 
         public IEnumerator PageLoader(string pageName)
         {
-            //animatorController.Play("CrossFadeBegin")
+            //animatorController.Play("CrossFadeBegin");
             animatorController.Play("TransitionBegin");
             yield return new WaitForSeconds(2f);
             SceneManager.LoadScene(pageName);
