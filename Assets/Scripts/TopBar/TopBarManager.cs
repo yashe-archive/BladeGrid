@@ -37,7 +37,7 @@ namespace TopBar
             FillList(topBarVariables);
             _mailButtonIcon = topBarVariables.mailButton.GetComponent<Image>();
             _achievementButtonImage = topBarVariables.hamburgerButton.GetComponent<Image>();
-           
+
             foreach (var keyValuePair in playerData)
             {
                 //Adding Player Data
@@ -48,12 +48,13 @@ namespace TopBar
                 topBarVariables.goldenShardAmount.text = keyValuePair.Value.GoldenShardsOwned.ToString();
                 topBarVariables.blueShardAmount.text = keyValuePair.Value.BlueShardsOwned.ToString();
                 topBarVariables.purpleShardAmount.text = keyValuePair.Value.PurpleShardsOwned.ToString();
-          
+
                 //Adding value to the progress bar
-          
-                SetupProgressBar(topBarVariables.playerProgress,keyValuePair.Value.PlayerLevelProgress,keyValuePair.Value.PlayerMaxLevelProgress);
-          
-                //Adding Listeners to buttons
+
+                SetupProgressBar(topBarVariables.playerProgress, keyValuePair.Value.PlayerLevelProgress,
+                    keyValuePair.Value.PlayerMaxLevelProgress);
+            }
+            //Adding Listeners to buttons
           
                 topBarVariables.heroesButton.onClick.AddListener(delegate
                 {
@@ -88,15 +89,16 @@ namespace TopBar
                 topBarVariables.mailButton.onClick.AddListener(delegate
                 {
                     StartCoroutine(PageLoader("MailPage"));
+                    ResetColor(topBarVariables);
                     ColorChange(_mailButtonIcon,null,topBarVariables);
                 });
                 topBarVariables.hamburgerButton.onClick.AddListener(delegate
                 {
                     StartCoroutine(PageLoader("AchievementScreen"));
+                    ResetColor(topBarVariables);
                     ColorChange(_achievementButtonImage,null,topBarVariables);
                 });
             }
-        }
 
         private IEnumerator PageLoader(string pageName)
         {
@@ -160,10 +162,13 @@ namespace TopBar
             slider.value = currentValue;
         }
         //Color Changing Function
-        private static void ColorChange(Image icon, TextMeshProUGUI text,TopBarVariables topBarVariables)
+        private static void ColorChange(Graphic icon, Graphic text,TopBarVariables topBarVariables)
         {
             icon.color = topBarVariables.colorToChange;
-            text.color = topBarVariables.colorToChange;
+            if (text != null)
+            {
+                text.color = topBarVariables.colorToChange;
+            }
         }
    
         //Resetting color function
@@ -173,6 +178,8 @@ namespace TopBar
             {
                 icon.color = topBarVariables.originalColor;
             }
+            _mailButtonIcon.color = topBarVariables.originalColor;
+            _achievementButtonImage.color = topBarVariables.originalColor;
 
             foreach (var buttonText in buttonTexts)
             {
