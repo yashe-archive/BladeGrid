@@ -1,0 +1,1368 @@
+fileFormatVersion: 2
+guid: aa759fdfaaff1458493542e331eb54a6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5512086430252269746
+    second: Flytrap-0
+  - first:
+      213: -2009206058893005810
+    second: Flytrap-1
+  - first:
+      213: 3714003760776828945
+    second: Flytrap-10
+  - first:
+      213: -6972626805140155443
+    second: Flytrap-11
+  - first:
+      213: -7076549740082849959
+    second: Flytrap-12
+  - first:
+      213: 6520532997807999245
+    second: Flytrap-13
+  - first:
+      213: -4353847747788145148
+    second: Flytrap-14
+  - first:
+      213: 9051790725941740161
+    second: Flytrap-15
+  - first:
+      213: 3762024586299021324
+    second: Flytrap-16
+  - first:
+      213: -8958939492891340889
+    second: Flytrap-17
+  - first:
+      213: -3233210392939709449
+    second: Flytrap-18
+  - first:
+      213: -707719360106210707
+    second: Flytrap-19
+  - first:
+      213: -9004435740160381164
+    second: Flytrap-2
+  - first:
+      213: 406092614708048516
+    second: Flytrap-20
+  - first:
+      213: -2674029260942653653
+    second: Flytrap-21
+  - first:
+      213: 3407127758738173385
+    second: Flytrap-22
+  - first:
+      213: -4577748331238477922
+    second: Flytrap-23
+  - first:
+      213: -5879244985817029041
+    second: Flytrap-24
+  - first:
+      213: -1597436965623520863
+    second: Flytrap-25
+  - first:
+      213: 5390917012557668517
+    second: Flytrap-26
+  - first:
+      213: 1426181938976772988
+    second: Flytrap-27
+  - first:
+      213: 434682121190766976
+    second: Flytrap-28
+  - first:
+      213: -1221884187011751912
+    second: Flytrap-29
+  - first:
+      213: 8020369402428398467
+    second: Flytrap-3
+  - first:
+      213: -1757452013026791564
+    second: Flytrap-30
+  - first:
+      213: 4269710855012581214
+    second: Flytrap-31
+  - first:
+      213: -6665366575551213677
+    second: Flytrap-32
+  - first:
+      213: -2533090131440415499
+    second: Flytrap-33
+  - first:
+      213: 2449491041623670941
+    second: Flytrap-34
+  - first:
+      213: 8148072765807842381
+    second: Flytrap-35
+  - first:
+      213: 3363066593503877158
+    second: Flytrap-36
+  - first:
+      213: 795310064499815691
+    second: Flytrap-37
+  - first:
+      213: 8539073154436279266
+    second: Flytrap-38
+  - first:
+      213: 4489131494434965455
+    second: Flytrap-39
+  - first:
+      213: -5632550327774030424
+    second: Flytrap-4
+  - first:
+      213: 3420878162053114810
+    second: Flytrap-40
+  - first:
+      213: 6111411657351041449
+    second: Flytrap-41
+  - first:
+      213: 1344837623181839384
+    second: Flytrap-42
+  - first:
+      213: 6629995580952444870
+    second: Flytrap-43
+  - first:
+      213: -4884791928440298408
+    second: Flytrap-44
+  - first:
+      213: 2277602139788832940
+    second: Flytrap-45
+  - first:
+      213: -2528968785813693771
+    second: Flytrap-46
+  - first:
+      213: -4645832520921387116
+    second: Flytrap-47
+  - first:
+      213: 4868719850058473738
+    second: Flytrap-48
+  - first:
+      213: -6862498485454541641
+    second: Flytrap-49
+  - first:
+      213: 2169194865424715276
+    second: Flytrap-5
+  - first:
+      213: 4179925441682706571
+    second: Flytrap-50
+  - first:
+      213: -3653146003304067093
+    second: Flytrap-51
+  - first:
+      213: 3857609142948283101
+    second: Flytrap-52
+  - first:
+      213: -8009742601082207417
+    second: Flytrap-6
+  - first:
+      213: -2359798750661816497
+    second: Flytrap-7
+  - first:
+      213: 8084946287107697705
+    second: Flytrap-8
+  - first:
+      213: -3197679575218740493
+    second: Flytrap-9
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Flytrap-0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1817
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b0007e676dde7c40800000000000000
+      internalID: 5512086430252269746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-1
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1585
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0cae131cbddd14e0800000000000000
+      internalID: -2009206058893005810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-10
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1353
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11851972ebaca8330800000000000000
+      internalID: 3714003760776828945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-11
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1121
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc311400dd04c3f90800000000000000
+      internalID: -6972626805140155443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-12
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 889
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9579afa218b0bcd90800000000000000
+      internalID: -7076549740082849959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-13
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 657
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d090f88d6369d7a50800000000000000
+      internalID: 6520532997807999245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-14
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 425
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ef3f28a860493c0800000000000000
+      internalID: -4353847747788145148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-15
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 193
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182cee0f4bb6e9d70800000000000000
+      internalID: 9051790725941740161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-16
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 1817
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0893aedd65653430800000000000000
+      internalID: 3762024586299021324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-17
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1817
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7af4ef96ff37ba380800000000000000
+      internalID: -8958939492891340889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-18
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 1817
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb3ab427445123d0800000000000000
+      internalID: -3233210392939709449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-19
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 1817
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ad33cddfcad26f0800000000000000
+      internalID: -707719360106210707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-2
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 1817
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41fa8e0e661d90380800000000000000
+      internalID: -9004435740160381164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-20
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 1817
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482359dd41bb2a500800000000000000
+      internalID: 406092614708048516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-21
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 1817
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2743860e80f3ead0800000000000000
+      internalID: -2674029260942653653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-22
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 1585
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd26f315ac884f20800000000000000
+      internalID: 3407127758738173385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-23
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 1353
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9fa46d85229870c0800000000000000
+      internalID: -4577748331238477922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-24
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 1121
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4621e0c5d9b86ea0800000000000000
+      internalID: -5879244985817029041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-25
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 889
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a1aee81b83c4d9e0800000000000000
+      internalID: -1597436965623520863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-26
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 657
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a02c1be57260da40800000000000000
+      internalID: 5390917012557668517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-27
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 425
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c73d9c1dae0dac310800000000000000
+      internalID: 1426181938976772988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-28
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 193
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089f9cf061d480600800000000000000
+      internalID: 434682121190766976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-29
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1585
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8106f744ecefa0fe0800000000000000
+      internalID: -1221884187011751912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-3
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 1585
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38b182f4a731e4f60800000000000000
+      internalID: 8020369402428398467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-30
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 1585
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f2ebd94b64c97e0800000000000000
+      internalID: -1757452013026791564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-31
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 1585
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f77a6966f014b30800000000000000
+      internalID: 4269710855012581214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-32
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 1585
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f02860a6cdf73a0800000000000000
+      internalID: -6665366575551213677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-33
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 1585
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fc427342f7a8dcd0800000000000000
+      internalID: -2533090131440415499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-34
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1353
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d900b78df175ef120800000000000000
+      internalID: 2449491041623670941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-35
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1121
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44d20a9205c31170800000000000000
+      internalID: 8148072765807842381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-36
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 889
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62818cd9f330cae20800000000000000
+      internalID: 3363066593503877158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-37
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 657
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05fdc83a42890b00800000000000000
+      internalID: 795310064499815691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-38
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 425
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ebaf31cac1e08670800000000000000
+      internalID: 8539073154436279266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-39
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 193
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc780db4f499c4e30800000000000000
+      internalID: 4489131494434965455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-4
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 1353
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a5d485c15925d1b0800000000000000
+      internalID: -5632550327774030424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-40
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 1353
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb21155096697f20800000000000000
+      internalID: 3420878162053114810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-41
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 1353
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a11790d58810d450800000000000000
+      internalID: 6111411657351041449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-42
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 1353
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c855a61b2d9a210800000000000000
+      internalID: 1344837623181839384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-43
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 1353
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf74198ad9720c50800000000000000
+      internalID: 6629995580952444870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-44
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 1121
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 854ee9f2f9bb53cb0800000000000000
+      internalID: -4884791928440298408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-45
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 889
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca078c1341bab9f10800000000000000
+      internalID: 2277602139788832940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-46
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 657
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ba1681d94c47ecd0800000000000000
+      internalID: -2528968785813693771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-47
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 425
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49fe588dfefa68fb0800000000000000
+      internalID: -4645832520921387116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-48
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 193
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a01e0a578ea219340800000000000000
+      internalID: 4868719850058473738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-49
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 1121
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc63de8cf183c0a0800000000000000
+      internalID: -6862498485454541641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-5
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 1121
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ecd3abc378a1e10800000000000000
+      internalID: 2169194865424715276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-50
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 1121
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b809d130b04120a30800000000000000
+      internalID: 4179925441682706571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-51
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 1121
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef4c60b01b6d4dc0800000000000000
+      internalID: -3653146003304067093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-52
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 889
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd24bb7b31bf88530800000000000000
+      internalID: 3857609142948283101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-6
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 657
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7438e20ba8da7d090800000000000000
+      internalID: -8009742601082207417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-7
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 425
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f446df98f404fd0800000000000000
+      internalID: -2359798750661816497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-8
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 193
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92cea2fefcf733070800000000000000
+      internalID: 8084946287107697705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flytrap-9
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 889
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f2a09d4e5f8f93d0800000000000000
+      internalID: -3197679575218740493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

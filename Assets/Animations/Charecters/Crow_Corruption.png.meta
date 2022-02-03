@@ -1,0 +1,1368 @@
+fileFormatVersion: 2
+guid: 6e88540e2e4d242ebb253612d09e43b9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1343369558154334381
+    second: Crow_Corruption-0
+  - first:
+      213: -909252905150402429
+    second: Crow_Corruption-1
+  - first:
+      213: -4630729648757561967
+    second: Crow_Corruption-10
+  - first:
+      213: -7923365994121548932
+    second: Crow_Corruption-11
+  - first:
+      213: 7111378541352070716
+    second: Crow_Corruption-12
+  - first:
+      213: 4708446433153472897
+    second: Crow_Corruption-13
+  - first:
+      213: -1253140700492766421
+    second: Crow_Corruption-14
+  - first:
+      213: -105775503547667744
+    second: Crow_Corruption-15
+  - first:
+      213: -5056191144411514422
+    second: Crow_Corruption-16
+  - first:
+      213: -4443224122604928317
+    second: Crow_Corruption-17
+  - first:
+      213: 700545762676189882
+    second: Crow_Corruption-18
+  - first:
+      213: -4905508809764625062
+    second: Crow_Corruption-19
+  - first:
+      213: 3269359004339814123
+    second: Crow_Corruption-2
+  - first:
+      213: -279842595908459528
+    second: Crow_Corruption-20
+  - first:
+      213: -8308951179886965068
+    second: Crow_Corruption-21
+  - first:
+      213: -5927963239542254084
+    second: Crow_Corruption-22
+  - first:
+      213: -5192875407208070350
+    second: Crow_Corruption-23
+  - first:
+      213: 2463379094392584135
+    second: Crow_Corruption-24
+  - first:
+      213: -7913216798497393257
+    second: Crow_Corruption-25
+  - first:
+      213: -4944563031539073947
+    second: Crow_Corruption-26
+  - first:
+      213: 3032224864774660491
+    second: Crow_Corruption-27
+  - first:
+      213: 5762409418071067257
+    second: Crow_Corruption-28
+  - first:
+      213: -5238004862353261180
+    second: Crow_Corruption-29
+  - first:
+      213: 580217504991420418
+    second: Crow_Corruption-3
+  - first:
+      213: -5472507925512065674
+    second: Crow_Corruption-30
+  - first:
+      213: 7754368903724683192
+    second: Crow_Corruption-31
+  - first:
+      213: 6305105626208407890
+    second: Crow_Corruption-32
+  - first:
+      213: -559314801353856191
+    second: Crow_Corruption-33
+  - first:
+      213: 3979712000481600132
+    second: Crow_Corruption-34
+  - first:
+      213: 876923012139268848
+    second: Crow_Corruption-35
+  - first:
+      213: -5697681409503479207
+    second: Crow_Corruption-36
+  - first:
+      213: 5077101681796172550
+    second: Crow_Corruption-37
+  - first:
+      213: -7271065886703285767
+    second: Crow_Corruption-38
+  - first:
+      213: -5045632530630906059
+    second: Crow_Corruption-39
+  - first:
+      213: -6261982493339597702
+    second: Crow_Corruption-4
+  - first:
+      213: -1767118323008709535
+    second: Crow_Corruption-40
+  - first:
+      213: 4939638867305537545
+    second: Crow_Corruption-41
+  - first:
+      213: 2603931316157147851
+    second: Crow_Corruption-42
+  - first:
+      213: -7142001335842906793
+    second: Crow_Corruption-43
+  - first:
+      213: -6716282035076643115
+    second: Crow_Corruption-44
+  - first:
+      213: -1382378035904619406
+    second: Crow_Corruption-45
+  - first:
+      213: 4155271682773132895
+    second: Crow_Corruption-46
+  - first:
+      213: 5970755248312696859
+    second: Crow_Corruption-47
+  - first:
+      213: 2338152224349825953
+    second: Crow_Corruption-48
+  - first:
+      213: -5152546766873102826
+    second: Crow_Corruption-49
+  - first:
+      213: -408171921941471034
+    second: Crow_Corruption-5
+  - first:
+      213: 6608146781747192482
+    second: Crow_Corruption-50
+  - first:
+      213: -849080989602386213
+    second: Crow_Corruption-51
+  - first:
+      213: 2483262669128062624
+    second: Crow_Corruption-52
+  - first:
+      213: -6014145046493046968
+    second: Crow_Corruption-6
+  - first:
+      213: -2693992766192358429
+    second: Crow_Corruption-7
+  - first:
+      213: -6451840746902529840
+    second: Crow_Corruption-8
+  - first:
+      213: -2195737735454956887
+    second: Crow_Corruption-9
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Crow_Corruption-0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1817
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da0dcd3ee7b94a210800000000000000
+      internalID: 1343369558154334381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-1
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1585
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380b489dc4fa163f0800000000000000
+      internalID: -909252905150402429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-10
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1353
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195afea4be75cbfb0800000000000000
+      internalID: -4630729648757561967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-11
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1121
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7ba9feab9c8a0290800000000000000
+      internalID: -7923365994121548932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-12
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 889
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e20ac0b11b0b260800000000000000
+      internalID: 7111378541352070716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-13
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 657
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1895114a513c75140800000000000000
+      internalID: 4708446433153472897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-14
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 425
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b236b8d1c23fb9ee0800000000000000
+      internalID: -1253140700492766421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-15
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 193
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea6a1d6db5388ef0800000000000000
+      internalID: -105775503547667744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-16
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 1817
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac930e861fcc4d9b0800000000000000
+      internalID: -5056191144411514422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-17
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1817
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c2cfa2a33f7652c0800000000000000
+      internalID: -4443224122604928317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-18
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 1817
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba2835d8a6d8b900800000000000000
+      internalID: 700545762676189882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-19
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 1817
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a552e6f5ab12cebb0800000000000000
+      internalID: -4905508809764625062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-2
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 1817
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee36e051b81f5d20800000000000000
+      internalID: 3269359004339814123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-20
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 1817
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f36ad544accd1cf0800000000000000
+      internalID: -279842595908459528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-21
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 1817
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be46c2bceca0bc80800000000000000
+      internalID: -8308951179886965068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-22
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 1585
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5928167d4abbda0800000000000000
+      internalID: -5927963239542254084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-23
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 1353
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 233408684533fe7b0800000000000000
+      internalID: -5192875407208070350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-24
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 1121
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c7b46c1c3eaf2220800000000000000
+      internalID: 2463379094392584135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-25
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 889
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 795b8ee6f3b9e2290800000000000000
+      internalID: -7913216798497393257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-26
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 657
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56cb597ce12616bb0800000000000000
+      internalID: -4944563031539073947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-27
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 425
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b812008f270a41a20800000000000000
+      internalID: 3032224864774660491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-28
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 193
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97acd7ec5d038ff40800000000000000
+      internalID: 5762409418071067257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-29
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1585
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d3aaf645ede47b0800000000000000
+      internalID: -5238004862353261180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-3
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 1585
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2002a752fb85d0800800000000000000
+      internalID: 580217504991420418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-30
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 1585
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67de75d490fbd04b0800000000000000
+      internalID: -5472507925512065674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-31
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 1585
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bf48dbfe6d0d9b60800000000000000
+      internalID: 7754368903724683192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-32
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 1585
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2511871492c308750800000000000000
+      internalID: 6305105626208407890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-33
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 1585
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b6fabc62aec38f0800000000000000
+      internalID: -559314801353856191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-34
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1353
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482a011aaf6ca3730800000000000000
+      internalID: 3979712000481600132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-35
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1121
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa3de955d47b2c00800000000000000
+      internalID: 876923012139268848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-36
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 889
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95ab23712f4cde0b0800000000000000
+      internalID: -5697681409503479207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-37
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 657
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60bcff7741d757640800000000000000
+      internalID: 5077101681796172550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-38
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 425
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f9079c891cf71b90800000000000000
+      internalID: -7271065886703285767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-39
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 193
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53fe69042ff4af9b0800000000000000
+      internalID: -5045632530630906059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-4
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 1353
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7447c68918f819a0800000000000000
+      internalID: -6261982493339597702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-40
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 1353
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c5bf07f3fe977e0800000000000000
+      internalID: -1767118323008709535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-41
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 1353
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 900a574e06f1d8440800000000000000
+      internalID: 4939638867305537545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-42
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 1353
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcaef0f5cb5032420800000000000000
+      internalID: 2603931316157147851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-43
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 1353
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75dd7bfff9382ec90800000000000000
+      internalID: -7142001335842906793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-44
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 1121
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d64befc219fac2a0800000000000000
+      internalID: -6716282035076643115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-45
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 889
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c5a90208ec0dce0800000000000000
+      internalID: -1382378035904619406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-46
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 657
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f56aee4749d7aa930800000000000000
+      internalID: 4155271682773132895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-47
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 425
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b104a7093426cd250800000000000000
+      internalID: 5970755248312696859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-48
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 193
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab292b5f09c27020800000000000000
+      internalID: 2338152224349825953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-49
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 1121
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616f0ffc30a7e78b0800000000000000
+      internalID: -5152546766873102826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-5
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 1121
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c0e361bcc1e55af0800000000000000
+      internalID: -408171921941471034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-50
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 1121
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a2aead8c7ad4bb50800000000000000
+      internalID: 6608146781747192482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-51
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 1121
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde663da6557734f0800000000000000
+      internalID: -849080989602386213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-52
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 889
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6dd5d9d32567220800000000000000
+      internalID: 2483262669128062624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-6
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 657
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8475b1cc1f6798ca0800000000000000
+      internalID: -6014145046493046968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-7
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 425
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ebe1af3ad30d9ad0800000000000000
+      internalID: -2693992766192358429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-8
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 193
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d8db7526057676a0800000000000000
+      internalID: -6451840746902529840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crow_Corruption-9
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 889
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a26942c92c2781e0800000000000000
+      internalID: -2195737735454956887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

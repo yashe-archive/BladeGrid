@@ -1,0 +1,20 @@
+version: 2
+tpsheetFileNames:
+- Assets/Animations/Charecters/Crow_Corruption.tpsheet
+- Assets/Animations/Charecters/FlyTrap.tpsheet
+- Assets/Animations/Charecters/Lana_Elanore.tpsheet
+- Assets/Animations/Charecters/Minor_Corruption.tpsheet
+- Assets/codeandweb.com/Example/SpriteSheet/sprites.tpsheet
+textureFileNames:
+- Assets/Animations/Charecters/Crow_Corruption.png
+- Assets/Animations/Charecters/FlyTrap.png
+- Assets/Animations/Charecters/Lana_Elanore.png
+- Assets/Animations/Charecters/Minor_Corruption.png
+- Assets/codeandweb.com/Example/SpriteSheet/sprites.png
+normalmapFileNames:
+- 
+- 
+- 
+- 
+- Assets/codeandweb.com/Example/SpriteSheet/sprites_n.png
+enableDebugOutput: 0
