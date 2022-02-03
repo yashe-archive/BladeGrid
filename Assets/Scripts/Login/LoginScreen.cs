@@ -80,8 +80,10 @@ namespace Login {
         {
             var animatorController = sceneTransitionPrefab.GetComponent<Animator>();
             yield return new WaitForSeconds(2f);
+            //animatorController.Play("CrossFadeBegin);
             animatorController.Play("TransitionBegin");
             yield return new WaitForSeconds(2f);
+            //animatorController.Play("CrossFadeEnd");
             SceneManager.LoadScene("HomeScreen");
         }
         
