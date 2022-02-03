@@ -4,8 +4,6 @@ namespace SceneTransition
 {
     public class SceneTransition : MonoBehaviour
     {
-        // Start is called before the first frame update
-        private Animator _animator;
         private void Awake()
         {
             var transitionInstances = FindObjectsOfType<SceneTransition>();
@@ -17,8 +15,6 @@ namespace SceneTransition
                 }
             }
             DontDestroyOnLoad(gameObject);
-            
         }
-        
     }
 }
