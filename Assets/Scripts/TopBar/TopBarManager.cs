@@ -14,7 +14,6 @@ namespace TopBar
         private Image _achievementButtonImage;
         public List<Image> buttonIcons;
         public List<TextMeshProUGUI> buttonTexts;
-        private TopBarManager _topBarManagerInstance;
         public Canvas sceneTransitionPrefab;
         public Animator animatorController;
         private void Awake()
@@ -99,7 +98,7 @@ namespace TopBar
             }
         }
 
-        public IEnumerator PageLoader(string pageName)
+        private IEnumerator PageLoader(string pageName)
         {
             //animatorController.Play("CrossFadeBegin");
             animatorController.Play("TransitionBegin");
