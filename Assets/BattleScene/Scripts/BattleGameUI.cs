@@ -6,6 +6,7 @@ public class BattleGameUI : MonoBehaviour
 {
     public TMP_Text gameOverText;
     public TMP_Text turnText;
+    public GameObject resultPopupPrefab;
     private int _counter;
     
     private void Start()
@@ -23,6 +24,7 @@ public class BattleGameUI : MonoBehaviour
     private void InstanceOnGameEnded(object sender, GameStringArgs e)
     {
         gameOverText.gameObject.SetActive(true);
-        gameOverText.text += "\n" + e.StringValue + " Wins";
+        resultPopupPrefab.SetActive(true);
+        gameOverText.text =   $"{e.StringValue} Wins in Round: {e.Counter}";
     }
 }

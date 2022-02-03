@@ -55,8 +55,11 @@ namespace TopBar
                     keyValuePair.Value.PlayerMaxLevelProgress);
             }
             //Adding Listeners to buttons
-          
-                topBarVariables.heroesButton.onClick.AddListener(delegate
+            topBarVariables.playButton.onClick.AddListener(delegate
+            {
+                StartCoroutine(PageLoader("BattleScene"));
+            });
+            topBarVariables.heroesButton.onClick.AddListener(delegate
                 {
                     StartCoroutine(PageLoader("HeroesPage"));
                     ResetColor(topBarVariables);
@@ -108,6 +111,10 @@ namespace TopBar
             SceneManager.LoadScene(pageName);
             //animatorController.Play("CrossFadeEnd");
             animatorController.Play("TransitionEnd");
+            if (pageName == "BattleScene")
+            {
+                this.gameObject.SetActive(false);
+            }
         }
 
 
