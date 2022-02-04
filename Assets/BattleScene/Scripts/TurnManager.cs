@@ -2,8 +2,6 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.Serialization;
-using Random = UnityEngine.Random;
 
 namespace BattleScene.Scripts
 {
@@ -23,6 +21,7 @@ namespace BattleScene.Scripts
     public class TurnManager : MonoBehaviour
     {
         public static TurnManager Instance;
+        private static readonly System.Random Random = new System.Random();
         public event EventHandler<TileDirectionArgs> TileSelectionChanged;
         public event EventHandler<GameStringArgs> GameEnded;
         public event EventHandler<GameStringArgs> TurnSwitched;
@@ -41,9 +40,9 @@ namespace BattleScene.Scripts
 
         private Grid<GridObject> _playerGrid;
         private Grid<GridObject> _enemyGrid;
-        public InputType input;
-        private static readonly System.Random Random = new System.Random();
-         public int counter=1;
+        
+        private InputType _input;
+        private int _counter = 1;
 
         public void SetPlayerList(List<PlayerCharacter> playerCharacters, Grid<GridObject> playerGrid)
         {
@@ -66,8 +65,8 @@ namespace BattleScene.Scripts
         {
             _currentGrid = _playerGrid;
             _currentTurn = TurnType.Player;
-            counter++;
-            OnTurnSwitched(_currentTurn.ToString(),counter);
+            _counter++;
+            OnTurnSwitched(_currentTurn.ToString(),_counter);
             SetTurn(_currentTurn,0, () =>
             {
                 if (!_gameOver)
@@ -81,7 +80,7 @@ namespace BattleScene.Scripts
         {
             _currentGrid = _enemyGrid;
             _currentTurn = TurnType.Enemy;
-            OnTurnSwitched(_currentTurn.ToString(),counter);
+            OnTurnSwitched(_currentTurn.ToString(),_counter);
             SetTurn(_currentTurn,0, () =>
             {
                 if (!_gameOver)
@@ -110,6 +109,11 @@ namespace BattleScene.Scripts
                 _currentPlayer = player;
                 player.SetSelectedState();
                 _selectInput = true;
+                if (turnType == TurnType.Player)
+                {
+                    MoveFunction();
+                    _input = InputType.Move;
+                }
                 StartCoroutine(WaitForPlayerInput(() =>
                 {
                     player.SetNormalState();
@@ -132,11 +136,8 @@ namespace BattleScene.Scripts
                     if (Input.GetKeyDown(KeyCode.Q))
                     {
                         //Attack
+                        _input = InputType.Attack;
                         AttackFunction();
-                    }
-                    else if (Input.GetKeyDown(KeyCode.W))
-                    {
-                        MoveFunction();
                     }
                 }
                 else
@@ -147,7 +148,7 @@ namespace BattleScene.Scripts
 
             if (_mouseSelectionActive && Input.GetMouseButtonDown(0))
             {
-                switch (input)
+                switch (_input)
                 {
                     case InputType.Attack:
                         AttackEnemy(Mouse3D.GetMouseWorldPosition());
@@ -161,7 +162,6 @@ namespace BattleScene.Scripts
 
         public void MoveFunction()
         {
-            input = InputType.Move;
             var moveAction = new MoveAction(_currentGrid, _currentPlayer);
             var allMovableTilePos = new List<Vector3>();
             moveAction.BeginMoveAction(out allMovableTilePos,() =>
@@ -188,6 +188,7 @@ namespace BattleScene.Scripts
 
         private void MoveCharacterToTile(Vector3 position)
         {
+            _selectInput = false;
             _mouseSelectionActive = false;
             var moveAction = new MoveAction(_currentGrid, _currentPlayer);
             
@@ -206,7 +207,8 @@ namespace BattleScene.Scripts
 
         public void AttackFunction()
         {
-            input = InputType.Attack;
+            OnTileSelectionChanged(new List<Vector3>());
+            _selectInput = false;
             _attackingGrid = _currentTurn switch
             {
                 TurnType.Player => _enemyGrid,
@@ -225,7 +227,7 @@ namespace BattleScene.Scripts
                         break;
                     case TurnType.Enemy:
                     {
-                        int index = Random.Next(allAttackableTilePos.Count);
+                        var index = Random.Next(allAttackableTilePos.Count);
                         var attackTilePos = allAttackableTilePos[index];
                         StartCoroutine(WaitForAnimationToFinish(() =>
                         {
@@ -274,7 +276,6 @@ namespace BattleScene.Scripts
                                 _currentPlayer.GetOriginValue().y),
                             () =>
                             {
-                                
                             });
                         OnTileSelectionChanged(new List<Vector3>());
                         _inputReceived = true;
@@ -288,10 +289,12 @@ namespace BattleScene.Scripts
             var randomProbability = UnityEngine.Random.Range(0f, 1f);
             if (randomProbability <= 0.5f)
             {
+                _input = InputType.Move;
                 MoveFunction();
             }
             else
             {
+                _input = InputType.Attack;
                 AttackFunction();
             }
         }
@@ -304,9 +307,8 @@ namespace BattleScene.Scripts
         private IEnumerator WaitForPlayerInput(Action callback)
         {
             yield return new WaitUntil(() => _inputReceived);
-            _selectInput = false;
             _inputReceived = false;
-            input = InputType.None;
+            _input = InputType.None;
             callback();
         }
         
@@ -317,7 +319,7 @@ namespace BattleScene.Scripts
 
         protected virtual void OnGameEnded(string winner)
         {
-            GameEnded?.Invoke(this, new GameStringArgs(winner,counter));
+            GameEnded?.Invoke(this, new GameStringArgs(winner,_counter));
         }
 
         protected virtual void OnTurnSwitched(string turn,int counter)

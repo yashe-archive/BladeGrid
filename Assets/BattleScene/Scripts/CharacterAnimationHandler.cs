@@ -20,7 +20,7 @@ public class CharacterAnimationHandler : MonoBehaviour
             case AnimationType.Move:
                 chrAnimator.Play("MoveClip");
                 moveCharacterTo = AnimatorHandler.Instance.MoveCharacterTo(transform1, transform1.position, toPosition,
-                    0.5f, moveCurve, offsetMultiplier,
+                    0.1f, moveCurve, offsetMultiplier,
                     callback);
                 StartCoroutine(moveCharacterTo);
                 PlayAnimation(AnimationType.Idle, new Vector3(), () => { });

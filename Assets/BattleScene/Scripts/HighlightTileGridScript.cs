@@ -9,7 +9,7 @@ public class HighlightTileGridScript : MonoBehaviour
     public Transform prefab;
     private List<Transform> tileList = new List<Transform>();
 
-    public void Start()
+    public void Awake()
     {
         TurnManager.Instance.TileSelectionChanged += OnSelectionChanged;
     }
