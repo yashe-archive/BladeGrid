@@ -22,7 +22,7 @@ namespace BattleScene.Scripts
             _playerGrid = new Grid<GridObject>(4, 4, 15f, Vector3.zero,
                 (Grid<GridObject> g, int x, int y) => new GridObject(g, x, y),showDebugGrid);;
             
-            _enemyGrid = new Grid<GridObject>(4, 4, 15f, Vector3.right * 100f, 
+            _enemyGrid = new Grid<GridObject>(4, 4, 15f, Vector3.right * 75f, 
                 (Grid<GridObject> g, int x, int y) => new GridObject(g,x,y),showDebugGrid);
             
             _playerTypeScriptableObject = playerTypeScriptableObjects[0];
