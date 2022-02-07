@@ -101,6 +101,11 @@ namespace TopBar
                     ResetColor(topBarVariables);
                     ColorChange(_achievementButtonImage,null,topBarVariables);
                 });
+                topBarVariables.userProfileButton.onClick.AddListener(delegate
+                {
+                    ResetColor(topBarVariables);
+                    StartCoroutine(PageLoader("SettingsScene"));
+                });
             }
 
         private IEnumerator PageLoader(string pageName)
