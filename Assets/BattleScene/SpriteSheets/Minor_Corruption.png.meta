@@ -1,0 +1,1320 @@
+fileFormatVersion: 2
+guid: 85e5dfbc03bb02c4ea45a75c184b61e6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3288718002434863538
+    second: Minor_Corruption_0
+  - first:
+      213: 7069721511172809935
+    second: Minor_Corruption_1
+  - first:
+      213: -1513244818686889737
+    second: Minor_Corruption_2
+  - first:
+      213: 8629198168407531383
+    second: Minor_Corruption_3
+  - first:
+      213: 4115532387719676932
+    second: Minor_Corruption_4
+  - first:
+      213: 8462495177553715477
+    second: Minor_Corruption_5
+  - first:
+      213: -6300344588991089326
+    second: Minor_Corruption_6
+  - first:
+      213: 5049316152992483527
+    second: Minor_Corruption_7
+  - first:
+      213: -3105504691651893916
+    second: Minor_Corruption_8
+  - first:
+      213: 2162230133809069282
+    second: Minor_Corruption_9
+  - first:
+      213: -3315772482082249314
+    second: Minor_Corruption_10
+  - first:
+      213: -8543937030212763605
+    second: Minor_Corruption_11
+  - first:
+      213: 6860902471493080385
+    second: Minor_Corruption_12
+  - first:
+      213: -4293166203304992417
+    second: Minor_Corruption_13
+  - first:
+      213: 3186005951912692551
+    second: Minor_Corruption_14
+  - first:
+      213: 2303839333574515911
+    second: Minor_Corruption_15
+  - first:
+      213: -5170995611021282203
+    second: Minor_Corruption_16
+  - first:
+      213: 8993453886050999832
+    second: Minor_Corruption_17
+  - first:
+      213: 2822041028799747297
+    second: Minor_Corruption_18
+  - first:
+      213: -3865894425634894360
+    second: Minor_Corruption_19
+  - first:
+      213: 9178209664971018888
+    second: Minor_Corruption_20
+  - first:
+      213: 8494652946548886999
+    second: Minor_Corruption_21
+  - first:
+      213: -7148540475187413257
+    second: Minor_Corruption_22
+  - first:
+      213: -8084467385624963614
+    second: Minor_Corruption_23
+  - first:
+      213: 2418429363296123087
+    second: Minor_Corruption_24
+  - first:
+      213: 4237558547811850663
+    second: Minor_Corruption_25
+  - first:
+      213: 4822760241839134194
+    second: Minor_Corruption_26
+  - first:
+      213: 4632947871958340661
+    second: Minor_Corruption_27
+  - first:
+      213: -5459591694045040101
+    second: Minor_Corruption_28
+  - first:
+      213: -4033269348503918559
+    second: Minor_Corruption_29
+  - first:
+      213: 2079670746396865944
+    second: Minor_Corruption_30
+  - first:
+      213: -2856860183003442195
+    second: Minor_Corruption_31
+  - first:
+      213: -2942505102008556195
+    second: Minor_Corruption_32
+  - first:
+      213: -7479175487846882444
+    second: Minor_Corruption_33
+  - first:
+      213: -711396492164884932
+    second: Minor_Corruption_34
+  - first:
+      213: 3926539388099338271
+    second: Minor_Corruption_35
+  - first:
+      213: 5105881996172055260
+    second: Minor_Corruption_36
+  - first:
+      213: -282459365432819324
+    second: Minor_Corruption_37
+  - first:
+      213: -810784744241334024
+    second: Minor_Corruption_38
+  - first:
+      213: -7424770518817688619
+    second: Minor_Corruption_39
+  - first:
+      213: -4667894821759576647
+    second: Minor_Corruption_40
+  - first:
+      213: 42899343480264210
+    second: Minor_Corruption_41
+  - first:
+      213: -529492319506427778
+    second: Minor_Corruption_42
+  - first:
+      213: 7655778311775859922
+    second: Minor_Corruption_43
+  - first:
+      213: 787784881578224737
+    second: Minor_Corruption_44
+  - first:
+      213: 146649855807813024
+    second: Minor_Corruption_45
+  - first:
+      213: 6597695015375561131
+    second: Minor_Corruption_46
+  - first:
+      213: 760772804885913874
+    second: Minor_Corruption_47
+  - first:
+      213: -2461944584400370494
+    second: Minor_Corruption_48
+  - first:
+      213: -8390528733448178151
+    second: Minor_Corruption_49
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Minor_Corruption_0
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1595
+        width: 188
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4e0072b6602c52d0800000000000000
+      internalID: -3288718002434863538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_1
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 1603
+        width: 208
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc4a466e142bc1260800000000000000
+      internalID: 7069721511172809935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_2
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 1603
+        width: 215
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f0b7fbdadfdffae0800000000000000
+      internalID: -1513244818686889737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_3
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 1606
+        width: 205
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77fd164c30211c770800000000000000
+      internalID: 8629198168407531383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_4
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 1603
+        width: 203
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40485afc6ee4d1930800000000000000
+      internalID: 4115532387719676932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_5
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 1578
+        width: 196
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 511ab8b1782d07570800000000000000
+      internalID: 8462495177553715477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_6
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 1586
+        width: 195
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 255b1aa1afda098a0800000000000000
+      internalID: -6300344588991089326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_7
+      rect:
+        serializedVersion: 2
+        x: 1818
+        y: 1590
+        width: 208
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c842c9e946c21640800000000000000
+      internalID: 5049316152992483527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_8
+      rect:
+        serializedVersion: 2
+        x: 2074
+        y: 1586
+        width: 208
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 465a7c5cfe707e4d0800000000000000
+      internalID: -3105504691651893916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_9
+      rect:
+        serializedVersion: 2
+        x: 2329
+        y: 1595
+        width: 200
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ecb558c9d8c10e10800000000000000
+      internalID: 2162230133809069282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_10
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 1346
+        width: 211
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e95e879ce720cf1d0800000000000000
+      internalID: -3315772482082249314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_11
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1338
+        width: 128
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b20ccdae986dd6980800000000000000
+      internalID: -8543937030212763605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_12
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 1418
+        width: 148
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 145d1fb7272d63f50800000000000000
+      internalID: 6860902471493080385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_13
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 1338
+        width: 76
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f512b42951c9b64c0800000000000000
+      internalID: -4293166203304992417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_14
+      rect:
+        serializedVersion: 2
+        x: 2430
+        y: 1406
+        width: 96
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74b49087887f63c20800000000000000
+      internalID: 3186005951912692551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_15
+      rect:
+        serializedVersion: 2
+        x: 2594
+        y: 1409
+        width: 151
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cc1849eaa1e8ff10800000000000000
+      internalID: 2303839333574515911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_16
+      rect:
+        serializedVersion: 2
+        x: 2834
+        y: 1362
+        width: 149
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 564f8fd83eeec38b0800000000000000
+      internalID: -5170995611021282203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_17
+      rect:
+        serializedVersion: 2
+        x: 3074
+        y: 1349
+        width: 172
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81e1de5f8aa2fcc70800000000000000
+      internalID: 8993453886050999832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_18
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 1286
+        width: 52
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e4df272d57e92720800000000000000
+      internalID: 2822041028799747297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_19
+      rect:
+        serializedVersion: 2
+        x: 2190
+        y: 1330
+        width: 79
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ed8ed49085995ac0800000000000000
+      internalID: -3865894425634894360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_20
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 1278
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88297a2ef0d8f5f70800000000000000
+      internalID: 9178209664971018888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_21
+      rect:
+        serializedVersion: 2
+        x: 1913
+        y: 1278
+        width: 30
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dd854929d113e570800000000000000
+      internalID: 8494652946548886999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_22
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1086
+        width: 205
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7feb3f9ff484bcc90800000000000000
+      internalID: -7148540475187413257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_23
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 1089
+        width: 197
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e5d7910fb33ecf80800000000000000
+      internalID: -8084467385624963614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_24
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 1102
+        width: 223
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc8b3a941bcff8120800000000000000
+      internalID: 2418429363296123087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_25
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 1094
+        width: 175
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a9de353c05deca30800000000000000
+      internalID: 4237558547811850663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_26
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 1106
+        width: 203
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f5d2bb43e2ede240800000000000000
+      internalID: 4822760241839134194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_27
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 1094
+        width: 236
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5349afa0b898b4040800000000000000
+      internalID: 4632947871958340661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_28
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 1086
+        width: 236
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b12b5c9c742ab34b0800000000000000
+      internalID: -5459591694045040101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_29
+      rect:
+        serializedVersion: 2
+        x: 1809
+        y: 1089
+        width: 200
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 128e3fe85e2f608c0800000000000000
+      internalID: -4033269348503918559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_30
+      rect:
+        serializedVersion: 2
+        x: 2074
+        y: 1078
+        width: 192
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 895b1c876897cdc10800000000000000
+      internalID: 2079670746396865944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_31
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 829
+        width: 205
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de35f13ccc46a58d0800000000000000
+      internalID: -2856860183003442195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_32
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 834
+        width: 197
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d556105233f1a27d0800000000000000
+      internalID: -2942505102008556195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_33
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 846
+        width: 223
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 473e31a2581a43890800000000000000
+      internalID: -7479175487846882444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_34
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 838
+        width: 175
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c369d06d8ac9026f0800000000000000
+      internalID: -711396492164884932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_35
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 851
+        width: 203
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f10ad3015cedd7630800000000000000
+      internalID: 3926539388099338271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_36
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 838
+        width: 236
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd2d5e69f9cbbd640800000000000000
+      internalID: 5105881996172055260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_37
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 829
+        width: 236
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48105e324b0841cf0800000000000000
+      internalID: -282459365432819324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_38
+      rect:
+        serializedVersion: 2
+        x: 1809
+        y: 834
+        width: 200
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f8703222938fb4f0800000000000000
+      internalID: -810784744241334024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_39
+      rect:
+        serializedVersion: 2
+        x: 2074
+        y: 821
+        width: 192
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d3341f1d8ae5f890800000000000000
+      internalID: -7424770518817688619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_40
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 586
+        width: 191
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b59224246e483fb0800000000000000
+      internalID: -4667894821759576647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_41
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 594
+        width: 199
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2161d31c9b8689000800000000000000
+      internalID: 42899343480264210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_42
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 594
+        width: 208
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7095807a8dd6a8f0800000000000000
+      internalID: -529492319506427778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_43
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 326
+        width: 163
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d43a8000d9ce3a60800000000000000
+      internalID: 7655778311775859922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_44
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 342
+        width: 85
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16ca4e90d26ceea00800000000000000
+      internalID: 787784881578224737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_45
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 366
+        width: 109
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a579c15441090200800000000000000
+      internalID: 146649855807813024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_46
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 345
+        width: 52
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba163df09a8bf8b50800000000000000
+      internalID: 6597695015375561131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_47
+      rect:
+        serializedVersion: 2
+        x: 1645
+        y: 362
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 211a006d5dece8a00800000000000000
+      internalID: 760772804885913874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_48
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 314
+        width: 52
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c48e16c17a65ddd0800000000000000
+      internalID: -2461944584400370494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minor_Corruption_49
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 58
+        width: 30
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 916fc15629ade8b80800000000000000
+      internalID: -8390528733448178151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
