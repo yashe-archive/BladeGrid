@@ -7,15 +7,19 @@ public class Mouse3D : MonoBehaviour {
 
     [SerializeField] private LayerMask mouseColliderLayerMask;
 
-    private void Awake() {
+    private void Awake()
+    {
         Instance = this;
     }
 
-    private void Update() {
-        var ray = Camera.main.ScreenPointToRay(Input.mousePosition);
-        if (Physics.Raycast(ray, out RaycastHit raycastHit, 999f, mouseColliderLayerMask)) {
-            transform.position = raycastHit.point;
-        }
+    private void Update()
+    {
+        //For Debug
+        // var ray = Camera.main.ScreenPointToRay(Input.mousePosition);
+        // if (Physics.Raycast(ray, out RaycastHit raycastHit, 999f, mouseColliderLayerMask))
+        // {
+        //     transform.position = raycastHit.point;
+        // }
     }
 
     public static Vector3 GetMouseWorldPosition() => Instance.GetMouseWorldPosition_Instance();

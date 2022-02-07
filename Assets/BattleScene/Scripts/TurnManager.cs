@@ -21,6 +21,7 @@ namespace BattleScene.Scripts
     public class TurnManager : MonoBehaviour
     {
         public static TurnManager Instance;
+        
         private static readonly System.Random Random = new System.Random();
         public event EventHandler<TileDirectionArgs> TileSelectionChanged;
         public event EventHandler<GameStringArgs> GameEnded;
@@ -28,8 +29,9 @@ namespace BattleScene.Scripts
         
         private List<PlayerCharacter> _playerControlledCharacters = new List<PlayerCharacter>();
         private List<PlayerCharacter> _enemyControlledCharacters = new List<PlayerCharacter>();
+        
+        private bool _mainInputReceived;
         private bool _selectInput;
-        private bool _inputReceived;
         private bool _mouseSelectionActive;
         private bool _gameOver;
         
@@ -42,7 +44,7 @@ namespace BattleScene.Scripts
         private Grid<GridObject> _enemyGrid;
         
         private InputType _input;
-        private int _counter = 1;
+        private int _roundCounter = 1;
 
         public void SetPlayerList(List<PlayerCharacter> playerCharacters, Grid<GridObject> playerGrid)
         {
@@ -65,8 +67,8 @@ namespace BattleScene.Scripts
         {
             _currentGrid = _playerGrid;
             _currentTurn = TurnType.Player;
-            _counter++;
-            OnTurnSwitched(_currentTurn.ToString(),_counter);
+            _roundCounter++;
+            OnTurnSwitched(_currentTurn.ToString(),_roundCounter);
             SetTurn(_currentTurn,0, () =>
             {
                 if (!_gameOver)
@@ -80,7 +82,7 @@ namespace BattleScene.Scripts
         {
             _currentGrid = _enemyGrid;
             _currentTurn = TurnType.Enemy;
-            OnTurnSwitched(_currentTurn.ToString(),_counter);
+            OnTurnSwitched(_currentTurn.ToString(),_roundCounter);
             SetTurn(_currentTurn,0, () =>
             {
                 if (!_gameOver)
@@ -200,7 +202,7 @@ namespace BattleScene.Scripts
                 //     {
                         OnTileSelectionChanged(new List<Vector3>());
             
-                        _inputReceived = true;
+                        _mainInputReceived = true;
                     // });
             });
         }
@@ -216,10 +218,10 @@ namespace BattleScene.Scripts
                 _ => _attackingGrid
             };
             var attackAction = new AttackAction(_attackingGrid, _currentPlayer);
-            var allAttackableTilePos = new List<Vector3>();
-            attackAction.BeginAttackAction(out allAttackableTilePos, () =>
+            var allActiveTilePos = new List<Vector3>();
+            attackAction.BeginAttackAction(out allActiveTilePos, () =>
             {
-                OnTileSelectionChanged(allAttackableTilePos);
+                OnTileSelectionChanged(allActiveTilePos);
                 switch (_currentTurn)
                 {
                     case TurnType.Player:
@@ -227,8 +229,8 @@ namespace BattleScene.Scripts
                         break;
                     case TurnType.Enemy:
                     {
-                        var index = Random.Next(allAttackableTilePos.Count);
-                        var attackTilePos = allAttackableTilePos[index];
+                        var index = Random.Next(allActiveTilePos.Count);
+                        var attackTilePos = allActiveTilePos[index];
                         StartCoroutine(WaitForAnimationToFinish(() =>
                         {
                             AttackEnemy(attackTilePos);
@@ -258,6 +260,7 @@ namespace BattleScene.Scripts
                 currentPlayerAnimator.PlayAnimation(AnimationType.Attack, enemyPos,
                     () =>
                     {
+                        //Destroy the enemy game object id HP = 0 
                         if (enemyDestroyed)
                         {
                             var temp = _attackingGrid.GetGridObject(enemyCoord.x, enemyCoord.y).GetPlacedObject();
@@ -265,12 +268,14 @@ namespace BattleScene.Scripts
                             attackAction.RemoveCharacterFromGrid(enemyCoord);
                             Destroy(temp.gameObject);
                         }
-                    
+                        
+                        //Check Game Over
                         if (!attackAction.CheckIfCharactersRemaining())
                         {
                             _gameOver = true;
                             OnGameEnded(_currentTurn.ToString());
                         }
+                        //Play Attack Aniamtion
                         currentPlayerAnimator.PlayAnimation(AnimationType.Move,
                             _currentGrid.GetWorldPosition(_currentPlayer.GetOriginValue().x,
                                 _currentPlayer.GetOriginValue().y),
@@ -278,7 +283,7 @@ namespace BattleScene.Scripts
                             {
                             });
                         OnTileSelectionChanged(new List<Vector3>());
-                        _inputReceived = true;
+                        _mainInputReceived = true;
                     });
             } );
         }
@@ -304,10 +309,11 @@ namespace BattleScene.Scripts
             yield return new WaitForSeconds(2f);
             callback();
         }
+        
         private IEnumerator WaitForPlayerInput(Action callback)
         {
-            yield return new WaitUntil(() => _inputReceived);
-            _inputReceived = false;
+            yield return new WaitUntil(() => _mainInputReceived);
+            _mainInputReceived = false;
             _input = InputType.None;
             callback();
         }
@@ -319,7 +325,7 @@ namespace BattleScene.Scripts
 
         protected virtual void OnGameEnded(string winner)
         {
-            GameEnded?.Invoke(this, new GameStringArgs(winner,_counter));
+            GameEnded?.Invoke(this, new GameStringArgs(winner,_roundCounter));
         }
 
         protected virtual void OnTurnSwitched(string turn,int counter)
@@ -330,13 +336,13 @@ namespace BattleScene.Scripts
 
     public class GameStringArgs : EventArgs
     {
-        public readonly string StringValue;
-        public readonly int Counter;
+        public readonly string stringValue;
+        public readonly int counter;
 
         public GameStringArgs(string stringValue,int counter)
         {
-            this.StringValue = stringValue;
-            this.Counter = counter;
+            this.stringValue = stringValue;
+            this.counter = counter;
         }
     }
     public class TileDirectionArgs : EventArgs
