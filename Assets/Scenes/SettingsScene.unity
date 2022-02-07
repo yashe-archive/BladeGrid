@@ -5316,6 +5316,7 @@ MonoBehaviour:
   accountName: {fileID: 149821531}
   accountId: {fileID: 1744968658}
   copyToClipBoard: {fileID: 786986327}
+  logOutButton: {fileID: 1523618245}
 --- !u!1 &1717255300
 GameObject:
   m_ObjectHideFlags: 0

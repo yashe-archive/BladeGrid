@@ -14,6 +14,7 @@ namespace Login {
         public Button connect;
         public TextMeshProUGUI text;
         public Canvas sceneTransitionPrefab;
+        public Button quitButton;
 
         // Start is called before the first frame update
         private void Start()
@@ -38,6 +39,8 @@ namespace Login {
             //Connect button user click
             connect.onClick.RemoveAllListeners();
             connect.onClick.AddListener(AttemptToConnectToServer);
+            quitButton.onClick.RemoveAllListeners();
+            quitButton.onClick.AddListener(QuitButtonListener);
         }
 
         private void AttemptToConnectToServer()
@@ -48,6 +51,12 @@ namespace Login {
             text.text = "Connecting you to " + serverName + " " + serverId;
             //Move to next Screen
             StartCoroutine(SceneSwitch());
+        }
+
+        public void QuitButtonListener()
+        {
+            Debug.Log("Quitting Application");
+            Application.Quit(0);
         }
 
         private void PopulateAvailableServers(IDictionary<string, string> serverLocationsList)
