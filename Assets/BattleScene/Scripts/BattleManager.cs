@@ -11,7 +11,7 @@ namespace BattleScene.Scripts
         private Grid<GridObject> _enemyGrid;
         public bool showDebugGrid = true;
         
-        [SerializeField] private List<PlayerTypeScriptableObject> playerTypeScriptableObjects;
+        public List<PlayerTypeScriptableObject> playerTypeScriptableObjects;
         private PlayerTypeScriptableObject _playerTypeScriptableObject;
 
         private List<PlayerCharacter> _playerControlledCharacters;
@@ -25,6 +25,7 @@ namespace BattleScene.Scripts
             _enemyGrid = new Grid<GridObject>(4, 4, 15f, Vector3.right * 75f, 
                 (Grid<GridObject> g, int x, int y) => new GridObject(g,x,y),showDebugGrid);
             
+            //TODO: Change to Prefab Selection
             _playerTypeScriptableObject = playerTypeScriptableObjects[0];
             
             TestSpawning();
