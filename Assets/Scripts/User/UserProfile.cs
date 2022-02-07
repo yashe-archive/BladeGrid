@@ -1,4 +1,5 @@
-﻿using TMPro;
+﻿using System.Collections;
+using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -22,16 +23,29 @@ namespace User {
     
         public TextMeshProUGUI accountName;
         public TextMeshProUGUI accountId;
+
+        [Header("Scene Transition Reference")] 
+        private GameObject _sceneTransitionReference;
+        private Animator _sceneTransitionAnimator;
+
+        [Header("Button Manager")]
         public Button copyToClipBoard;
+        public Button logOutButton;
     
     
         private void Start()
         {
+            _sceneTransitionReference = FindObjectOfType<SceneTransition.SceneTransition>().gameObject;
+            _sceneTransitionAnimator = _sceneTransitionReference.GetComponent<Animator>();
             Debug.LogError(SceneManager.GetActiveScene().name);
             if (SceneManager.GetActiveScene().name == "SettingsScene")
             {
                 SetupSettingsScreen();
             }
+            logOutButton.onClick.AddListener(delegate
+            {
+                StartCoroutine(LogOutButtonListener());
+            });
         }
 
         private void SetupSettingsScreen()
@@ -50,6 +64,15 @@ namespace User {
             {
                 GUIUtility.systemCopyBuffer = accountId.text;
             });
+        }
+
+        private IEnumerator LogOutButtonListener()
+        {
+            _sceneTransitionAnimator.Play("TransitionBegin");
+            yield return new WaitForSeconds(2f);
+            SceneManager.LoadScene("Login Scene");
+            yield return new WaitForSeconds(2f);
+            _sceneTransitionAnimator.Play("TransitionEnd");
         }
     }
     

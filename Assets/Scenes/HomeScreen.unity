@@ -1209,18 +1209,6 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 1136372701}
     m_Modifications:
-    - target: {fileID: 214931158, guid: 29993a732e4b34d41ac8b7e6f8aac2e5, type: 3}
-      propertyPath: m_SizeDelta.x
-      value: -38
-      objectReference: {fileID: 0}
-    - target: {fileID: 214931158, guid: 29993a732e4b34d41ac8b7e6f8aac2e5, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: 18.999992
-      objectReference: {fileID: 0}
-    - target: {fileID: 214931159, guid: 29993a732e4b34d41ac8b7e6f8aac2e5, type: 3}
-      propertyPath: m_text
-      value: Shop
-      objectReference: {fileID: 0}
     - target: {fileID: 680080781, guid: 29993a732e4b34d41ac8b7e6f8aac2e5, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -1244,10 +1232,6 @@ PrefabInstance:
     - target: {fileID: 1147132043, guid: 29993a732e4b34d41ac8b7e6f8aac2e5, type: 3}
       propertyPath: m_AnchorMin.y
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1147132043, guid: 29993a732e4b34d41ac8b7e6f8aac2e5, type: 3}
-      propertyPath: m_SizeDelta.x
-      value: 85.3746
       objectReference: {fileID: 0}
     - target: {fileID: 1147132043, guid: 29993a732e4b34d41ac8b7e6f8aac2e5, type: 3}
       propertyPath: m_AnchoredPosition.x
@@ -1305,6 +1289,14 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1750962565, guid: 29993a732e4b34d41ac8b7e6f8aac2e5, type: 3}
+      propertyPath: m_Colors.m_NormalColor.a
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1750962566, guid: 29993a732e4b34d41ac8b7e6f8aac2e5, type: 3}
+      propertyPath: m_Color.a
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1947984316, guid: 29993a732e4b34d41ac8b7e6f8aac2e5, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -1322,21 +1314,9 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1296242033007467456, guid: 29993a732e4b34d41ac8b7e6f8aac2e5, type: 3}
-      propertyPath: colorToChange.a
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1296242033007467456, guid: 29993a732e4b34d41ac8b7e6f8aac2e5, type: 3}
-      propertyPath: colorToChange.b
-      value: 0.7058824
-      objectReference: {fileID: 0}
-    - target: {fileID: 1296242033007467456, guid: 29993a732e4b34d41ac8b7e6f8aac2e5, type: 3}
-      propertyPath: colorToChange.g
-      value: 0.9490196
-      objectReference: {fileID: 0}
-    - target: {fileID: 1296242033007467456, guid: 29993a732e4b34d41ac8b7e6f8aac2e5, type: 3}
-      propertyPath: colorToChange.r
-      value: 1
-      objectReference: {fileID: 0}
+      propertyPath: userProfileButton
+      value: 
+      objectReference: {fileID: 1750962565}
     - target: {fileID: 4406823675559285708, guid: 29993a732e4b34d41ac8b7e6f8aac2e5, type: 3}
       propertyPath: m_Name
       value: TopBar
@@ -2636,6 +2616,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1649259255}
   m_CullTransparentMesh: 1
+--- !u!114 &1750962565 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1750962565, guid: 29993a732e4b34d41ac8b7e6f8aac2e5, type: 3}
+  m_PrefabInstance: {fileID: 724021166}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1890220758
 GameObject:
   m_ObjectHideFlags: 0

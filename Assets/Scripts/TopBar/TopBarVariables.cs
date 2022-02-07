@@ -27,6 +27,7 @@ namespace TopBar
         public Button summonButton;
         public Button mailButton;
         public Button hamburgerButton;
+        public Button userProfileButton;
 
         public Image homeButtonIcon;
         public Image summonButtonIcon;
