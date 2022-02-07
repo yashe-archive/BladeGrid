@@ -40,9 +40,10 @@ public class HomeScreen : MonoBehaviour
         {
             tempObjects[i].GetComponent<PageManager>().characterImage.sprite = characterImage[i];
             Instantiate(scrollIconPrefab, pageScroller.transform);
+           
         }
     }
-
+    
     private Dictionary<string,Pages> PopulateData()
     {
         Dictionary<string, Pages> characterData = new Dictionary<string, Pages>();
