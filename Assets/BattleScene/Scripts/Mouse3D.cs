@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -27,7 +28,12 @@ public class Mouse3D : MonoBehaviour {
     private Vector3 GetMouseWorldPosition_Instance()
     {
         var ray = Camera.main.ScreenPointToRay(Input.mousePosition);
-        return Physics.Raycast(ray, out RaycastHit raycastHit, 999f, mouseColliderLayerMask) ? raycastHit.point : Vector3.zero;
+            return Physics.Raycast(ray, out RaycastHit raycastHit, 999f, mouseColliderLayerMask)
+                ? raycastHit.point
+                : Vector3.zero;
+        
+       
+        return GetMouseWorldPosition();
     }
 
 }

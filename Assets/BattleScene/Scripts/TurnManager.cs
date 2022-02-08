@@ -150,14 +150,21 @@ namespace BattleScene.Scripts
 
             if (_mouseSelectionActive && Input.GetMouseButtonDown(0))
             {
-                switch (_input)
+                var pos = Mouse3D.GetMouseWorldPosition();
+
+                if (pos != Vector3.zero)
                 {
-                    case InputType.Attack:
-                        AttackEnemy(Mouse3D.GetMouseWorldPosition());
-                        break;
-                    case InputType.Move:
-                        MoveCharacterToTile(Mouse3D.GetMouseWorldPosition());
-                        break;
+                    switch (_input)
+                    {
+                        case InputType.Attack:
+                            AttackEnemy(Mouse3D.GetMouseWorldPosition());
+                            AttackEnemy(pos);
+                            break;
+                        case InputType.Move:
+                            MoveCharacterToTile(Mouse3D.GetMouseWorldPosition());
+                            MoveCharacterToTile(pos);
+                            break;
+                    }
                 }
             }
         }

@@ -13,13 +13,29 @@ public class PopUpButtonManager : MonoBehaviour
 
     private void Start()
     {
+        var sceneTransitionInstance = FindObjectOfType<SceneTransition.SceneTransition>();
+        var sceneTransitionAnimation = sceneTransitionInstance.gameObject.GetComponent<Animator>();
         yesButton.onClick.AddListener(delegate
         {
-            SceneManager.LoadScene("HomeScreen");
+            StartCoroutine(YesButtonListener(sceneTransitionAnimation));
         });
         noButton.onClick.AddListener(delegate
         {
-            SceneManager.LoadScene("HomeScreen");
+            StartCoroutine(NoButtonListener());
         });
+    }
+
+    private IEnumerator YesButtonListener(Animator sceneTransitionAnimation)
+    {
+        sceneTransitionAnimation.Play("TransitionBegin");
+        yield return new WaitForSeconds(2f);
+        Application.Quit(0);
+        Debug.Log("Application Quitting");
+    }
+
+    private IEnumerator NoButtonListener()
+    {
+        this.gameObject.SetActive(false);
+        yield break;
     }
 }

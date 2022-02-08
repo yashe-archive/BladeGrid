@@ -15,6 +15,7 @@ namespace Login {
         public TextMeshProUGUI text;
         public Canvas sceneTransitionPrefab;
         public Button quitButton;
+        public GameObject popUp;
 
         // Start is called before the first frame update
         private void Start()
@@ -55,8 +56,7 @@ namespace Login {
 
         public void QuitButtonListener()
         {
-            Debug.Log("Quitting Application");
-            Application.Quit(0);
+            popUp.SetActive(true);
         }
 
         private void PopulateAvailableServers(IDictionary<string, string> serverLocationsList)

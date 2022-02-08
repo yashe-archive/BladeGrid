@@ -1,0 +1,29 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
+
+public class BattleScreenPopup : MonoBehaviour
+{
+public Button returnHomeButton;
+
+private void Start()
+{
+    var sceneTransitionInstance = FindObjectOfType<SceneTransition.SceneTransition>();
+    var sceneTransitionAnimation = sceneTransitionInstance.gameObject.GetComponent<Animator>();
+    returnHomeButton.onClick.AddListener(delegate
+    {
+        StartCoroutine(ButtonListener(sceneTransitionAnimation));
+    });
+}
+
+private IEnumerator ButtonListener(Animator sceneTransitionAnimation)
+{
+    sceneTransitionAnimation.Play("TransitionBegin");
+    yield return new WaitForSeconds(2f);
+    SceneManager.LoadScene("HomeScreen");
+    sceneTransitionAnimation.Play("TransitionEnd");
+}
+}
