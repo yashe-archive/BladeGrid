@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using TopBar;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.UI.Extensions;
@@ -13,8 +14,12 @@ public class HomeScreen : MonoBehaviour
     private List<GameObject> tempObjects;
     public ToggleGroup pageScroller;
     public GameObject scrollIconPrefab;
+    public Button quitButton;
+    public  PopUpButtonManager popupButtonManagerInstance;
+    public GameObject popup;
     void Start()
     {
+        var topBarInstance = FindObjectOfType<TopBarManager>().gameObject;
         tempObjects = new List<GameObject>();
         var characterData = PopulateData();
         foreach (var characterdata in characterData)
@@ -42,6 +47,16 @@ public class HomeScreen : MonoBehaviour
             Instantiate(scrollIconPrefab, pageScroller.transform);
            
         }
+        quitButton.onClick.AddListener(delegate
+        {
+            popup.SetActive(true);
+            topBarInstance.SetActive(false);
+        });
+        popupButtonManagerInstance.noButton.onClick.AddListener(delegate
+        {
+            topBarInstance.SetActive(true);
+            popup.SetActive(false);
+        });
     }
     
     private Dictionary<string,Pages> PopulateData()

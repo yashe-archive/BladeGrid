@@ -21,10 +21,10 @@ public class SideBar : MonoBehaviour
 
     private IEnumerator SettingsButtonListener()
     {
-        sceneTransitionAnimation.Play("TransitionBegin");
-        yield return new WaitForSeconds(2f);
+       // sceneTransitionAnimation.Play("TransitionBegin");
+        yield return new WaitForSeconds(0.2f);
         SceneManager.LoadScene("SettingsScene");
-        sceneTransitionAnimation.Play("TransitionEnd");
+        //sceneTransitionAnimation.Play("TransitionEnd");
     }
     }
 

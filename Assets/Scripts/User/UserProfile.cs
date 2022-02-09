@@ -68,11 +68,11 @@ namespace User {
 
         private IEnumerator LogOutButtonListener()
         {
-            _sceneTransitionAnimator.Play("TransitionBegin");
-            yield return new WaitForSeconds(2f);
+            //_sceneTransitionAnimator.Play("TransitionBegin");
+            yield return new WaitForSeconds(0.2f);
             SceneManager.LoadScene("Login Scene");
-            yield return new WaitForSeconds(2f);
-            _sceneTransitionAnimator.Play("TransitionEnd");
+            //yield return new WaitForSeconds(2f);
+          //  _sceneTransitionAnimator.Play("TransitionEnd");
         }
     }
     

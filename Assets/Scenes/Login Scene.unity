@@ -2826,6 +2826,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SceneTransition
       objectReference: {fileID: 0}
+    - target: {fileID: 1286559610409551586, guid: 37a1e0d6a2023494590902acce16a6bd, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1286559610682209078, guid: 37a1e0d6a2023494590902acce16a6bd, type: 3}
       propertyPath: m_AnchorMax.x
       value: 1

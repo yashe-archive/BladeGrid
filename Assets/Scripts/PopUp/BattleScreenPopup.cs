@@ -21,9 +21,9 @@ private void Start()
 
 private IEnumerator ButtonListener(Animator sceneTransitionAnimation)
 {
-    sceneTransitionAnimation.Play("TransitionBegin");
-    yield return new WaitForSeconds(2f);
+  //  sceneTransitionAnimation.Play("TransitionBegin");
+    yield return new WaitForSeconds(0.2f);
     SceneManager.LoadScene("HomeScreen");
-    sceneTransitionAnimation.Play("TransitionEnd");
+   // sceneTransitionAnimation.Play("TransitionEnd");
 }
 }
