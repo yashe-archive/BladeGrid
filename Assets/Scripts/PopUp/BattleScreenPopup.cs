@@ -11,17 +11,20 @@ public Button returnHomeButton;
 
 private void Start()
 {
-    var sceneTransitionInstance = FindObjectOfType<SceneTransition.SceneTransition>();
-    var sceneTransitionAnimation = sceneTransitionInstance.gameObject.GetComponent<Animator>();
+//    var sceneTransitionInstance = FindObjectOfType<SceneTransition.SceneTransition>();
+//    var sceneTransitionAnimation = sceneTransitionInstance.gameObject.GetComponent<Animator>();
     returnHomeButton.onClick.AddListener(delegate
     {
-        StartCoroutine(ButtonListener(sceneTransitionAnimation));
+        StartCoroutine(ButtonListener(null));
     });
 }
 
 private IEnumerator ButtonListener(Animator sceneTransitionAnimation)
 {
-  //  sceneTransitionAnimation.Play("TransitionBegin");
+    if (sceneTransitionAnimation!=null)
+    {
+        //  sceneTransitionAnimation.Play("TransitionBegin");
+    }
     yield return new WaitForSeconds(0.2f);
     SceneManager.LoadScene("HomeScreen");
    // sceneTransitionAnimation.Play("TransitionEnd");

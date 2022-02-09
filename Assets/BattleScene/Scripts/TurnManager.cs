@@ -216,6 +216,7 @@ namespace BattleScene.Scripts
 
         public void AttackFunction()
         {
+            Debug.Log("Called");
             OnTileSelectionChanged(new List<Vector3>());
             _selectInput = false;
             _attackingGrid = _currentTurn switch
