@@ -57,6 +57,11 @@ public class HomeScreen : MonoBehaviour
             topBarInstance.SetActive(true);
             popup.SetActive(false);
         });
+        popupButtonManagerInstance.yesButton.onClick.AddListener(delegate
+        {
+            Application.Quit(0);
+            Debug.Log("Application Quitting");
+        });
     }
     
     private Dictionary<string,Pages> PopulateData()
