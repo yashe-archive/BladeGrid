@@ -110,16 +110,18 @@ namespace TopBar
 
         private IEnumerator PageLoader(string pageName)
         {
+           
             //animatorController.Play("CrossFadeBegin");
           //  animatorController.Play("TransitionBegin");
-            yield return new WaitForSeconds(0.2f);
-            SceneManager.LoadScene(pageName);
+          SceneManager.LoadScene(pageName);
+            Debug.Log("Called");
             //animatorController.Play("CrossFadeEnd");
           //  animatorController.Play("TransitionEnd");
             if (pageName == "BattleScene")
             {
-                this.gameObject.SetActive(false);
+                Destroy(this.gameObject);
             }
+            yield break;
         }
 
 
