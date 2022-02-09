@@ -13,6 +13,7 @@ namespace BattleScene.Scripts
         
         public List<PlayerTypeScriptableObject> playerTypeScriptableObjects;
         private PlayerTypeScriptableObject _playerTypeScriptableObject;
+        private PlayerTypeScriptableObject _enemyTypeScriptableObject;
 
         private List<PlayerCharacter> _playerControlledCharacters;
         private List<PlayerCharacter> _enemyControlledCharacters;
@@ -27,6 +28,7 @@ namespace BattleScene.Scripts
             
             //TODO: Change to Prefab Selection
             _playerTypeScriptableObject = playerTypeScriptableObjects[0];
+            _enemyTypeScriptableObject = playerTypeScriptableObjects[1];
             
             TestSpawning();
         }
@@ -49,7 +51,7 @@ namespace BattleScene.Scripts
                 new Vector2Int(3,3)
             };
             _enemyControlledCharacters = new List<PlayerCharacter>();
-            SpawnPlayerCharacters(2, _enemyGrid, _playerTypeScriptableObject,enemySpawnPoints, out _enemyControlledCharacters);
+            SpawnPlayerCharacters(2, _enemyGrid, _enemyTypeScriptableObject,enemySpawnPoints, out _enemyControlledCharacters);
             
             TurnManager.Instance.SetPlayerList(_playerControlledCharacters, _playerGrid);
             TurnManager.Instance.SetEnemyList(_enemyControlledCharacters, _enemyGrid);
@@ -67,7 +69,7 @@ namespace BattleScene.Scripts
                 var placedObjectWorldPosition =
                     grid.GetWorldPosition(spawnPoints[i].x, spawnPoints[i].y);
                 var placedObject = PlayerCharacter.Create(placedObjectWorldPosition, spawnPoints[i],
-                    _playerTypeScriptableObject,1);
+                    playerTypeScriptableObject,1);
                 var gridObject = grid.GetGridObject(spawnPoints[i].x, spawnPoints[i].y);
                 gridObject.SetPlacedObject(placedObject);
                 

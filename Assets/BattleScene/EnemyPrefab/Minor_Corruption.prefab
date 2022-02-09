@@ -196,7 +196,7 @@ GameObject:
   - component: {fileID: 4039743862039198557}
   - component: {fileID: 7942826221529878030}
   m_Layer: 8
-  m_Name: Lana_Elanore
+  m_Name: Minor_Corruption
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

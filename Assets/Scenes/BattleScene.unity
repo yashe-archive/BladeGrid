@@ -1478,6 +1478,10 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1565666115676071629, guid: 20b680f2eb84c604596f07a964af9878, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -19.863037
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 20b680f2eb84c604596f07a964af9878, type: 3}
 --- !u!114 &606460653 stripped
@@ -2060,6 +2064,7 @@ MonoBehaviour:
   showDebugGrid: 0
   playerTypeScriptableObjects:
   - {fileID: 11400000, guid: 9816c26e9763490478e5acf36ecdb81f, type: 2}
+  - {fileID: 11400000, guid: 049efd3b667a0de429498c987788d4fd, type: 2}
 --- !u!4 &910257056
 Transform:
   m_ObjectHideFlags: 0
