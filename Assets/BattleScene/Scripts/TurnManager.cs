@@ -138,7 +138,6 @@ namespace BattleScene.Scripts
                     if (Input.GetKeyDown(KeyCode.Q))
                     {
                         //Attack
-                        _input = InputType.Attack;
                         AttackFunction();
                     }
                 }
@@ -217,6 +216,7 @@ namespace BattleScene.Scripts
         public void AttackFunction()
         {
             OnTileSelectionChanged(new List<Vector3>());
+            _input = InputType.Attack;
             _selectInput = false;
             _attackingGrid = _currentTurn switch
             {
