@@ -484,6 +484,17 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 1565666114803753580, guid: 20b680f2eb84c604596f07a964af9878, type: 3}
   m_PrefabInstance: {fileID: 291012547}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &291012550 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7133239412082352665, guid: 20b680f2eb84c604596f07a964af9878, type: 3}
+  m_PrefabInstance: {fileID: 291012547}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 291012549}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2d2cf60a8e4cf44395f3b4fe4dcfa0b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &359576015
 GameObject:
   m_ObjectHideFlags: 0
@@ -3896,6 +3907,8 @@ MonoBehaviour:
   sceneTransitionPrefab: {fileID: 1325471329}
   quitButton: {fileID: 1023586540}
   popUp: {fileID: 291012549}
+  popUpButtonManager: {fileID: 291012550}
+  sceneTransitionAnimator: {fileID: 0}
 --- !u!1 &1902830070
 GameObject:
   m_ObjectHideFlags: 0

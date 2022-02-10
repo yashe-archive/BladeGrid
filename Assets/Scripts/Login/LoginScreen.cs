@@ -16,10 +16,13 @@ namespace Login {
         public Canvas sceneTransitionPrefab;
         public Button quitButton;
         public GameObject popUp;
+        public PopUpButtonManager popUpButtonManager;
+        public Animator sceneTransitionAnimator;
 
         // Start is called before the first frame update
         private void Start()
         {
+          //  sceneTransitionAnimator = sceneTransitionPrefab.GetComponent<Animator>();
             SetupLoginScreen();
         }
 
@@ -42,6 +45,23 @@ namespace Login {
             connect.onClick.AddListener(AttemptToConnectToServer);
             quitButton.onClick.RemoveAllListeners();
             quitButton.onClick.AddListener(QuitButtonListener);
+            popUpButtonManager.yesButton.onClick.AddListener(delegate { StartCoroutine(YesButtonListener());});
+            popUpButtonManager.noButton.onClick.AddListener(delegate { StartCoroutine(NoButtonListener()); });
+        }
+
+        private IEnumerator YesButtonListener()
+        {
+            Debug.Log("Application Quitting");
+          // sceneTransitionAnimator.Play("TransitionBegin");
+          //yield return new WaitForSeconds(2f);
+           Application.Quit(0);
+           yield break;
+        }
+
+        private IEnumerator NoButtonListener()
+        {
+            popUp.SetActive(false);
+            yield break;
         }
 
         private void AttemptToConnectToServer()
@@ -88,12 +108,13 @@ namespace Login {
         private IEnumerator SceneSwitch()
         {
            // var animatorController = sceneTransitionPrefab.GetComponent<Animator>();
-            yield return new WaitForSeconds(2f);
+           // yield return new WaitForSeconds(2f);
             //animatorController.Play("CrossFadeBegin);
           //  animatorController.Play("TransitionBegin");
            //   yield return new WaitForSeconds(2f);
             //animatorController.Play("CrossFadeEnd");
             SceneManager.LoadScene("HomeScreen");
+            yield break;
         }
         
     }

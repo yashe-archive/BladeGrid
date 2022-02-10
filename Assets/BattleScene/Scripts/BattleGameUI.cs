@@ -1,3 +1,4 @@
+using System.Collections;
 using System.Data;
 using BattleScene.Scripts;
 using TMPro;
@@ -16,6 +17,10 @@ public class BattleGameUI : MonoBehaviour
     public GameObject popup;
     private void Start()
     {
+        //   var sceneTransitionInstance = FindObjectOfType<SceneTransition.SceneTransition>();
+        //var sceneTransitionAnimation = sceneTransitionInstance.gameObject.GetComponent<Animator>();
+        //  var topBarInstance = FindObjectOfType<TopBarManager>().gameObject;
+        Time.timeScale = 1f;
         TurnManager.Instance.GameEnded += InstanceOnGameEnded;
         TurnManager.Instance.TurnSwitched += InstanceOnTurnSwitched;
         backButton.onClick.AddListener(delegate
@@ -25,15 +30,27 @@ public class BattleGameUI : MonoBehaviour
         });
         popUpButtonManagerInstance.yesButton.onClick.AddListener(delegate
         {
-            SceneManager.LoadScene("HomeScreen");
+            StartCoroutine(YesButtonListener());
         });
         popUpButtonManagerInstance.noButton.onClick.AddListener(delegate
         {
-            popup.SetActive(false);
-            Time.timeScale = 1f;
+            StartCoroutine(NoButtonListener());
         });
     }
+    private IEnumerator YesButtonListener()
+    {
+        //  sceneTransitionAnimation.Play("TransitionBegin");
+        // yield return new WaitForSeconds(0.2f);
+        SceneManager.LoadScene("HomeScreen");
+        yield break;
+    }
 
+    private IEnumerator NoButtonListener()
+    {
+        Time.timeScale = 1f;
+        popup.SetActive(false);
+        yield break;
+    }
     private void InstanceOnTurnSwitched(object sender, GameStringArgs e)
     {
         

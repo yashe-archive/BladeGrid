@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using JetBrains.Annotations;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class BattleScreenPopupScript : MonoBehaviour
@@ -13,10 +14,11 @@ public class BattleScreenPopupScript : MonoBehaviour
         yesButton.onClick.AddListener(delegate
         {
             Application.Quit(0);
-            Debug.Log("Application Quitting");
+            SceneManager.LoadScene("HomeScreen");
         });
         noButton.onClick.AddListener(delegate
         {
+            Time.timeScale = 1f;
             gameObject.SetActive(false);
         });
     }

@@ -114,8 +114,7 @@ namespace TopBar
             //animatorController.Play("CrossFadeBegin");
           //  animatorController.Play("TransitionBegin");
           SceneManager.LoadScene(pageName);
-            Debug.Log("Called");
-            //animatorController.Play("CrossFadeEnd");
+          //animatorController.Play("CrossFadeEnd");
           //  animatorController.Play("TransitionEnd");
             if (pageName == "BattleScene")
             {

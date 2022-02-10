@@ -35,8 +35,8 @@ namespace User {
     
         private void Start()
         {
-            _sceneTransitionReference = FindObjectOfType<SceneTransition.SceneTransition>().gameObject;
-            _sceneTransitionAnimator = _sceneTransitionReference.GetComponent<Animator>();
+          //  _sceneTransitionReference = FindObjectOfType<SceneTransition.SceneTransition>().gameObject;
+         //   _sceneTransitionAnimator = _sceneTransitionReference.GetComponent<Animator>();
             Debug.LogError(SceneManager.GetActiveScene().name);
             if (SceneManager.GetActiveScene().name == "SettingsScene")
             {
@@ -69,10 +69,11 @@ namespace User {
         private IEnumerator LogOutButtonListener()
         {
             //_sceneTransitionAnimator.Play("TransitionBegin");
-            yield return new WaitForSeconds(0.2f);
+          //  yield return new WaitForSeconds(0.2f);
             SceneManager.LoadScene("Login Scene");
             //yield return new WaitForSeconds(2f);
           //  _sceneTransitionAnimator.Play("TransitionEnd");
+          yield break;
         }
     }
     
