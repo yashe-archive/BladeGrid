@@ -11,7 +11,7 @@ public class HighlightTileGridScript : MonoBehaviour
 
     public void Awake()
     {
-        TurnManager.Instance.TileSelectionChanged += OnSelectionChanged;
+        TurnManagerEvents.Instance.TileSelectionChanged += OnSelectionChanged;
     }
 
     private void OnSelectionChanged(object sender, TileDirectionArgs e)

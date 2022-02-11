@@ -7,12 +7,12 @@ namespace BattleScene.Scripts
 {
     public class MoveAction
     {
-        private Grid<GridObject> _currentGrid;
-        private PlayerCharacter _currentPlayer;
+        private readonly Grid<GridObject> _currentGrid;
+        private readonly PlayerCharacter _currentPlayer;
 
-        private List<Vector3> _movableTilesPos = new List<Vector3>();
+        private readonly List<Vector3> _movableTilesPos = new List<Vector3>();
         
-        private List<Vector2Int> directionList = new List<Vector2Int>()
+        private readonly List<Vector2Int> _directionList = new List<Vector2Int>()
         {
             //Up
             new Vector2Int(0,1),
@@ -47,7 +47,7 @@ namespace BattleScene.Scripts
 
         private void HighLightAllMovableTiles(Vector2Int originPos, Action callback)
         {
-            foreach (var direction in directionList)
+            foreach (var direction in _directionList)
             {
                 var destGridPosition = _currentGrid.ValidateGridPosition(originPos + direction);
                 
@@ -83,8 +83,7 @@ namespace BattleScene.Scripts
             var newWorldPosition =
                 _currentGrid.GetWorldPosition(newGridPosition.x, newGridPosition.y);
             
-            var placedObject = _currentPlayer.MoveCharacter(newWorldPosition, newGridPosition,
-                _currentPlayer.GetPlayerScriptableObject());
+            var placedObject = _currentPlayer.MoveCharacter(newWorldPosition, newGridPosition);
             
             gridObject = _currentGrid.GetGridObject(newGridPosition.x, newGridPosition.y);
             gridObject.SetPlacedObject(placedObject);

@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1868b791dedf0b044bd65625109c998c, type: 3}
-  m_Name: Lana_Elenore
+  m_Name: Lana_Elanore
   m_EditorClassIdentifier: 
-  nameString: Lana_Elenore
+  nameString: Lana_Elanore
   prefab: {fileID: 8899963735862819289, guid: e294c07dcbde6344fa49a5d05558efc1, type: 3}
   visual: {fileID: 8899963735862819289, guid: e294c07dcbde6344fa49a5d05558efc1, type: 3}
   width: 1

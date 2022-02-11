@@ -1,32 +1,57 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Security.Cryptography;
 using UnityEngine;
 
 namespace BattleScene.Scripts
 {
     public class BattleManager : MonoBehaviour
     {
-        private Grid<GridObject> _playerGrid;
-        private Grid<GridObject> _enemyGrid;
+        public static BattleManager Instance;
+        public Grid<GridObject> _playerGrid
+        {
+            get;
+            private set;
+        }
+        public Grid<GridObject> _enemyGrid
+        {
+            get;
+            private set;
+        }
         public bool showDebugGrid = true;
         
-        public List<PlayerTypeScriptableObject> playerTypeScriptableObjects;
+        [SerializeField] private List<PlayerTypeScriptableObject> playerTypeScriptableObjects;
         private PlayerTypeScriptableObject _playerTypeScriptableObject;
         private PlayerTypeScriptableObject _enemyTypeScriptableObject;
 
-        private List<PlayerCharacter> _playerControlledCharacters;
-        private List<PlayerCharacter> _enemyControlledCharacters;
-
-        private void Start()
+        public List<PlayerCharacter> PlayerControlledCharacters
         {
+            get;
+            private set;
+        }
+        
+        public List<PlayerCharacter> EnemyControlledCharacters
+        {
+            get;
+            private set;
+        }
+
+        private void Awake()
+        {
+            if (Instance == null)
+            {
+                Instance = this;
+            }
+            else
+            {
+                Destroy(this);
+            }
+            
             _playerGrid = new Grid<GridObject>(4, 4, 15f, Vector3.zero,
                 (Grid<GridObject> g, int x, int y) => new GridObject(g, x, y),showDebugGrid);;
-            
-            _enemyGrid = new Grid<GridObject>(4, 4, 15f, Vector3.right * 75f, 
+            _enemyGrid = new Grid<GridObject>(4, 4, 15f, Vector3.right * 100f, 
                 (Grid<GridObject> g, int x, int y) => new GridObject(g,x,y),showDebugGrid);
-            
-            //TODO: Change to Prefab Selection
             _playerTypeScriptableObject = playerTypeScriptableObjects[0];
             _enemyTypeScriptableObject = playerTypeScriptableObjects[1];
             
@@ -39,37 +64,35 @@ namespace BattleScene.Scripts
             var playerSpawnPoints = new List<Vector2Int>()
             {
                 new Vector2Int(0,0),
-                new Vector2Int(1,1) 
+                new Vector2Int(1,1)
             };
-
-            _playerControlledCharacters = new List<PlayerCharacter>();
-            SpawnPlayerCharacters(2, _playerGrid, _playerTypeScriptableObject, playerSpawnPoints, out _playerControlledCharacters);
+            SpawnPlayerCharacters(2, _playerGrid, _playerTypeScriptableObject, playerSpawnPoints, out var tempList, true);
+            PlayerControlledCharacters = tempList;
             
             var enemySpawnPoints = new List<Vector2Int>()
             {
                 new Vector2Int(3,0),
                 new Vector2Int(3,3)
             };
-            _enemyControlledCharacters = new List<PlayerCharacter>();
-            SpawnPlayerCharacters(2, _enemyGrid, _enemyTypeScriptableObject,enemySpawnPoints, out _enemyControlledCharacters);
-            
-            TurnManager.Instance.SetPlayerList(_playerControlledCharacters, _playerGrid);
-            TurnManager.Instance.SetEnemyList(_enemyControlledCharacters, _enemyGrid);
-            TurnManager.Instance.StartPlayerTurn();
+            SpawnPlayerCharacters(2, _enemyGrid, _enemyTypeScriptableObject,enemySpawnPoints, out tempList);
+            EnemyControlledCharacters = tempList;
+
         }
         
         //Spawning 2 Characters at neighbouring positions for MVP 
-        private void SpawnPlayerCharacters(int count, Grid<GridObject> grid,
+        private static void SpawnPlayerCharacters(int count, Grid<GridObject> grid,
             PlayerTypeScriptableObject playerTypeScriptableObject, List<Vector2Int> spawnPoints,
-            out List<PlayerCharacter> tempList)
+            out List<PlayerCharacter> tempList, bool isPlayerControlled = false)
         {
             tempList = new List<PlayerCharacter>();
             for (var i = 0; i < count; i++)
             {
                 var placedObjectWorldPosition =
                     grid.GetWorldPosition(spawnPoints[i].x, spawnPoints[i].y);
+                
                 var placedObject = PlayerCharacter.Create(placedObjectWorldPosition, spawnPoints[i],
-                    playerTypeScriptableObject,1);
+                    playerTypeScriptableObject,grid,2,i, 1, isPlayerControlled);
+                
                 var gridObject = grid.GetGridObject(spawnPoints[i].x, spawnPoints[i].y);
                 gridObject.SetPlacedObject(placedObject);
                 

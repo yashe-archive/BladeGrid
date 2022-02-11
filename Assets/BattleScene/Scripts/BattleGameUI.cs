@@ -15,14 +15,21 @@ public class BattleGameUI : MonoBehaviour
     public Button backButton;
     public PopUpButtonManager popUpButtonManagerInstance;
     public GameObject popup;
+    public GameObject slider;
     private void Start()
     {
+        //TODO: Health
+        // if (slider.GetComponent<SliderParam>().index == GameTurnView.Instance.CurrentPlayer.playerIndex)
+        // {
+        //     Debug.LogError(GameTurnView.Instance.CurrentPlayer.currentHealthPercentage);
+        // }
+        
         //   var sceneTransitionInstance = FindObjectOfType<SceneTransition.SceneTransition>();
         //var sceneTransitionAnimation = sceneTransitionInstance.gameObject.GetComponent<Animator>();
         //  var topBarInstance = FindObjectOfType<TopBarManager>().gameObject;
         Time.timeScale = 1f;
-        TurnManager.Instance.GameEnded += InstanceOnGameEnded;
-        TurnManager.Instance.TurnSwitched += InstanceOnTurnSwitched;
+        TurnManagerEvents.Instance.GameEnded += InstanceOnGameEnded;
+        TurnManagerEvents.Instance.TurnSwitched += InstanceOnTurnSwitched;
         backButton.onClick.AddListener(delegate
         {
             Time.timeScale = 0f;
@@ -53,7 +60,6 @@ public class BattleGameUI : MonoBehaviour
     }
     private void InstanceOnTurnSwitched(object sender, GameStringArgs e)
     {
-        
         turnText.text = $"Round: {e.counter}";
     }
 
@@ -61,6 +67,6 @@ public class BattleGameUI : MonoBehaviour
     {
         gameOverText.gameObject.SetActive(true);
         resultPopupPrefab.SetActive(true);
-        gameOverText.text =   $"{e.stringValue} Wins in Round: {e.counter}";
+        gameOverText.text =   $"{e.StringValue} Wins in Round: {e.counter}";
     }
 }

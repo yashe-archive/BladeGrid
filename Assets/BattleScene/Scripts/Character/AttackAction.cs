@@ -1,16 +1,14 @@
 using System;
 using System.Collections.Generic;
-using System.Linq;
 using UnityEngine;
 
 namespace BattleScene.Scripts
 {
     public class AttackAction 
     {
-        // private Grid<GridObject> _currentGrid;
-        private Grid<GridObject> _opposingGrid;
-        private PlayerCharacter _currentPlayer;
-        private List<Vector3> occupiedTiles = new List<Vector3>();
+        private readonly Grid<GridObject> _opposingGrid;
+        private readonly PlayerCharacter _currentPlayer;
+        private readonly List<Vector3> _occupiedTiles = new List<Vector3>();
 
         public AttackAction(Grid<GridObject> opposingGrid, PlayerCharacter currentPlayer)
         {
@@ -20,7 +18,7 @@ namespace BattleScene.Scripts
 
         public void BeginAttackAction(out List<Vector3> occupiedTilePos, Action callback)
         {
-            occupiedTilePos = occupiedTiles;
+            occupiedTilePos = _occupiedTiles;
             HighlightAttackGridTiles(callback);
         }
 
@@ -32,20 +30,19 @@ namespace BattleScene.Scripts
                 if (!canMove)
                 {
                     var enemyPos = _opposingGrid.GetWorldPosition(gridObject.x, gridObject.y);
-                    occupiedTiles.Add(enemyPos);
+                    _occupiedTiles.Add(enemyPos);
                 }
             }
 
             callback();
         }
         
-        public void AttackEnemy(Vector2Int enemyCoord, out bool enemyDestroyed, Action callback)
+        public void AttackEnemy(PlayerCharacter enemy, out bool enemyDestroyed, Action callback)
         {
             var attackValue = _currentPlayer.GetAttackValue();
-            var temp = _opposingGrid.GetGridObject(enemyCoord.x, enemyCoord.y).GetPlacedObject();
-            temp.ReduceHealth(attackValue);
+            enemy.ReduceHealth(attackValue);
             
-            enemyDestroyed = temp.GetHealthValue() == 0;
+            enemyDestroyed = enemy.GetHealthValue() == 0;
             
             callback();
         }
