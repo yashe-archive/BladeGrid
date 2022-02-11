@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using BattleScene.Scripts;
 using UnityEngine;
+using UnityEngine.UI;
 
 public enum TurnType
 {
@@ -15,7 +16,8 @@ public class GameTurnView : MonoBehaviour
     public static GameTurnView Instance;
 
     private TurnType _currentTurn = TurnType.Player;
-    
+
+    public Button AttackButton;
     public int Counter
     {
         get;
@@ -55,7 +57,7 @@ public class GameTurnView : MonoBehaviour
         get => CurrentPlayer.inputEnabled;
         set => CurrentPlayer.inputEnabled = value;
     }
-    
+     
     [HideInInspector]public AsyncProcessor asyncProcessor;
     private void Awake()
     {

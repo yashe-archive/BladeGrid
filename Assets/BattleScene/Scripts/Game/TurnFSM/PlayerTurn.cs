@@ -20,9 +20,10 @@ public class PlayerTurn : BState
 
         _playerList = Owner.GetPlayerCharactersList();
         _asyncProcessor = GameTurnView.Instance.asyncProcessor;
-
+        Owner.AttackButton.onClick.RemoveAllListeners();
         _asyncProcessor.StartCoroutine(WaitForSeconds(() =>
         {
+            
             CycleThroughList(_playerList, 0, () =>
             {
                 if (!Owner.GameOver)
@@ -52,6 +53,11 @@ public class PlayerTurn : BState
         {
             Owner.CurrentPlayer = characters[index];
             Owner.CurrentPlayer.characterFsm.ChangeState<MoveState>();
+            Owner.AttackButton.onClick.AddListener(delegate
+            {
+                Owner.InputEnabled = false;
+                Owner.CurrentPlayer.characterFsm.ChangeState<AttackState>();
+            });
             _asyncProcessor.StartCoroutine(WaitForInput(() =>
             {
                 index++;
