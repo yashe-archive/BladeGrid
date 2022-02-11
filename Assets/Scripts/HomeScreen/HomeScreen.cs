@@ -50,11 +50,11 @@ public class HomeScreen : MonoBehaviour
         quitButton.onClick.AddListener(delegate
         {
             popup.SetActive(true);
-            topBarInstance.SetActive(false);
+            TopBarManager.TopBarManagerInstance.gameObject.SetActive(false);
         });
         popupButtonManagerInstance.noButton.onClick.AddListener(delegate
         {
-            topBarInstance.SetActive(true);
+            TopBarManager.TopBarManagerInstance.gameObject.SetActive(true);
             popup.SetActive(false);
         });
         popupButtonManagerInstance.yesButton.onClick.AddListener(delegate

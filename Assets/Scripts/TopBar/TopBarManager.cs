@@ -16,6 +16,7 @@ namespace TopBar
         public List<TextMeshProUGUI> buttonTexts;
         public Canvas sceneTransitionPrefab;
         public Animator animatorController;
+        public static TopBarManager TopBarManagerInstance;
         private void Awake()
         {
             var topBarInstances = FindObjectsOfType<TopBarManager>();
@@ -24,6 +25,10 @@ namespace TopBar
                 if (topBarInstance != this)
                 {
                     Destroy(topBarInstance.gameObject);
+                }
+                else
+                {
+                    TopBarManagerInstance = this;
                 }
             }
             DontDestroyOnLoad(gameObject);
@@ -118,7 +123,11 @@ namespace TopBar
           //  animatorController.Play("TransitionEnd");
             if (pageName == "BattleScene")
             {
-                Destroy(this.gameObject);
+               gameObject.SetActive(false);
+            }
+            else
+            {
+                gameObject.SetActive(true);
             }
             yield break;
         }

@@ -108,8 +108,7 @@ public class PlayerCharacter : MonoBehaviour
         currentHealthPercentage = (float)(_health - dp) / _health;
         healthBar.fillAmount = currentHealthPercentage;
         _health -= dp;
-        Debug.Log(currentHealthPercentage);   
-        TurnManagerEvents.Instance.OnCharacterDamaged(playerIndex, currentHealthPercentage);
+        TurnManagerEvents.Instance.OnCharacterDamaged(playerIndex, currentHealthPercentage); 
         callback();
     }
     
