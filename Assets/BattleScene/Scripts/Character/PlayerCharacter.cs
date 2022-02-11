@@ -29,6 +29,7 @@ public class PlayerCharacter : MonoBehaviour
     public Image healthBar;
     public float currentHealthPercentage;
     public int playerIndex;
+    public string characterTag;
     
     private void Awake()
     {
@@ -36,7 +37,7 @@ public class PlayerCharacter : MonoBehaviour
     }
 
     private void Setup(PlayerTypeScriptableObject placedObjectTypeSo, Grid<GridObject> assignedGrid, Vector2Int origin,
-        int health,int index, int attackValue = 1, bool isPlayerControlled = false)
+        int health,int index, string name,int attackValue = 1, bool isPlayerControlled = false)
     {
         _playerTypeScriptableObjectObject = placedObjectTypeSo;
         _origin = origin;
@@ -45,15 +46,17 @@ public class PlayerCharacter : MonoBehaviour
         AssignedGrid = assignedGrid;
         playerIndex = index;
         IsPlayerControlled = isPlayerControlled;
+        characterTag = name;
+        currentHealthPercentage = (float)_health/_health;
     }
 
     public static PlayerCharacter Create(Vector3 worldPosition, Vector2Int origin,
-        PlayerTypeScriptableObject placedObjectTypeSo, Grid<GridObject> assignedGrid, int health,int index,int attackValue = 1, bool isPlayerControlled = false)
+        PlayerTypeScriptableObject placedObjectTypeSo, Grid<GridObject> assignedGrid, int health,int index, string name,int attackValue = 1, bool isPlayerControlled = false)
     {
         var placedObjectTransform = Instantiate(placedObjectTypeSo.prefab, worldPosition, Quaternion.identity);
 
         var placedObject = placedObjectTransform.GetComponent<PlayerCharacter>();
-        placedObject.Setup(placedObjectTypeSo, assignedGrid, origin, health, index,attackValue,isPlayerControlled);
+        placedObject.Setup(placedObjectTypeSo, assignedGrid, origin, health, index,name,attackValue,isPlayerControlled);
         return placedObject;
     }
 
@@ -96,16 +99,16 @@ public class PlayerCharacter : MonoBehaviour
 
     public void ReduceHealth(int dp)
     {
+        _health -= dp;
         StartCoroutine(WaitForSeconds(dp));
     }
 
     private IEnumerator WaitForSeconds(int dp)
     {
-        yield return new WaitForSeconds(2f);
+        yield return new WaitForSeconds(0.5f);
         currentHealthPercentage = (float)(_health - dp) / _health;
         healthBar.fillAmount = currentHealthPercentage;
-        _health -= dp;
-        
+        Debug.Log(currentHealthPercentage);
     }
     public void ChangeOriginPosition(Vector2Int origin)
     {

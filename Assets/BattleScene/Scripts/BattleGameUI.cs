@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Data;
 using BattleScene.Scripts;
@@ -21,7 +22,7 @@ public class BattleGameUI : MonoBehaviour
         //TODO: Health
         // if (slider.GetComponent<SliderParam>().index == GameTurnView.Instance.CurrentPlayer.playerIndex)
         // {
-        //     Debug.LogError(GameTurnView.Instance.CurrentPlayer.currentHealthPercentage);
+             
         // }
         //   var sceneTransitionInstance = FindObjectOfType<SceneTransition.SceneTransition>();
         //var sceneTransitionAnimation = sceneTransitionInstance.gameObject.GetComponent<Animator>();
@@ -43,6 +44,12 @@ public class BattleGameUI : MonoBehaviour
             StartCoroutine(NoButtonListener());
         });
     }
+
+    private void Update()
+    {
+      //  Debug.LogError(GameTurnView.Instance.CurrentPlayer.currentHealthPercentage);
+    }
+
     private IEnumerator YesButtonListener()
     {
         //  sceneTransitionAnimation.Play("TransitionBegin");

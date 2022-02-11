@@ -66,7 +66,7 @@ namespace BattleScene.Scripts
                 new Vector2Int(0,0),
                 new Vector2Int(1,1)
             };
-            SpawnPlayerCharacters(2, _playerGrid, _playerTypeScriptableObject, playerSpawnPoints, out var tempList, true);
+            SpawnPlayerCharacters(2, _playerGrid, _playerTypeScriptableObject, playerSpawnPoints, out var tempList,"Player", true);
             PlayerControlledCharacters = tempList;
             
             var enemySpawnPoints = new List<Vector2Int>()
@@ -74,7 +74,7 @@ namespace BattleScene.Scripts
                 new Vector2Int(3,0),
                 new Vector2Int(3,3)
             };
-            SpawnPlayerCharacters(2, _enemyGrid, _enemyTypeScriptableObject,enemySpawnPoints, out tempList);
+            SpawnPlayerCharacters(2, _enemyGrid, _enemyTypeScriptableObject,enemySpawnPoints, out tempList,"Enemy");
             EnemyControlledCharacters = tempList;
 
         }
@@ -82,7 +82,7 @@ namespace BattleScene.Scripts
         //Spawning 2 Characters at neighbouring positions for MVP 
         private static void SpawnPlayerCharacters(int count, Grid<GridObject> grid,
             PlayerTypeScriptableObject playerTypeScriptableObject, List<Vector2Int> spawnPoints,
-            out List<PlayerCharacter> tempList, bool isPlayerControlled = false)
+            out List<PlayerCharacter> tempList,string name, bool isPlayerControlled = false)
         {
             tempList = new List<PlayerCharacter>();
             for (var i = 0; i < count; i++)
@@ -91,7 +91,7 @@ namespace BattleScene.Scripts
                     grid.GetWorldPosition(spawnPoints[i].x, spawnPoints[i].y);
                 
                 var placedObject = PlayerCharacter.Create(placedObjectWorldPosition, spawnPoints[i],
-                    playerTypeScriptableObject,grid,2,i, 1, isPlayerControlled);
+                    playerTypeScriptableObject,grid,2,i,name,1, isPlayerControlled);
                 
                 var gridObject = grid.GetGridObject(spawnPoints[i].x, spawnPoints[i].y);
                 gridObject.SetPlacedObject(placedObject);

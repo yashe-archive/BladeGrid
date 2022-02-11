@@ -123,6 +123,17 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!114 &24775167 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6873166542110417519, guid: e19612988ed01064387c6c904ab5224f, type: 3}
+  m_PrefabInstance: {fileID: 113274815}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &49543588
 GameObject:
   m_ObjectHideFlags: 0
@@ -336,6 +347,14 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 1556313699}
     m_Modifications:
+    - target: {fileID: -6782226625223271378, guid: e19612988ed01064387c6c904ab5224f, type: 3}
+      propertyPath: healthDisplay
+      value: 
+      objectReference: {fileID: 24775167}
+    - target: {fileID: -6782226625223271378, guid: e19612988ed01064387c6c904ab5224f, type: 3}
+      propertyPath: healthBarIndex
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4259911162041599914, guid: e19612988ed01064387c6c904ab5224f, type: 3}
       propertyPath: m_SizeDelta.x
       value: 0
@@ -2987,6 +3006,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1379016361}
   m_CullTransparentMesh: 1
+--- !u!114 &1459192405 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6873166542110417519, guid: e19612988ed01064387c6c904ab5224f, type: 3}
+  m_PrefabInstance: {fileID: 1659155426}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1467093922
 GameObject:
   m_ObjectHideFlags: 0
@@ -3258,6 +3288,10 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 1556313699}
     m_Modifications:
+    - target: {fileID: -6782226625223271378, guid: e19612988ed01064387c6c904ab5224f, type: 3}
+      propertyPath: healthDisplay
+      value: 
+      objectReference: {fileID: 1459192405}
     - target: {fileID: 4259911162041599914, guid: e19612988ed01064387c6c904ab5224f, type: 3}
       propertyPath: m_SizeDelta.x
       value: 0
