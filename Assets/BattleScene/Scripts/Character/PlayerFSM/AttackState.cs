@@ -50,13 +50,13 @@ public class AttackState : BState
         var enemyCoord = _attackingGrid.ValidateGridPosition( new Vector2Int(x, z));
         var enemy = _attackingGrid.GetGridObject(enemyCoord.x, enemyCoord.y).GetPlacedObject();
         
-        _attackAction.AttackEnemy(enemy, out enemyDestroyed, () =>
+        _attackAction.AttackEnemy(enemy, () =>
         {
             var playerCharacterAnimation = PlayerCharacter.GetComponent<CharacterAnimationHandler>();
             playerCharacterAnimation.PlayAnimation(AnimationType.Attack, position,
                 () =>
                 {
-                    if (enemyDestroyed)
+                    if (enemy.GetHealthValue() == 0)
                     {
                         GameTurnView.Instance.GetAttackedList().Remove(enemy);
                         _attackAction.RemoveCharacterFromGrid(enemyCoord);

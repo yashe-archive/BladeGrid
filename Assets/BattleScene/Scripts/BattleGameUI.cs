@@ -1,5 +1,6 @@
 using System;
 using System.Collections;
+using System.Collections.Generic;
 using System.Data;
 using BattleScene.Scripts;
 using TMPro;
@@ -16,7 +17,7 @@ public class BattleGameUI : MonoBehaviour
     public Button backButton;
     public PopUpButtonManager popUpButtonManagerInstance;
     public GameObject popup;
-    public GameObject slider;
+    public List<GameObject> characterInfoGameObjects;
     private void Start()
     {
         //TODO: Health
@@ -30,6 +31,7 @@ public class BattleGameUI : MonoBehaviour
         Time.timeScale = 1f;
         TurnManagerEvents.Instance.GameEnded += InstanceOnGameEnded;
         TurnManagerEvents.Instance.TurnSwitched += InstanceOnTurnSwitched;
+        TurnManagerEvents.Instance.CharacterDamaged += InstanceOnCharacterDamaged;
         backButton.onClick.AddListener(delegate
         {
             Time.timeScale = 0f;
@@ -45,9 +47,16 @@ public class BattleGameUI : MonoBehaviour
         });
     }
 
-    private void Update()
+    private void InstanceOnCharacterDamaged(object sender, CharacterHealthArgs e)
     {
-      //  Debug.LogError(GameTurnView.Instance.CurrentPlayer.currentHealthPercentage);
+        if (GameTurnView.Instance.CurrentTurn == TurnType.Enemy)
+        {
+            var gb = characterInfoGameObjects.Find(a => a.GetComponent<HealthBarScript>().healthBarIndex == e.index);
+            if (gb != null)
+            {
+                gb.GetComponent<HealthBarScript>().healthDisplay.value = e.hpPercentage;
+            }
+        }
     }
 
     private IEnumerator YesButtonListener()

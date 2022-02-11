@@ -37,14 +37,10 @@ namespace BattleScene.Scripts
             callback();
         }
         
-        public void AttackEnemy(PlayerCharacter enemy, out bool enemyDestroyed, Action callback)
+        public void AttackEnemy(PlayerCharacter enemy, Action callback)
         {
             var attackValue = _currentPlayer.GetAttackValue();
-            enemy.ReduceHealth(attackValue);
-            
-            enemyDestroyed = enemy.GetHealthValue() == 0;
-            
-            callback();
+            enemy.ReduceHealth(attackValue, callback);
         }
 
         public void RemoveCharacterFromGrid(Vector2Int enemyCoord)

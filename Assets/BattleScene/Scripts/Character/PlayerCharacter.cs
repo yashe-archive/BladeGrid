@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using BattleScene.Scripts;
 using UnityEngine;
@@ -97,19 +98,22 @@ public class PlayerCharacter : MonoBehaviour
         highlightSpriteRenderer.SetActive(false);
     }
 
-    public void ReduceHealth(int dp)
+    public void ReduceHealth(int dp, Action callback)
     {
-        _health -= dp;
-        StartCoroutine(WaitForSeconds(dp));
+        StartCoroutine(WaitForSeconds(dp, callback));
     }
 
-    private IEnumerator WaitForSeconds(int dp)
+    private IEnumerator WaitForSeconds(int dp,Action callback)
     {
         yield return new WaitForSeconds(0.5f);
         currentHealthPercentage = (float)(_health - dp) / _health;
         healthBar.fillAmount = currentHealthPercentage;
-        Debug.Log(currentHealthPercentage);
+        _health -= dp;
+        Debug.Log(currentHealthPercentage);   
+        TurnManagerEvents.Instance.OnCharacterDamaged(playerIndex, currentHealthPercentage);
+        callback();
     }
+    
     public void ChangeOriginPosition(Vector2Int origin)
     {
         _origin = origin;
