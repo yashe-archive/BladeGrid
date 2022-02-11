@@ -27,7 +27,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2300075096730316766}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 32}
+  m_LocalPosition: {x: 0, y: 0, z: 7.6}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
   - {fileID: 6634149067633013036}
@@ -36,8 +36,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0.54, y: 2.71}
-  m_SizeDelta: {x: 6.36565, y: 1.14957}
+  m_AnchoredPosition: {x: 0.757, y: 1.959}
+  m_SizeDelta: {x: 1.48077, y: 0.16388}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!223 &1552824198080449489
 Canvas:
@@ -113,7 +113,7 @@ GameObject:
   - component: {fileID: 2188038584972342070}
   - component: {fileID: 2646513868871419215}
   m_Layer: 5
-  m_Name: Image
+  m_Name: HealthBar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -134,10 +134,10 @@ RectTransform:
   m_Father: {fileID: 5726648386630989504}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0.5}
-  m_AnchorMax: {x: 1, y: 0.5}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 2}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3716297376990947798
 CanvasRenderer:
@@ -360,11 +360,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0671953a9c649e5438e4d961d1983915, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _gradientMode: 0
+  _gradientMode: 1
   _gradientDir: 1
   _overwriteAllColor: 0
-  _vertex1: {r: 1, g: 0, b: 0, a: 1}
-  _vertex2: {r: 0.9339623, g: 0.9339623, b: 0.9339623, a: 1}
+  _vertex1: {r: 0, g: 0.79607844, b: 0.7019608, a: 1}
+  _vertex2: {r: 0.6862745, g: 0.8, b: 0.21568628, a: 1}
 --- !u!1 &7160980262774518568
 GameObject:
   m_ObjectHideFlags: 0
@@ -481,7 +481,7 @@ GameObject:
   - component: {fileID: 4587248819865499565}
   m_Layer: 8
   m_Name: Lana_Elanore
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -520,6 +520,8 @@ MonoBehaviour:
   turnFinished: 0
   characterFsm: {fileID: 0}
   healthBar: {fileID: 8110054627625907465}
+  currentHealthPercentage: 0
+  playerIndex: 0
 --- !u!114 &7942826221529878030
 MonoBehaviour:
   m_ObjectHideFlags: 0

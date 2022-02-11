@@ -23,7 +23,6 @@ public class BattleGameUI : MonoBehaviour
         // {
         //     Debug.LogError(GameTurnView.Instance.CurrentPlayer.currentHealthPercentage);
         // }
-        
         //   var sceneTransitionInstance = FindObjectOfType<SceneTransition.SceneTransition>();
         //var sceneTransitionAnimation = sceneTransitionInstance.gameObject.GetComponent<Animator>();
         //  var topBarInstance = FindObjectOfType<TopBarManager>().gameObject;
