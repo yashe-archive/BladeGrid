@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
 using BattleScene.Scripts;
 using RobustFSM.Base;
 using UnityEngine;
@@ -11,9 +12,10 @@ public class AttackState : BState
     private AttackAction _attackAction;
     private Grid<GridObject> _attackingGrid;
     private Grid<GridObject> _currentGrid;
+    private AsyncProcessor _asyncProcessor;
     private static readonly System.Random Random = new System.Random();
     private PlayerCharacter PlayerCharacter => ((CharacterFSM)SuperMachine).Owner;
-    
+
     public override void Enter()
     {
         base.Enter();
@@ -21,7 +23,7 @@ public class AttackState : BState
         _attackingGrid = GameTurnView.Instance.AttackingGrid;
         _currentGrid = PlayerCharacter.AssignedGrid;
         _attackAction = new AttackAction(_attackingGrid, PlayerCharacter);
-        
+        _asyncProcessor = GameTurnView.Instance.asyncProcessor;
         HighlightTiles();
     }
 
@@ -45,6 +47,9 @@ public class AttackState : BState
     {
         _mouseSelectionActive = false;
         var enemyDestroyed = false;
+        
+        var tempList = new List<Vector3>() {position};
+        TurnManagerEvents.Instance.OnTileSelectionChanged(tempList);
         
         _attackingGrid.GetXZ(position, out var x, out var z);
         var enemyCoord = _attackingGrid.ValidateGridPosition( new Vector2Int(x, z));
@@ -94,7 +99,7 @@ public class AttackState : BState
 
             var index = Random.Next(tilePos.Count);
             var attackTilePos = tilePos[index];
-            GameTurnView.Instance.asyncProcessor.StartCoroutine(WaitForSeconds(() =>
+            _asyncProcessor.StartCoroutine(WaitForSeconds(() =>
             {
                 AttackCharacterAtTile(attackTilePos);
             }));

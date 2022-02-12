@@ -30,7 +30,6 @@ public class PlayerCharacter : MonoBehaviour
     public Image healthBar;
     public float currentHealthPercentage;
     public int playerIndex;
-    public string characterTag;
     
     private void Awake()
     {

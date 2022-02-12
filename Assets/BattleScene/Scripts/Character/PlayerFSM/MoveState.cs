@@ -10,6 +10,7 @@ public class MoveState : BState
     private bool _mouseSelectionActive;
     private MoveAction _moveAction;
     private static readonly System.Random Random = new System.Random();
+    private AsyncProcessor _asyncProcessor;
 
     private PlayerCharacter PlayerCharacter => ((CharacterFSM)SuperMachine).Owner;
 
@@ -20,6 +21,7 @@ public class MoveState : BState
         var playerGrid = PlayerCharacter.AssignedGrid;
         _moveAction = new MoveAction(playerGrid, PlayerCharacter);
         PlayerCharacter.inputEnabled = true;
+        _asyncProcessor = GameTurnView.Instance.asyncProcessor;
         HighlightAllMovableTile();
     }
 
@@ -42,6 +44,8 @@ public class MoveState : BState
     private void MoveCharacterToTile(Vector3 position)
     {
         _mouseSelectionActive = false;
+        var tempList = new List<Vector3>() {position};
+        TurnManagerEvents.Instance.OnTileSelectionChanged(tempList);
         PlayerCharacter.inputEnabled = false;
         _moveAction.MoveCharacter(position, () =>
         {
@@ -64,7 +68,7 @@ public class MoveState : BState
             }
             var index = Random.Next(allMovableTilePos.Count);
             var moveTilePos = allMovableTilePos[index];
-            GameTurnView.Instance.asyncProcessor.StartCoroutine(WaitForSeconds(() =>
+            _asyncProcessor.StartCoroutine(WaitForSeconds(() =>
             {
                 MoveCharacterToTile(moveTilePos);
             }));

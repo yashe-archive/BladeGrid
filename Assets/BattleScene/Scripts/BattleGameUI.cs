@@ -13,19 +13,12 @@ public class BattleGameUI : MonoBehaviour
     public TMP_Text gameOverText;
     public TMP_Text turnText;
     public GameObject resultPopupPrefab;
-    private int _roundCounter;
     public Button backButton;
     public PopUpButtonManager popUpButtonManagerInstance;
     public GameObject popup;
-    public List<GameObject> characterInfoGameObjects;
+    public List<HealthBarScript> characterInfoList;
     private void Start()
     {
-        //TODO: Health
-        // if (slider.GetComponent<SliderParam>().index == GameTurnView.Instance.CurrentPlayer.playerIndex)
-        // {
-             
-        // }
-        //   var sceneTransitionInstance = FindObjectOfType<SceneTransition.SceneTransition>();
         //var sceneTransitionAnimation = sceneTransitionInstance.gameObject.GetComponent<Animator>();
         //  var topBarInstance = FindObjectOfType<TopBarManager>().gameObject;
         Time.timeScale = 1f;
@@ -51,10 +44,10 @@ public class BattleGameUI : MonoBehaviour
     {
         if (GameTurnView.Instance.CurrentTurn == TurnType.Enemy)
         {
-            var gb = characterInfoGameObjects.Find(a => a.GetComponent<HealthBarScript>().healthBarIndex == e.index);
+            var gb = characterInfoList.Find(a => a.healthBarIndex == e.index);
             if (gb != null)
             {
-                gb.GetComponent<HealthBarScript>().healthDisplay.value = e.hpPercentage;
+                gb.healthDisplay.value = e.hpPercentage;
             }
         }
     }
