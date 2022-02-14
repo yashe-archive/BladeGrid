@@ -1,14 +1,21 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
-using BattleScene.Scripts;
 using RobustFSM.Base;
 using UnityEngine;
 using Random = UnityEngine.Random;
 
+/// <summary>
+/// This State handles Enemy Turn
+/// For MVP:
+/// -Cycle through all enemy characters and select a random input(50-50 chance)
+/// -Else Change Character State to the randomly selected Input
+/// -Change to PlayerState once the enemy list is fully traversed and GameOverFlag is false
+/// - If GameOver flag is true change to GamOverState
+/// </summary>
 public class EnemyTurn : BState
 { 
-    private List<PlayerCharacter> enemyList = new List<PlayerCharacter>();
+    private List<CharcterView> enemyList = new List<CharcterView>();
     private AsyncProcessor _asyncProcessor;
     
     private GameTurnView Owner => ((GameTurnFSM)SuperMachine).Owner;
@@ -33,7 +40,7 @@ public class EnemyTurn : BState
         }));
     }
 
-    private void CycleThroughList(List<PlayerCharacter> characters,int index, Action callback)
+    private void CycleThroughList(List<CharcterView> characters,int index, Action callback)
     {
         if (index < characters.Count && !Owner.GameOver)
         {

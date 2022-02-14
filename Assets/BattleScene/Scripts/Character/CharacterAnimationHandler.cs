@@ -1,8 +1,20 @@
 using System;
 using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
-
+/// <summary>
+/// Handles the Character Animations
+/// For MVP:
+/// -Play the selected clip for the charcter
+/// -return callback when done
+/// -Animations clips added
+///  *Idle
+///  *Move
+///  *Hurt
+///  *Defend
+///  *Attack
+///  *Death
+/// - Only Idle,Move and Attack clips are used in MVP
+/// </summary>
 public class CharacterAnimationHandler : MonoBehaviour
 {
     public AnimationCurve moveCurve;
@@ -17,7 +29,7 @@ public class CharacterAnimationHandler : MonoBehaviour
     private static readonly int Attack = Animator.StringToHash("AttackClip");
     private static readonly int Death = Animator.StringToHash("DeathClip");
     
-    public void PlayAnimation(AnimationType animationType, Vector3 toPosition, Action callback)
+    public void PlayAnimation(AnimationType animationType, Vector3 toPosition = new Vector3(), Action callback = null)
     {
         var transformObj = transform;
         switch (animationType)
@@ -28,12 +40,11 @@ public class CharacterAnimationHandler : MonoBehaviour
             case AnimationType.Move:
             {
                 chrAnimator.Play(Move);
-                _moveCharacterTo = AnimatorHandler.Instance.MoveCharacterTo(transformObj, transformObj.position,
+                _moveCharacterTo = AnimatorHandler.instance.MoveCharacterTo(transformObj, transformObj.position,
                     toPosition,
                     0.1f, moveCurve, offsetMultiplier,
                     callback);
                 StartCoroutine(_moveCharacterTo);
-                PlayAnimation(AnimationType.Idle, new Vector3(), () => { });
                 break;
             }
             case AnimationType.Hurt:
@@ -44,7 +55,7 @@ public class CharacterAnimationHandler : MonoBehaviour
                 break;
             case AnimationType.Attack:
             {
-                _moveCharacterTo = AnimatorHandler.Instance.MoveCharacterTo(transformObj, transformObj.position,
+                _moveCharacterTo = AnimatorHandler.instance.MoveCharacterTo(transformObj, transformObj.position,
                     toPosition, 1.7f, moveCurve, offsetMultiplier,
                     callback);
                 StartCoroutine(_moveCharacterTo);

@@ -1,11 +1,17 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
-using System.Linq;
-using BattleScene.Scripts;
 using RobustFSM.Base;
 using UnityEngine;
-
+/// <summary>
+/// This State handles the Attack Sequence
+/// For MVP:
+/// -Show all attacking tile options
+/// -if Player Turn- Allow player to use mouse to select the tile to be attacked
+/// -else EnemyTurn - Choose a random player character to attack
+/// -Trigger the Attack Animation and damage the character selected to attack
+/// -Raise Character Damage Event and GameOver Event(if applicable) 
+/// </summary>
 public class AttackState : BState
 { 
     private bool _mouseSelectionActive;
@@ -14,7 +20,7 @@ public class AttackState : BState
     private Grid<GridObject> _currentGrid;
     private AsyncProcessor _asyncProcessor;
     private static readonly System.Random Random = new System.Random();
-    private PlayerCharacter PlayerCharacter => ((CharacterFSM)SuperMachine).Owner;
+    private CharcterView PlayerCharacter => ((CharacterFSM)SuperMachine).Owner;
 
     public override void Enter()
     {
@@ -47,42 +53,44 @@ public class AttackState : BState
     {
         _mouseSelectionActive = false;
         var enemyDestroyed = false;
-        
-        var tempList = new List<Vector3>() {position};
-        TurnManagerEvents.Instance.OnTileSelectionChanged(tempList);
-        
+
         _attackingGrid.GetXZ(position, out var x, out var z);
-        var enemyCoord = _attackingGrid.ValidateGridPosition( new Vector2Int(x, z));
+        var enemyCoord = _attackingGrid.ValidateGridPosition(new Vector2Int(x, z));
         var enemy = _attackingGrid.GetGridObject(enemyCoord.x, enemyCoord.y).GetPlacedObject();
-        
-        _attackAction.AttackEnemy(enemy, () =>
-        {
-            var playerCharacterAnimation = PlayerCharacter.GetComponent<CharacterAnimationHandler>();
-            playerCharacterAnimation.PlayAnimation(AnimationType.Attack, position,
-                () =>
+
+        var tempList = new List<Vector3>() {_attackingGrid.GetWorldPosition(enemyCoord.x, enemyCoord.y)};
+        TurnManagerEvents.instance.OnTileSelectionChanged(tempList);
+
+        _attackAction.AttackEnemy(enemy);
+
+        var playerCharacterAnimation = PlayerCharacter.GetComponent<CharacterAnimationHandler>();
+        playerCharacterAnimation.PlayAnimation(AnimationType.Attack, position,
+            () =>
+            {
+                if (enemy.HealthValue <= 0)
                 {
-                    if (enemy.GetHealthValue() == 0)
+                    GameTurnView.Instance.GetAttackedList().Remove(enemy);
+                    _attackAction.RemoveCharacterFromGrid(enemyCoord);
+                    GameTurnView.DestroyCharacter(enemy.gameObject);
+                }
+
+                if (!_attackAction.CheckIfCharactersRemaining())
+                {
+                    TurnManagerEvents.instance.OnGameEnded(GameTurnView.Instance.CurrentTurn.ToString(),
+                        GameTurnView.Instance.Counter);
+                }
+
+                playerCharacterAnimation.PlayAnimation(AnimationType.Move,
+                    _currentGrid.GetWorldPosition(PlayerCharacter.OriginPosition.x,
+                        PlayerCharacter.OriginPosition.y), () =>
                     {
-                        GameTurnView.Instance.GetAttackedList().Remove(enemy);
-                        _attackAction.RemoveCharacterFromGrid(enemyCoord);
-                        GameTurnView.DestroyCharacter(enemy.gameObject);
-                    }
-                    
-                    if (!_attackAction.CheckIfCharactersRemaining())
-                    {
-                        TurnManagerEvents.Instance.OnGameEnded(GameTurnView.Instance.CurrentTurn.ToString(),GameTurnView.Instance.Counter);
-                    }
-                    
-                    playerCharacterAnimation.PlayAnimation(AnimationType.Move,
-                        _currentGrid.GetWorldPosition(PlayerCharacter.GetOriginValue().x,
-                            PlayerCharacter.GetOriginValue().y), () => 
-                        {
-                            TurnManagerEvents.Instance.OnTileSelectionChanged(new List<Vector3>());
-                            PlayerCharacter.turnFinished = true;
-                            Machine.ChangeState<IdleState>();
-                        });
-                });
-        } );
+                        TurnManagerEvents.instance.OnCharacterDamaged(enemy.PlayerIndex,
+                            enemy.HealthPercentage);
+                        TurnManagerEvents.instance.OnTileSelectionChanged(new List<Vector3>());
+                        PlayerCharacter.turnFinished = true;
+                        Machine.ChangeState<IdleState>();
+                    });
+            });
     }
 
     private void HighlightTiles()
@@ -90,7 +98,7 @@ public class AttackState : BState
         var tilePos = new List<Vector3>();
         _attackAction.BeginAttackAction(out tilePos, () =>
         {
-            TurnManagerEvents.Instance.OnTileSelectionChanged(tilePos);
+            TurnManagerEvents.instance.OnTileSelectionChanged(tilePos);
             if (PlayerCharacter.IsPlayerControlled)
             {
                 _mouseSelectionActive = true;

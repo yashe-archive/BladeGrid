@@ -1,8 +1,6 @@
 using System;
 using UnityEngine;
 
-namespace BattleScene.Scripts
-{
     public class Grid<TGridObject>
     {
         public event EventHandler<OnGridObjectChangedEventArgs> OnGridObjectChanged;
@@ -132,4 +130,3 @@ namespace BattleScene.Scripts
             );
         }
     }
-}

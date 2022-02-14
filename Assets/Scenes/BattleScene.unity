@@ -1924,9 +1924,9 @@ MonoBehaviour:
   backButton: {fileID: 81224643}
   popUpButtonManagerInstance: {fileID: 1806381314}
   popup: {fileID: 1806381313}
-  characterInfoGameObjects:
-  - {fileID: 1502697609}
-  - {fileID: 1294593338}
+  characterInfoList:
+  - {fileID: 1502697610}
+  - {fileID: 1294593339}
 --- !u!114 &910257060
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2850,11 +2850,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   returnHomeButton: {fileID: 135228998}
---- !u!1 &1294593338 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 6873166541225655308, guid: e19612988ed01064387c6c904ab5224f, type: 3}
+--- !u!114 &1294593339 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: -6782226625223271378, guid: e19612988ed01064387c6c904ab5224f, type: 3}
   m_PrefabInstance: {fileID: 113274815}
   m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e8a6dc46c1244f4dbc80fd553a725fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1295932656
 GameObject:
   m_ObjectHideFlags: 0
@@ -3157,11 +3163,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1467093922}
   m_CullTransparentMesh: 1
---- !u!1 &1502697609 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 6873166541225655308, guid: e19612988ed01064387c6c904ab5224f, type: 3}
+--- !u!114 &1502697610 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: -6782226625223271378, guid: e19612988ed01064387c6c904ab5224f, type: 3}
   m_PrefabInstance: {fileID: 1659155426}
   m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e8a6dc46c1244f4dbc80fd553a725fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1528513358
 GameObject:
   m_ObjectHideFlags: 0

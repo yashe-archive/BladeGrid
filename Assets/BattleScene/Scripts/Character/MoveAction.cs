@@ -3,12 +3,13 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-namespace BattleScene.Scripts
-{
-    public class MoveAction
+/// <summary>
+/// Class used to handle all Movement Related Operations
+/// </summary>
+public class MoveAction
     {
         private readonly Grid<GridObject> _currentGrid;
-        private readonly PlayerCharacter _currentPlayer;
+        private readonly CharcterView _currentPlayer;
 
         private readonly List<Vector3> _movableTilesPos = new List<Vector3>();
         
@@ -32,7 +33,7 @@ namespace BattleScene.Scripts
             new Vector2Int(-1,-1)
         };
 
-        public MoveAction(Grid<GridObject> currentGrid, PlayerCharacter currentPlayer)
+        public MoveAction(Grid<GridObject> currentGrid, CharcterView currentPlayer)
         {
             _currentGrid = currentGrid;
             _currentPlayer = currentPlayer;
@@ -42,7 +43,7 @@ namespace BattleScene.Scripts
         public void BeginMoveAction(out List<Vector3> movableTileList,Action callback)
         {
             movableTileList = _movableTilesPos;
-            HighLightAllMovableTiles(_currentPlayer.GetOriginValue(), callback);
+            HighLightAllMovableTiles(_currentPlayer.OriginPosition, callback);
         }
 
         private void HighLightAllMovableTiles(Vector2Int originPos, Action callback)
@@ -51,7 +52,7 @@ namespace BattleScene.Scripts
             {
                 var destGridPosition = _currentGrid.ValidateGridPosition(originPos + direction);
                 
-                var gridPositionList = _currentPlayer.GetPlayerScriptableObject()
+                var gridPositionList = _currentPlayer.PlayerTypeScriptableObject
                     .GetGridPositionList(destGridPosition);
                 
                 var canMove = gridPositionList.All(gridPosition =>
@@ -74,23 +75,14 @@ namespace BattleScene.Scripts
         {
             _currentGrid.GetXZ(newPos, out var x, out var z);
             var newGridPosition =_currentGrid.ValidateGridPosition( new Vector2Int(x, z));
-            
-            var gridObject =
-                _currentGrid.GetGridObject(_currentPlayer.GetOriginValue().x, _currentPlayer.GetOriginValue().y);
-            
-            gridObject.ClearPlacedObject();
-            
             var newWorldPosition =
                 _currentGrid.GetWorldPosition(newGridPosition.x, newGridPosition.y);
             
-            var placedObject = _currentPlayer.MoveCharacter(newWorldPosition, newGridPosition);
-            
-            gridObject = _currentGrid.GetGridObject(newGridPosition.x, newGridPosition.y);
-            gridObject.SetPlacedObject(placedObject);
-            
-            _currentPlayer.ChangeOriginPosition(newGridPosition);
+            _currentGrid.GetGridObject(_currentPlayer.OriginPosition.x, _currentPlayer.OriginPosition.y).ClearPlacedObject();
+            _currentPlayer.MoveCharacter(newWorldPosition, newGridPosition);
+           _currentGrid.GetGridObject(newGridPosition.x, newGridPosition.y).SetPlacedObject(_currentPlayer);
+            _currentPlayer.OriginPosition = newGridPosition;
 
             callback();
         }
     }
-}

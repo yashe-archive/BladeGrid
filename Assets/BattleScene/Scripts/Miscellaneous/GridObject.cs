@@ -1,13 +1,12 @@
 using UnityEngine;
 
-namespace BattleScene.Scripts
-{
+
     public class GridObject
     {
         private Grid<GridObject> grid;
         private int x;
         private int y;
-        private PlayerCharacter _playerCharacter;
+        private CharcterView _playerCharacter;
 
         public GridObject(Grid<GridObject> grid, int x, int y)
         {
@@ -17,7 +16,7 @@ namespace BattleScene.Scripts
             _playerCharacter = null;
         }
 
-        public void SetPlacedObject(PlayerCharacter playerCharacter)
+        public void SetPlacedObject(CharcterView playerCharacter)
         {
             this._playerCharacter = playerCharacter;
             grid.TriggerGridObjectChanged(x, y);
@@ -29,7 +28,7 @@ namespace BattleScene.Scripts
             grid.TriggerGridObjectChanged(x, y);
         }
 
-        public PlayerCharacter GetPlacedObject()
+        public CharcterView GetPlacedObject()
         {
             return _playerCharacter;
         }
@@ -44,4 +43,3 @@ namespace BattleScene.Scripts
             return _playerCharacter == null;
         }
     }
-}

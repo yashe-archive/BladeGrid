@@ -1,13 +1,21 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
-using BattleScene.Scripts;
 using RobustFSM.Base;
 using UnityEngine;
-
+/// <summary>
+/// This State handles Player Turn
+/// For MVP:
+/// -Cycle through all playerControlled characters and wait for input
+/// -Default input is movement
+/// -If character's inputEnable flag is true wait for Player Input
+/// -Else Change Character State to Selected Input
+/// -Change to EnemyState once the player list is fully traversed and GameOverFlag is false
+/// - If GameOver flag is true change to GamOverState
+/// </summary>
 public class PlayerTurn : BState
 {
-    private List<PlayerCharacter> _playerList = new List<PlayerCharacter>();
+    private List<CharcterView> _playerList = new List<CharcterView>();
     private AsyncProcessor _asyncProcessor;
     
     private GameTurnView Owner => ((GameTurnFSM)SuperMachine).Owner;
@@ -37,8 +45,8 @@ public class PlayerTurn : BState
     public override void Execute()
     {
         base.Execute();
-        if (Owner.CurrentPlayer == null || !Owner.InputEnabled) return;
-        if(!Owner.CurrentPlayer.IsPlayerControlled) return;
+        if (Owner.CurrentPlayer == null || !Owner.CurrentPlayer.IsPlayerControlled) return;
+        if(!Owner.InputEnabled) return;
         
         if (Input.GetKeyDown(KeyCode.Q))
         {
@@ -47,7 +55,7 @@ public class PlayerTurn : BState
         }
     }
 
-    private void CycleThroughList(List<PlayerCharacter> characters,int index, Action callback)
+    private void CycleThroughList(List<CharcterView> characters,int index, Action callback)
     {
         if (index < characters.Count && !Owner.GameOver)
         {

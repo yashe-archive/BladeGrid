@@ -1,9 +1,13 @@
-using System;
-using System.Collections;
 using System.Collections.Generic;
-using BattleScene.Scripts;
 using UnityEngine;
 
+/// <summary>
+/// Script to manage highlight tile game object spawning
+/// Currently for MVP:
+/// Instantiates 'n' number of highlight tiles based on the list of Vector3 positions received via Event Args 'TileDirectionArgs'
+/// Destroys all previous instantiated tiles when TileSelectionEvent is raised
+/// TODO: Change to Object Pooling for Main Game
+/// </summary>
 public class HighlightTileGridScript : MonoBehaviour
 {
     public Transform prefab;
@@ -11,7 +15,7 @@ public class HighlightTileGridScript : MonoBehaviour
 
     public void Awake()
     {
-        TurnManagerEvents.Instance.TileSelectionChanged += OnSelectionChanged;
+        TurnManagerEvents.instance.TileSelectionChanged += OnSelectionChanged;
     }
 
     private void OnSelectionChanged(object sender, TileDirectionArgs e)

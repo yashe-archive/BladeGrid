@@ -1,7 +1,5 @@
 using UnityEngine;
 
-namespace BattleScene.Scripts
-{
     public class UtilitiesClass : MonoBehaviour
     {
         private const int SortingOrderDefault = 5000;
@@ -32,4 +30,4 @@ namespace BattleScene.Scripts
             return textMesh;
         }
     }
-}
+

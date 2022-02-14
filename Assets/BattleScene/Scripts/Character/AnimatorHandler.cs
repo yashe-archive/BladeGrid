@@ -2,7 +2,9 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-
+/// <summary>
+/// Enum for all different AnimationTypes 
+/// </summary>
 public enum AnimationType
 {
     Idle,
@@ -12,14 +14,16 @@ public enum AnimationType
     Attack,
     Death,
 }
-
+/// <summary>
+/// Used to define the logic to move character from position1 to position2 during an animation 
+/// </summary>
 public class AnimatorHandler : MonoBehaviour
 {
-    public static AnimatorHandler Instance;
+    public static AnimatorHandler instance;
 
     private void Awake()
     {
-        Instance = this;
+        instance = this;
     }
 
     public IEnumerator MoveCharacterTo(Transform characterTransform, Vector3 from, Vector3 to, float duration,

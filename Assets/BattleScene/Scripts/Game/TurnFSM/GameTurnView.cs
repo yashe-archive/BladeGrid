@@ -1,14 +1,17 @@
 using System.Collections.Generic;
-using BattleScene.Scripts;
 using UnityEngine;
 using UnityEngine.UI;
-
 public enum TurnType
 {
     Player,
     Enemy
 }
 
+/// <summary>
+/// This script is used to handle the all battleManger references and flags
+/// -Handles the Game Turn Finite State Machine
+/// -Contains all references required by other components
+/// </summary>
 [RequireComponent(typeof(GameTurnFSM))]
 [RequireComponent(typeof(AsyncProcessor))]
 public class GameTurnView : MonoBehaviour
@@ -37,12 +40,12 @@ public class GameTurnView : MonoBehaviour
             _currentTurn = value;
             if (_currentTurn == TurnType.Player)
                 Counter++;
-            TurnManagerEvents.Instance.OnTurnSwitched(_currentTurn.ToString(),Counter);
+            TurnManagerEvents.instance.OnTurnSwitched(_currentTurn.ToString(),Counter);
             UpdateAttackingGrid();
         }
     }
 
-    public PlayerCharacter CurrentPlayer
+    public CharcterView CurrentPlayer
     {
         get;
         set;
@@ -76,7 +79,7 @@ public class GameTurnView : MonoBehaviour
     private void Start()
     {
         GameOver = false;
-        TurnManagerEvents.Instance.GameEnded += InstanceOnGameEnded;
+        TurnManagerEvents.instance.GameEnded += InstanceOnGameEnded;
     }
 
     private void InstanceOnGameEnded(object sender, GameStringArgs e)
@@ -94,12 +97,12 @@ public class GameTurnView : MonoBehaviour
         };
     }
     
-    public List<PlayerCharacter> GetPlayerCharactersList()
+    public List<CharcterView> GetPlayerCharactersList()
     {
         return _currentTurn == TurnType.Enemy ? BattleManager.Instance.EnemyControlledCharacters : BattleManager.Instance.PlayerControlledCharacters;
     }
     
-    public List<PlayerCharacter> GetAttackedList()
+    public List<CharcterView> GetAttackedList()
     {
         return _currentTurn == TurnType.Enemy ? BattleManager.Instance.PlayerControlledCharacters : BattleManager.Instance.EnemyControlledCharacters;
     }

@@ -4,8 +4,11 @@ using System.Linq;
 using System.Security.Cryptography;
 using UnityEngine;
 
-namespace BattleScene.Scripts
-{
+/// <summary>
+/// For MVP:
+/// Used to spawn grid and character objects
+/// *For Testing*
+/// </summary>
     public class BattleManager : MonoBehaviour
     {
         public static BattleManager Instance;
@@ -25,13 +28,13 @@ namespace BattleScene.Scripts
         private PlayerTypeScriptableObject _playerTypeScriptableObject;
         private PlayerTypeScriptableObject _enemyTypeScriptableObject;
 
-        public List<PlayerCharacter> PlayerControlledCharacters
+        public List<CharcterView> PlayerControlledCharacters
         {
             get;
             private set;
         }
         
-        public List<PlayerCharacter> EnemyControlledCharacters
+        public List<CharcterView> EnemyControlledCharacters
         {
             get;
             private set;
@@ -82,15 +85,15 @@ namespace BattleScene.Scripts
         //Spawning 2 Characters at neighbouring positions for MVP 
         private static void SpawnPlayerCharacters(int count, Grid<GridObject> grid,
             PlayerTypeScriptableObject playerTypeScriptableObject, List<Vector2Int> spawnPoints,
-            out List<PlayerCharacter> tempList, bool isPlayerControlled = false)
+            out List<CharcterView> tempList, bool isPlayerControlled = false)
         {
-            tempList = new List<PlayerCharacter>();
+            tempList = new List<CharcterView>();
             for (var i = 0; i < count; i++)
             {
                 var placedObjectWorldPosition =
                     grid.GetWorldPosition(spawnPoints[i].x, spawnPoints[i].y);
                 
-                var placedObject = PlayerCharacter.Create(placedObjectWorldPosition, spawnPoints[i],
+                var placedObject = CharcterView.Create(placedObjectWorldPosition, spawnPoints[i],
                     playerTypeScriptableObject,grid,2,i,1, isPlayerControlled);
                 
                 var gridObject = grid.GetGridObject(spawnPoints[i].x, spawnPoints[i].y);
@@ -100,4 +103,3 @@ namespace BattleScene.Scripts
             }
         }
     }
-}

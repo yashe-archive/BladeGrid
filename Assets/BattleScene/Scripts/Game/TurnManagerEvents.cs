@@ -1,14 +1,18 @@
 using System;
-using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using Random = UnityEngine.Random;
-
-namespace BattleScene.Scripts
-{
-    public class TurnManagerEvents : MonoBehaviour
+/// <summary>
+/// Handles all turn based events
+/// For MVP:
+/// -TileSelectionChanged : Event to update the tile highlight
+/// -GameEnded : Event to update when the game has finished
+/// -TurnSwitched : Event to update when a turn has ended
+/// -CharacterDamaged : Event to update when a playerCharacter has received damage
+/// -Also contains the event args for the above events 
+/// </summary>
+public class TurnManagerEvents : MonoBehaviour
     {
-        public static TurnManagerEvents Instance;
+        public static TurnManagerEvents instance;
         public event EventHandler<TileDirectionArgs> TileSelectionChanged;
         public event EventHandler<GameStringArgs> GameEnded;
         public event EventHandler<GameStringArgs> TurnSwitched;
@@ -16,7 +20,7 @@ namespace BattleScene.Scripts
         
         private void Awake()
         {
-            Instance = this;
+            instance = this;
         }
         
         
@@ -44,7 +48,7 @@ namespace BattleScene.Scripts
     public class CharacterHealthArgs : EventArgs
     {
         public readonly int index;
-        public float hpPercentage;
+        public readonly float hpPercentage;
 
         public CharacterHealthArgs(int index, float hpPercentage)
         {
@@ -55,12 +59,12 @@ namespace BattleScene.Scripts
 
     public class GameStringArgs : EventArgs
     {
-        public readonly string StringValue;
-        public int counter;
+        public readonly string stringValue;
+        public readonly int counter;
 
         public GameStringArgs(string stringValue, int counter)
         {
-            StringValue = stringValue;
+            this.stringValue = stringValue;
             this.counter = counter;
         }
     }
@@ -73,4 +77,4 @@ namespace BattleScene.Scripts
             PossibleDirections = directions;
         }
     }
-}
+

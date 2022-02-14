@@ -1,6 +1,8 @@
 using System.Collections.Generic;
 using UnityEngine;
-
+/// <summary>
+/// Scriptable object class to define the character view
+/// </summary>
 [CreateAssetMenu()]
 public class PlayerTypeScriptableObject : ScriptableObject
 {

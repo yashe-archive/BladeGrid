@@ -2,15 +2,16 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace BattleScene.Scripts
-{
+/// <summary>
+/// Class used to handle all Attack Related Operations
+/// </summary>
     public class AttackAction 
     {
         private readonly Grid<GridObject> _opposingGrid;
-        private readonly PlayerCharacter _currentPlayer;
+        private readonly CharcterView _currentPlayer;
         private readonly List<Vector3> _occupiedTiles = new List<Vector3>();
 
-        public AttackAction(Grid<GridObject> opposingGrid, PlayerCharacter currentPlayer)
+        public AttackAction(Grid<GridObject> opposingGrid, CharcterView currentPlayer)
         {
             _currentPlayer = currentPlayer;
             _opposingGrid = opposingGrid;
@@ -37,10 +38,10 @@ namespace BattleScene.Scripts
             callback();
         }
         
-        public void AttackEnemy(PlayerCharacter enemy, Action callback)
+        public void AttackEnemy(CharcterView enemy)
         {
-            var attackValue = _currentPlayer.GetAttackValue();
-            enemy.ReduceHealth(attackValue, callback);
+            var attackValue = _currentPlayer.AttackValue;
+            enemy.ReduceHealth(attackValue);
         }
 
         public void RemoveCharacterFromGrid(Vector2Int enemyCoord)
@@ -75,4 +76,4 @@ namespace BattleScene.Scripts
             return gridPositionList;
         }
     }
-}
+

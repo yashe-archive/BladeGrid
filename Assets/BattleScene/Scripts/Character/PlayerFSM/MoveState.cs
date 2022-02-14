@@ -1,10 +1,17 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
-using BattleScene.Scripts;
 using RobustFSM.Base;
 using UnityEngine;
-
+/// <summary>
+/// This State handles the Movement Sequence
+/// For MVP:
+/// -Show all movable tile options
+/// -if Player Turn- Allow player to use mouse to select the tile to move
+/// -else EnemyTurn - Choose a random tile to move
+/// -Trigger the Move Animation and move the character to new tile
+/// -Change the OriginPosition for the character
+/// </summary>
 public class MoveState : BState
 {
     private bool _mouseSelectionActive;
@@ -12,7 +19,7 @@ public class MoveState : BState
     private static readonly System.Random Random = new System.Random();
     private AsyncProcessor _asyncProcessor;
 
-    private PlayerCharacter PlayerCharacter => ((CharacterFSM)SuperMachine).Owner;
+    private CharcterView PlayerCharacter => ((CharacterFSM)SuperMachine).Owner;
 
     public override void Enter()
     {
@@ -44,12 +51,10 @@ public class MoveState : BState
     private void MoveCharacterToTile(Vector3 position)
     {
         _mouseSelectionActive = false;
-        var tempList = new List<Vector3>() {position};
-        TurnManagerEvents.Instance.OnTileSelectionChanged(tempList);
         PlayerCharacter.inputEnabled = false;
         _moveAction.MoveCharacter(position, () =>
         {
-            TurnManagerEvents.Instance.OnTileSelectionChanged(new List<Vector3>());
+            TurnManagerEvents.instance.OnTileSelectionChanged(new List<Vector3>());
             PlayerCharacter.turnFinished = true;
             Machine.ChangeState<IdleState>();
         });
@@ -60,7 +65,7 @@ public class MoveState : BState
         var allMovableTilePos = new List<Vector3>();
         _moveAction.BeginMoveAction(out allMovableTilePos,() =>
         {
-            TurnManagerEvents.Instance.OnTileSelectionChanged(allMovableTilePos);
+            TurnManagerEvents.instance.OnTileSelectionChanged(allMovableTilePos);
             if (PlayerCharacter.IsPlayerControlled)
             {
                 _mouseSelectionActive = true;

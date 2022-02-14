@@ -1,13 +1,12 @@
-using System;
 using System.Collections;
 using System.Collections.Generic;
-using System.Data;
-using BattleScene.Scripts;
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
-
+/// <summary>
+/// Handles UI related tasks
+/// </summary>
 public class BattleGameUI : MonoBehaviour
 {
     public TMP_Text gameOverText;
@@ -22,9 +21,9 @@ public class BattleGameUI : MonoBehaviour
         //var sceneTransitionAnimation = sceneTransitionInstance.gameObject.GetComponent<Animator>();
         //  var topBarInstance = FindObjectOfType<TopBarManager>().gameObject;
         Time.timeScale = 1f;
-        TurnManagerEvents.Instance.GameEnded += InstanceOnGameEnded;
-        TurnManagerEvents.Instance.TurnSwitched += InstanceOnTurnSwitched;
-        TurnManagerEvents.Instance.CharacterDamaged += InstanceOnCharacterDamaged;
+        TurnManagerEvents.instance.GameEnded += InstanceOnGameEnded;
+        TurnManagerEvents.instance.TurnSwitched += InstanceOnTurnSwitched;
+        TurnManagerEvents.instance.CharacterDamaged += InstanceOnCharacterDamaged;
         backButton.onClick.AddListener(delegate
         {
             Time.timeScale = 0f;
@@ -75,6 +74,6 @@ public class BattleGameUI : MonoBehaviour
     {
         gameOverText.gameObject.SetActive(true);
         resultPopupPrefab.SetActive(true);
-        gameOverText.text =   $"{e.StringValue} Wins in Round: {e.counter}";
+        gameOverText.text =   $"{e.stringValue} Wins in Round: {e.counter}";
     }
 }
