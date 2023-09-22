@@ -153,7 +153,7 @@ TextureImporter:
       213: -8390528733448178151
     second: Minor_Corruption_49
   externalObjects: {}
-  serializedVersion: 11
+  serializedVersion: 12
   mipmaps:
     mipMapMode: 0
     enableMipMap: 0
@@ -174,6 +174,7 @@ TextureImporter:
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0
+  ignoreMasterTextureLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -212,6 +213,7 @@ TextureImporter:
   textureFormatSet: 0
   ignorePngGamma: 0
   applyGammaDecoding: 0
+  cookieLightType: 1
   platformSettings:
   - serializedVersion: 3
     buildTarget: DefaultTexturePlatform
@@ -239,6 +241,42 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 3
     buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
@@ -1312,6 +1350,57 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
+    nameFileIdTable:
+      Minor_Corruption_0: -3288718002434863538
+      Minor_Corruption_1: 7069721511172809935
+      Minor_Corruption_10: -3315772482082249314
+      Minor_Corruption_11: -8543937030212763605
+      Minor_Corruption_12: 6860902471493080385
+      Minor_Corruption_13: -4293166203304992417
+      Minor_Corruption_14: 3186005951912692551
+      Minor_Corruption_15: 2303839333574515911
+      Minor_Corruption_16: -5170995611021282203
+      Minor_Corruption_17: 8993453886050999832
+      Minor_Corruption_18: 2822041028799747297
+      Minor_Corruption_19: -3865894425634894360
+      Minor_Corruption_2: -1513244818686889737
+      Minor_Corruption_20: 9178209664971018888
+      Minor_Corruption_21: 8494652946548886999
+      Minor_Corruption_22: -7148540475187413257
+      Minor_Corruption_23: -8084467385624963614
+      Minor_Corruption_24: 2418429363296123087
+      Minor_Corruption_25: 4237558547811850663
+      Minor_Corruption_26: 4822760241839134194
+      Minor_Corruption_27: 4632947871958340661
+      Minor_Corruption_28: -5459591694045040101
+      Minor_Corruption_29: -4033269348503918559
+      Minor_Corruption_3: 8629198168407531383
+      Minor_Corruption_30: 2079670746396865944
+      Minor_Corruption_31: -2856860183003442195
+      Minor_Corruption_32: -2942505102008556195
+      Minor_Corruption_33: -7479175487846882444
+      Minor_Corruption_34: -711396492164884932
+      Minor_Corruption_35: 3926539388099338271
+      Minor_Corruption_36: 5105881996172055260
+      Minor_Corruption_37: -282459365432819324
+      Minor_Corruption_38: -810784744241334024
+      Minor_Corruption_39: -7424770518817688619
+      Minor_Corruption_4: 4115532387719676932
+      Minor_Corruption_40: -4667894821759576647
+      Minor_Corruption_41: 42899343480264210
+      Minor_Corruption_42: -529492319506427778
+      Minor_Corruption_43: 7655778311775859922
+      Minor_Corruption_44: 787784881578224737
+      Minor_Corruption_45: 146649855807813024
+      Minor_Corruption_46: 6597695015375561131
+      Minor_Corruption_47: 760772804885913874
+      Minor_Corruption_48: -2461944584400370494
+      Minor_Corruption_49: -8390528733448178151
+      Minor_Corruption_5: 8462495177553715477
+      Minor_Corruption_6: -6300344588991089326
+      Minor_Corruption_7: 5049316152992483527
+      Minor_Corruption_8: -3105504691651893916
+      Minor_Corruption_9: 2162230133809069282
   spritePackingTag: 
   pSDRemoveMatte: 0
   pSDShowRemoveMatteOption: 0

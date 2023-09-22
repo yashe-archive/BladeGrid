@@ -162,7 +162,7 @@ TextureImporter:
       213: -3197679575218740493
     second: Flytrap-9
   externalObjects: {}
-  serializedVersion: 11
+  serializedVersion: 12
   mipmaps:
     mipMapMode: 0
     enableMipMap: 0
@@ -183,6 +183,7 @@ TextureImporter:
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0
+  ignoreMasterTextureLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -221,9 +222,70 @@ TextureImporter:
   textureFormatSet: 0
   ignorePngGamma: 0
   applyGammaDecoding: 0
+  cookieLightType: 1
   platformSettings:
   - serializedVersion: 3
     buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
@@ -1360,6 +1422,60 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
+    nameFileIdTable:
+      Flytrap-0: 5512086430252269746
+      Flytrap-1: -2009206058893005810
+      Flytrap-10: 3714003760776828945
+      Flytrap-11: -6972626805140155443
+      Flytrap-12: -7076549740082849959
+      Flytrap-13: 6520532997807999245
+      Flytrap-14: -4353847747788145148
+      Flytrap-15: 9051790725941740161
+      Flytrap-16: 3762024586299021324
+      Flytrap-17: -8958939492891340889
+      Flytrap-18: -3233210392939709449
+      Flytrap-19: -707719360106210707
+      Flytrap-2: -9004435740160381164
+      Flytrap-20: 406092614708048516
+      Flytrap-21: -2674029260942653653
+      Flytrap-22: 3407127758738173385
+      Flytrap-23: -4577748331238477922
+      Flytrap-24: -5879244985817029041
+      Flytrap-25: -1597436965623520863
+      Flytrap-26: 5390917012557668517
+      Flytrap-27: 1426181938976772988
+      Flytrap-28: 434682121190766976
+      Flytrap-29: -1221884187011751912
+      Flytrap-3: 8020369402428398467
+      Flytrap-30: -1757452013026791564
+      Flytrap-31: 4269710855012581214
+      Flytrap-32: -6665366575551213677
+      Flytrap-33: -2533090131440415499
+      Flytrap-34: 2449491041623670941
+      Flytrap-35: 8148072765807842381
+      Flytrap-36: 3363066593503877158
+      Flytrap-37: 795310064499815691
+      Flytrap-38: 8539073154436279266
+      Flytrap-39: 4489131494434965455
+      Flytrap-4: -5632550327774030424
+      Flytrap-40: 3420878162053114810
+      Flytrap-41: 6111411657351041449
+      Flytrap-42: 1344837623181839384
+      Flytrap-43: 6629995580952444870
+      Flytrap-44: -4884791928440298408
+      Flytrap-45: 2277602139788832940
+      Flytrap-46: -2528968785813693771
+      Flytrap-47: -4645832520921387116
+      Flytrap-48: 4868719850058473738
+      Flytrap-49: -6862498485454541641
+      Flytrap-5: 2169194865424715276
+      Flytrap-50: 4179925441682706571
+      Flytrap-51: -3653146003304067093
+      Flytrap-52: 3857609142948283101
+      Flytrap-6: -8009742601082207417
+      Flytrap-7: -2359798750661816497
+      Flytrap-8: 8084946287107697705
+      Flytrap-9: -3197679575218740493
   spritePackingTag: 
   pSDRemoveMatte: 0
   pSDShowRemoveMatteOption: 0

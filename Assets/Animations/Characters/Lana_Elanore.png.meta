@@ -108,7 +108,7 @@ TextureImporter:
       213: 6931476491151332839
     second: Lana_Elenore-9
   externalObjects: {}
-  serializedVersion: 11
+  serializedVersion: 12
   mipmaps:
     mipMapMode: 0
     enableMipMap: 0
@@ -129,6 +129,7 @@ TextureImporter:
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0
+  ignoreMasterTextureLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -167,9 +168,70 @@ TextureImporter:
   textureFormatSet: 0
   ignorePngGamma: 0
   applyGammaDecoding: 0
+  cookieLightType: 1
   platformSettings:
   - serializedVersion: 3
     buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
@@ -928,6 +990,42 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
+    nameFileIdTable:
+      Lana_Elenore-0: 3457423765631407756
+      Lana_Elenore-1: -7312974527269995253
+      Lana_Elenore-10: -8407350465698951341
+      Lana_Elenore-11: -550047851213733301
+      Lana_Elenore-12: -7329781014059133652
+      Lana_Elenore-13: -1451600920497786454
+      Lana_Elenore-14: -9141487128242979962
+      Lana_Elenore-15: -3922497988356392062
+      Lana_Elenore-16: -2911246002560151663
+      Lana_Elenore-17: 5265530306363852106
+      Lana_Elenore-18: 1862750890072968406
+      Lana_Elenore-19: 6797694007612673362
+      Lana_Elenore-2: -8874457951377942295
+      Lana_Elenore-20: -6065003357415724388
+      Lana_Elenore-21: -5669184504030798870
+      Lana_Elenore-22: -8916721008139235622
+      Lana_Elenore-23: 4078371912996734463
+      Lana_Elenore-24: -4879413878367938857
+      Lana_Elenore-25: -585434541864122802
+      Lana_Elenore-26: -2800985032708588464
+      Lana_Elenore-27: -2296623654770589972
+      Lana_Elenore-28: 569899085834023579
+      Lana_Elenore-29: -7484201822807915405
+      Lana_Elenore-3: -5213394413093169026
+      Lana_Elenore-30: 6497770220515912481
+      Lana_Elenore-31: -8049237461640910946
+      Lana_Elenore-32: -3616897540841017304
+      Lana_Elenore-33: 1128924256190468622
+      Lana_Elenore-34: -569523148415550884
+      Lana_Elenore-4: -560828542519054099
+      Lana_Elenore-5: -6279011495084625152
+      Lana_Elenore-6: 6782520466234560217
+      Lana_Elenore-7: -2130401060269422359
+      Lana_Elenore-8: 7716190744297514772
+      Lana_Elenore-9: 6931476491151332839
   spritePackingTag: 
   pSDRemoveMatte: 0
   pSDShowRemoveMatteOption: 0

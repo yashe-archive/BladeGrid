@@ -153,7 +153,7 @@ TextureImporter:
       213: -3139643902650434277
     second: Minor_Corruption-9
   externalObjects: {}
-  serializedVersion: 11
+  serializedVersion: 12
   mipmaps:
     mipMapMode: 0
     enableMipMap: 0
@@ -174,6 +174,7 @@ TextureImporter:
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0
+  ignoreMasterTextureLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -212,9 +213,70 @@ TextureImporter:
   textureFormatSet: 0
   ignorePngGamma: 0
   applyGammaDecoding: 0
+  cookieLightType: 1
   platformSettings:
   - serializedVersion: 3
     buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
@@ -1288,6 +1350,57 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
+    nameFileIdTable:
+      Minor_Corruption-0: -4070174137342459752
+      Minor_Corruption-1: -5950521800555533816
+      Minor_Corruption-10: 1018218635384561184
+      Minor_Corruption-11: -9056212600597316905
+      Minor_Corruption-12: -6207431094673196225
+      Minor_Corruption-13: -6285968946299306007
+      Minor_Corruption-14: -5724745677065051770
+      Minor_Corruption-15: 4840085616919074804
+      Minor_Corruption-16: 4014413729206330368
+      Minor_Corruption-17: -1832073730494126527
+      Minor_Corruption-18: 5904073026724219557
+      Minor_Corruption-19: 8780792784241207305
+      Minor_Corruption-2: 2178811581712782010
+      Minor_Corruption-20: 2965938390603481789
+      Minor_Corruption-21: -5535863650020098140
+      Minor_Corruption-22: 625196859875448501
+      Minor_Corruption-23: -4996231339424567844
+      Minor_Corruption-24: 5068989519524136462
+      Minor_Corruption-25: -905993182694513932
+      Minor_Corruption-26: 292281174308807955
+      Minor_Corruption-27: 2139806575746979316
+      Minor_Corruption-28: -489162562151945776
+      Minor_Corruption-29: -6079617159898289305
+      Minor_Corruption-3: 4388663924628245969
+      Minor_Corruption-30: -1259085731315772430
+      Minor_Corruption-31: 7211216654435369779
+      Minor_Corruption-32: -2821602992673582403
+      Minor_Corruption-33: 1739233130601874672
+      Minor_Corruption-34: -1399818444670394271
+      Minor_Corruption-35: 8867014133539146470
+      Minor_Corruption-36: 2029568634889568993
+      Minor_Corruption-37: -1906900151747241454
+      Minor_Corruption-38: 6962012593851550340
+      Minor_Corruption-39: 1960108985591517066
+      Minor_Corruption-4: 7400092404482165420
+      Minor_Corruption-40: -2918470981847650834
+      Minor_Corruption-41: 5735334987455724859
+      Minor_Corruption-42: -8620094617605138177
+      Minor_Corruption-43: 8543186704536062955
+      Minor_Corruption-44: 3413314920283422671
+      Minor_Corruption-45: 1117896337881876335
+      Minor_Corruption-46: 8510103746109311125
+      Minor_Corruption-47: -5624682721023016432
+      Minor_Corruption-48: 6571507239626478212
+      Minor_Corruption-49: -3709071259312878388
+      Minor_Corruption-5: -7877371058468692920
+      Minor_Corruption-6: -7393878035622149593
+      Minor_Corruption-7: -3665426523495766895
+      Minor_Corruption-8: -1939113125520670662
+      Minor_Corruption-9: -3139643902650434277
   spritePackingTag: 
   pSDRemoveMatte: 0
   pSDShowRemoveMatteOption: 0

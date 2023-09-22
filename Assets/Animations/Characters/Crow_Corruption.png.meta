@@ -162,7 +162,7 @@ TextureImporter:
       213: -2195737735454956887
     second: Crow_Corruption-9
   externalObjects: {}
-  serializedVersion: 11
+  serializedVersion: 12
   mipmaps:
     mipMapMode: 0
     enableMipMap: 0
@@ -183,6 +183,7 @@ TextureImporter:
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0
+  ignoreMasterTextureLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -221,9 +222,70 @@ TextureImporter:
   textureFormatSet: 0
   ignorePngGamma: 0
   applyGammaDecoding: 0
+  cookieLightType: 1
   platformSettings:
   - serializedVersion: 3
     buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
@@ -1360,6 +1422,60 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
+    nameFileIdTable:
+      Crow_Corruption-0: 1343369558154334381
+      Crow_Corruption-1: -909252905150402429
+      Crow_Corruption-10: -4630729648757561967
+      Crow_Corruption-11: -7923365994121548932
+      Crow_Corruption-12: 7111378541352070716
+      Crow_Corruption-13: 4708446433153472897
+      Crow_Corruption-14: -1253140700492766421
+      Crow_Corruption-15: -105775503547667744
+      Crow_Corruption-16: -5056191144411514422
+      Crow_Corruption-17: -4443224122604928317
+      Crow_Corruption-18: 700545762676189882
+      Crow_Corruption-19: -4905508809764625062
+      Crow_Corruption-2: 3269359004339814123
+      Crow_Corruption-20: -279842595908459528
+      Crow_Corruption-21: -8308951179886965068
+      Crow_Corruption-22: -5927963239542254084
+      Crow_Corruption-23: -5192875407208070350
+      Crow_Corruption-24: 2463379094392584135
+      Crow_Corruption-25: -7913216798497393257
+      Crow_Corruption-26: -4944563031539073947
+      Crow_Corruption-27: 3032224864774660491
+      Crow_Corruption-28: 5762409418071067257
+      Crow_Corruption-29: -5238004862353261180
+      Crow_Corruption-3: 580217504991420418
+      Crow_Corruption-30: -5472507925512065674
+      Crow_Corruption-31: 7754368903724683192
+      Crow_Corruption-32: 6305105626208407890
+      Crow_Corruption-33: -559314801353856191
+      Crow_Corruption-34: 3979712000481600132
+      Crow_Corruption-35: 876923012139268848
+      Crow_Corruption-36: -5697681409503479207
+      Crow_Corruption-37: 5077101681796172550
+      Crow_Corruption-38: -7271065886703285767
+      Crow_Corruption-39: -5045632530630906059
+      Crow_Corruption-4: -6261982493339597702
+      Crow_Corruption-40: -1767118323008709535
+      Crow_Corruption-41: 4939638867305537545
+      Crow_Corruption-42: 2603931316157147851
+      Crow_Corruption-43: -7142001335842906793
+      Crow_Corruption-44: -6716282035076643115
+      Crow_Corruption-45: -1382378035904619406
+      Crow_Corruption-46: 4155271682773132895
+      Crow_Corruption-47: 5970755248312696859
+      Crow_Corruption-48: 2338152224349825953
+      Crow_Corruption-49: -5152546766873102826
+      Crow_Corruption-5: -408171921941471034
+      Crow_Corruption-50: 6608146781747192482
+      Crow_Corruption-51: -849080989602386213
+      Crow_Corruption-52: 2483262669128062624
+      Crow_Corruption-6: -6014145046493046968
+      Crow_Corruption-7: -2693992766192358429
+      Crow_Corruption-8: -6451840746902529840
+      Crow_Corruption-9: -2195737735454956887
   spritePackingTag: 
   pSDRemoveMatte: 0
   pSDShowRemoveMatteOption: 0
